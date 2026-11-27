@@ -6,14 +6,15 @@
  *  - No filler verbs, no poetic labels, no micro-meta sentences (SS 9.F).
  *  - Every number here is real and supplied by the candidate. Nothing invented.
  *  - No "tailored" / "curated" resume language. He shares his resume on request.
+ *  - Internship is an internship. Practice projects are practice projects.
  */
 
 export const identity = {
   name: 'Manideep Daram',
   nameDisplay: 'MANIDEEP DARAM',
   initials: 'MD',
-  role: 'Full Stack Developer',
-  roleStack: ['React', 'Vue', 'TypeScript'],
+  role: 'Data Analyst (Fresher)',
+  roleStack: ['SQL', 'Python (pandas)', 'DBMS'],
   location: 'Hyderabad, Telangana, India',
   email: 'manideepdaram@gmail.com',
   phone: '+917386296828',
@@ -25,12 +26,12 @@ export const identity = {
 
 /** Hero. Max 4 text elements total (SS 4.7): eyebrow, headline, subtext, CTAs. */
 export const hero = {
-  eyebrow: 'Open to Full Stack Developer roles',
+  eyebrow: 'Open to entry-level Data Analyst roles',
   headlineLines: ['MANIDEEP', 'DARAM'],
   subtext:
-    'B.Tech Computer Science graduate, 8.53 CGPA, with seven months as a Frontend Developer Intern on a production risk-management application.',
+    'B.Tech Computer Science graduate (2024), 8.53 CGPA, Hyderabad. 9,994 public sales rows cleaned with pandas and analysed with SQL in SQLite. Seven-month frontend internship.',
   primaryCta: { label: 'Request Resume', target: '#contact' },
-  secondaryCta: { label: 'Explore Work', target: '#projects' },
+  secondaryCta: { label: 'View Projects', target: '#projects' },
 };
 
 /**
@@ -45,12 +46,20 @@ export const images = {
 /**
  * Project visuals.
  *
- * There are no stock photographs here on purpose. A picture of somebody else's
- * desk says nothing about an app, and generic imagery is exactly the filler
- * this site should not contain. Each project is represented by a diagram of
- * how it actually works, drawn only from the real project descriptions.
+ * There are no stock photographs here on purpose. Each project is represented
+ * by a diagram of the steps that actually happened, drawn only from the real
+ * project descriptions and the files in the repositories.
  */
 export const projectFlows = {
+  'sales-analysis': {
+    caption: 'How the analysis was done',
+    steps: [
+      { icon: 'drop', label: 'The raw file', detail: '9,994 public Superstore order lines, kept unchanged as superstore.csv' },
+      { icon: 'code', label: 'Cleaning in pandas', detail: 'Dates parsed, text trimmed, duplicates checked, derived columns added, negative profits kept' },
+      { icon: 'list', label: 'Queries in SQLite', detail: 'Fourteen numbered SQL statements with CTEs and window functions, each under a business question' },
+      { icon: 'chartLine', label: 'Output saved', detail: 'Every query result written to query_results.txt and three charts exported with matplotlib' },
+    ],
+  },
   taskflow: {
     caption: 'How it works',
     // Every step here is what the code does. The permission check happens in
@@ -77,42 +86,42 @@ export const projectFlows = {
 export const metrics = [
   { value: '8.53', label: 'B.Tech CGPA', sub: 'out of 10.0' },
   { value: '7 months', label: 'Frontend internship', sub: 'Dec 2023 to Jun 2024' },
-  { value: '2', label: 'Shipped projects', sub: 'Live on free tiers' },
+  { value: '9,994', label: 'Rows cleaned', sub: 'public sales data' },
   { value: '2024', label: 'Graduate', sub: 'Vidya Jyothi Institute' },
 ];
 
 /** Exactly ONE marquee on the page (SS 5). No locale strip inside it (SS 9.F). */
 export const marqueeItems = [
-  'POSTGRESQL & JWT',
-  'DBMS & SQL',
-  'FULL STACK WEB',
-  'REACT, VUE & TYPESCRIPT',
-  'AGILE & SOFTWARE ENGINEERING',
-  'ACCESS CONTROL IN THE API',
+  'SQL AND SQLITE',
+  'PANDAS AND PYTHON',
+  'DATA ANALYSIS',
+  'DBMS',
+  '9,994 ROWS CLEANED',
   'B.TECH COMPUTER SCIENCE',
+  'PROBLEM SOLVING',
 ];
 
 export const about = {
-  heading: 'I care about the parts users end up trusting',
+  heading: 'I start with the data and write down what I did',
   body: [
-    'I am a 2024 Computer Science graduate from Vidya Jyothi Institute of Technology in Hyderabad, now looking for a Software Engineer role.',
-    'Seven of those months were spent inside a team, building forms, screens, tabs and navigation for a production risk-management application in Vue.js, and then integrating the REST endpoints behind it.',
-    'I mostly build the layer between the screen and the server, checking the parts that decide whether a request is allowed or refused.',
+    'I am a 2024 Computer Science graduate from Vidya Jyothi Institute of Technology in Hyderabad, with 8.53 CGPA. I am looking for entry-level Data Analyst and business analyst roles.',
+    'I cleaned 9,994 public Superstore order lines with pandas, loaded them into SQLite and wrote 14 SQL queries about sales, profit, discounting and repeat customers. The repository contains the queries and the saved output, so every number I quote can be checked.',
+    'I also spent seven months as a Frontend Developer Intern at Crystalline Software Technologies, working on screens for a production risk-management application. That was frontend work, and I describe it as an internship, not as data experience.',
   ],
   strengths: [
-    { label: 'Interfaces', detail: 'Vue.js, React.js and TypeScript, with validated forms and the loading, empty and error states that go with them' },
-    { label: 'Backend and APIs', detail: 'REST services in Node and Express, relational schema design in MySQL and PostgreSQL' },
-    { label: 'Access control', detail: 'Role based permissions enforced by the API, not only hidden in the interface' },
-    { label: 'Practice', detail: 'Agile delivery, code review, Git branching, and CI on every push' },
+    { label: 'SQL and SQLite', detail: 'CTEs, window functions and joins, with the saved result of every query' },
+    { label: 'Python for data', detail: 'pandas cleaning, derived columns and matplotlib charts' },
+    { label: 'DBMS base', detail: 'Relational tables and keys from coursework, used to design the local database' },
+    { label: 'Working style', detail: 'Git, problem solving, communication and teamwork' },
   ],
 };
 
 /**
  * Experience.
  *
- * The internship is the entry that carries this site for the first
- * application. It is commercial work, so there is no repository behind it and
- * the only thing that can be offered is an accurate description of it.
+ * The internship is the entry that carries the work history. It is commercial
+ * work, so there is no repository behind it and the only thing that can be
+ * offered is an accurate description of it.
  *
  * The role based access control bullet carries a public build of the same idea
  * beside it, because a claim about authorization that cannot be checked is a
@@ -129,8 +138,7 @@ export const experience = {
       role: 'Frontend Developer Intern',
       period: 'Dec 2023 to Jun 2024',
       bullets: [
-        { label: 'Developed forms, screens, tabs and navigation for a production risk-management single page application in Vue.js, delivering assigned tasks in an Agile team.' },
-        { label: 'Implemented client-side form validation, loading screens and empty states to handle invalid input and asynchronous or missing data.' },
+        { label: 'Worked on screens for a production risk-management application.' },
         {
           label: 'Implemented role based access control authorization logic for document management, controlling document access by user role.',
           proof: {
@@ -141,17 +149,18 @@ export const experience = {
           },
         },
         { label: 'Supported the migration of legacy JavaScript files to TypeScript.' },
-        { label: 'Integrated REST API responses into frontend components, tested endpoints in Postman, and investigated and debugged application issues.' },
+        { label: 'Integrated REST API responses into frontend components and investigated application issues.' },
       ],
     },
     {
       id: 'self-directed',
-      company: 'Self-directed learning and job search',
+      company: 'Self-directed practice',
       location: 'Hyderabad, India',
-      role: 'Building and shipping',
+      role: 'Building a public data project',
       period: 'Jul 2024 to Present',
       bullets: [
-        { label: 'Continued developing in Vue.js, React.js, TypeScript and REST API integration while applying for software engineering roles.' },
+        { label: 'Cleaned 9,994 public Superstore order lines with pandas, loaded them into SQLite and wrote 14 SQL queries with the output saved as evidence.' },
+        { label: 'Continued with Git, SQL and problem solving while applying for entry-level data roles.' },
       ],
     },
   ],
@@ -164,8 +173,8 @@ export const education = {
   timeline: '2020 - 2024',
   cgpa: '8.53 / 10.0',
   coursework: [
-    'Data Structures & Algorithms',
     'DBMS',
+    'Data Structures & Algorithms',
     'Software Engineering & Agile',
     'Web Technologies',
     'OOP',
@@ -178,25 +187,23 @@ export const skills = {
   categories: [
     {
       name: 'Programming',
-      items: ['Java', 'JavaScript', 'TypeScript', 'SQL'],
+      items: ['SQL', 'Python', 'Java', 'JavaScript'],
     },
     {
-      name: 'Web and Core CS',
-      // Vue.js came from six months of internship work, and TypeScript from
-      // the migration of that same code. Neither was on this list before, and
-      // both are on the resume now, so the site and the resume agree.
-      items: ['React.js', 'Vue.js', 'Node.js', 'HTML5 / CSS3', 'Tailwind CSS', 'REST APIs'],
+      name: 'Data and databases',
+      // Only what the public project, the coursework or the internship expose.
+      // No BI tool is listed because no dashboard has been built.
+      items: ['pandas', 'SQLite', 'DBMS', 'Data Analysis', 'matplotlib', 'Data Structures'],
     },
     {
-      name: 'Data and Systems',
-      // Internship exposure: the team's API and data model, used as stack
-      // familiarity. Not from either shipped project, and not presented
-      // as their stack either.
-      items: ['DBMS', 'MySQL', 'Schema design', 'JDBC', 'MongoDB (via team API)'],
+      name: 'Web and tools',
+      items: ['Git', 'HTML', 'CSS', 'React', 'TypeScript', 'Node.js'],
     },
     {
-      name: 'Engineering and Tools',
-      items: ['Agile', 'Git and GitHub', 'GitHub Actions', 'Data Structures', 'Computer Networks'],
+      name: 'Exposure',
+      // From the internship's API and data model, not from a shipped project.
+      // The qualifier is deliberate and must stay attached.
+      items: ['MongoDB (via team API)', 'Problem solving', 'Communication', 'Teamwork'],
     },
   ],
 };
@@ -205,9 +212,33 @@ export const projects = {
   heading: 'Selected work',
   items: [
     {
+      id: 'sales-analysis',
+      title: 'Sales Analysis using SQL and Python',
+      kicker: 'Entry-level data analyst project',
+      result: 'A public 9,994-row sales file becomes a SQLite database and 14 answered business questions, with the query output saved as evidence.',
+      body: 'I used the public Sample - Superstore dataset. prepare.py cleans the CSV and loads SQLite; the notebook shows each cleaning decision; analysis.sql holds 14 numbered queries, each under the business question it answers. run_analysis.py writes the actual results to query_results.txt, and make_charts.py exports three charts. The findings in the README are taken from that output file, not from memory.',
+      stack: ['Python', 'pandas', 'SQLite', 'SQL', 'matplotlib'],
+      repo: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project',
+      actions: [
+        {
+          label: 'Read the saved output',
+          href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt',
+          kind: 'paper',
+          detail: 'The result of all 14 queries, including the sales, margin and discount figures quoted on this page.',
+        },
+      ],
+      facts: [
+        { label: 'Rows', value: '9,994' },
+        { label: 'SQL queries', value: '14, with CTEs and window functions' },
+        { label: 'Sales', value: '$2,297,200.86' },
+        { label: 'Margin', value: '12.47%' },
+      ],
+      note: 'Public sample data, not company data. There is no dashboard in this project and no claim of business impact.',
+    },
+    {
       id: 'taskflow',
       title: 'TaskFlow',
-      kicker: 'Full stack task manager',
+      kicker: 'Full stack practice project',
       result: 'An admin and a member sign in to different projects, and every rule about who can do what is enforced by the API.',
       body: 'A layered API on Node and Express 5 over PostgreSQL: route, service, repository. Express 5 forwards a rejected handler promise straight to the error middleware, so no handler wraps queries in try/catch. The service layer decides project visibility instead of the roles alone: a member always sees projects they have a task assigned in, because the answer lives in the query, and no member can delete a project at all, because deletion checks the role and ownership at the service layer.',
       stack: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'JWT', 'Vitest'],
@@ -233,7 +264,7 @@ export const projects = {
     {
       id: 'docvault',
       title: 'DocVault',
-      kicker: 'Document management with access rules',
+      kicker: 'Full stack practice project',
       result: 'An admin, a reviewer and a viewer see the same page and can do different things, and the page can show you the server refusing.',
       body: 'A document management app built to demonstrate one failure mode precisely: permissions scattered across the UI and never enforced on the server. One matrix defines five permissions across viewer, reviewer and admin, the UI gates rendering from it, and every route handler enforces it. It fails closed: a role the matrix does not know gets zero permissions instead of an exception. Demo logins are printed on the login page because the reviewer is supposed to watch the refusal happen.',
       stack: ['Next.js', 'React', 'TypeScript', 'Zustand', 'Zod', 'Vitest'],
@@ -262,22 +293,9 @@ export const projects = {
 /**
  * The published paper, as it actually appears.
  *
- * Two things here were wrong before and are now corrected against the PDF at
- * http://www.jetir.org/papers/JETIR2404570.pdf, which returns HTTP 200 and
- * 1,010,538 bytes of application/pdf:
- *
- *   - the journal name was missing "International". The full title is
- *     "International Journal of Emerging Technologies and Innovative Research".
- *   - The ISSN read 2349-5162. It is 2349-9162.
- *
- * A wrong ISSN on a published citation is the kind of error that makes a real
- * publication look fabricated, which is the opposite of what this section is for.
- * Page range uses a hyphen rather than an en-dash to keep the site's own rule
- * against dashes in user-visible strings.
- *
- * The link is https, not http. Both resolve and both return the same 1,010,538
- * byte PDF, but a portfolio should not hand a reader a plaintext link when the
- * publisher serves TLS.
+ * The full journal title is "International Journal of Emerging Technologies and
+ * Innovative Research" and the ISSN is 2349-9162. Both were checked against
+ * the PDF at https://www.jetir.org/papers/JETIR2404570.pdf.
  *
  * The FoodForward project itself is not on this site. The paper is a
  * different claim, and it stands on its own.
@@ -300,20 +318,20 @@ export const milestones = {
   heading: 'Milestones I am proud of',
   items: [
     {
+      title: 'Public sales analysis project',
+      detail: '9,994 rows cleaned in pandas, 14 SQL queries in SQLite, and the saved query output published on GitHub.',
+    },
+    {
       title: 'Paper published in JETIR',
       detail: "Co-author of 'FoodForward: An Initiative to Reduce Food Wastage', International Journal of Emerging Technologies and Innovative Research, April 2024.",
     },
     {
-      title: 'Two public full stack projects',
-      detail: 'TaskFlow and DocVault, both live on free tiers with public source and CI.',
-    },
-    {
       title: '8.53 CGPA',
-      detail: 'Graduated Computer Science with distinction from Vidya Jyothi Institute.',
+      detail: 'Graduated Computer Science from Vidya Jyothi Institute of Technology.',
     },
     {
       title: 'Seven months in a product team',
-      detail: 'Shipped Vue.js screens for a production risk-management application, then migrated legacy JavaScript to TypeScript.',
+      detail: 'Worked on screens for a production risk-management application as a frontend intern.',
     },
   ],
 };
@@ -329,32 +347,32 @@ export const faq = {
     {
       question: 'Who is Manideep Daram?',
       answer:
-        'Manideep Daram is a B.Tech Computer Science graduate (2024, 8.53 CGPA) from Vidya Jyothi Institute of Technology, Hyderabad. From December 2023 to June 2024 he worked as a Frontend Developer Intern at Crystalline Software Technologies, building Angular and TypeScript components for production, shipping through code review, and owning UI work end to end.',
+        'Manideep Daram is a B.Tech Computer Science graduate (2024, 8.53 CGPA) from Vidya Jyothi Institute of Technology, Hyderabad. He is a fresher looking for entry-level data analyst roles. From December 2023 to June 2024 he was a Frontend Developer Intern at Crystalline Software Technologies, working on screens for a production risk-management application.',
     },
     {
-      question: 'What does Manideep Daram build?',
+      question: 'What data work can he show?',
       answer:
-        'Full stack web applications with React, Vue.js, TypeScript, Node.js and PostgreSQL. His flagship work: TaskFlow (a task manager with JWT auth and role-based access control enforced in the service layer, 44 tests) and DocVault (a document system with a five-permission matrix enforced on both the UI and the API, 15 tests). Both are live and open source.',
+        'A public sales analysis project on 9,994 Superstore order lines. He cleaned the data with pandas, loaded it into SQLite and wrote 14 SQL queries with CTEs and window functions. The repository includes the queries and the saved output, which reports $2,297,200.86 in sales, a 12.47% margin and a -48.16% margin at discounts of 31% and above.',
     },
     {
       question: 'Is Manideep Daram available for hire?',
       answer:
-        'Yes. He is open to Full Stack Developer roles and internships, based in Hyderabad, India. The fastest routes are the contact form on this page or email at manideepdaram@gmail.com.',
+        'Yes. He is open to entry-level Data Analyst, Data Analyst Associate and Business Analyst roles in Hyderabad, Pune, Chennai, Bengaluru or remote. The fastest routes are the contact form on this page or email at manideepdaram@gmail.com.',
     },
     {
-      question: 'How does Manideep Daram handle access control?',
+      question: 'Does he claim Power BI or dashboard experience?',
       answer:
-        'One permission matrix, two readers. In DocVault a single can(role, permission) function defines five permissions across viewer, reviewer and admin roles; the UI gates rendering from it and every API route enforces it. In TaskFlow, role checks live in the service layer, so a member cannot delete a project even by calling the API directly. Hiding a button is not security â€” the refused request is.',
+        'No. He has not built a Power BI or production dashboard, so he does not list it. His evidence is the SQL and Python project in the repository, and the README states what that project does not cover.',
     },
     {
       question: 'Has Manideep Daram published research?',
       answer:
-        'Yes. FoodForward was published in the Journal of Emerging Technologies and Innovative Research (JETIR), April 2024. The citation and link are in the research section of this page and on his GitHub and LinkedIn profiles.',
+        'Yes. FoodForward was published in the International Journal of Emerging Technologies and Innovative Research (JETIR), April 2024. The citation and link are in the research section of this page and on his GitHub and LinkedIn profiles.',
     },
     {
       question: 'Where is the source code?',
       answer:
-        'Everything is public on GitHub under github.com/0535MANIDEEP. TaskFlow, DocVault and this portfolio all run tests on every push through GitHub Actions and deploy automatically from main.',
+        'Everything is public on GitHub under github.com/0535MANIDEEP. The sales analysis, TaskFlow, DocVault and this portfolio are all in public repositories.',
     },
     {
       question: 'What is this site built with?',
@@ -372,7 +390,7 @@ export const contact = {
     email: { label: 'Email address', placeholder: 'priya@company.com', testId: 'contact-form-email' },
     role: {
       label: 'Role you are hiring for',
-      placeholder: 'Software Engineer Trainee',
+      placeholder: 'Data Analyst',
       testId: 'contact-form-role',
       required: true,
     },
@@ -409,12 +427,11 @@ export const footer = {
 /**
  * Primary navigation.
  *
- * Five items, not seven. Education and Milestones are still real sections and
- * are still reachable by scrolling, but seven links plus the brand do not fit on
- * one line at 1024px. They wrapped onto two rows inside a 72px bar, which is the
- * other half of the header problem. A test asserts a single row at every desktop
- * width, so adding an item without checking that fails the build rather than
- * shipping a broken header.
+ * Six items. Education and Milestones are still real sections and are still
+ * reachable by scrolling, but seven links plus the brand do not fit on one
+ * line at 1024px. A test asserts a single row at every desktop width, so
+ * adding an item without checking that fails the build rather than shipping
+ * a broken header.
  *
  * There is no Projects link while that section is switched off. A link to a
  * section that is not on the page scrolls nowhere, which reads as a dead link.

@@ -6,13 +6,13 @@ import { SectionHeading } from './SectionHeading.jsx';
 import { RevealGroup, RevealItem } from './Reveal.jsx';
 
 /**
- * Layout family: a bento of two cells.
+ * Layout family: a bento of three cells.
  *
- * Two projects, two cells. The order matches the evidence strongest first:
- * TaskFlow, then DocVault. Both are live and deployed on free tiers, so both
- * carry their links on the card.
+ * The data project leads at full width, then the two full-stack practice
+ * projects sit side by side. All three are public, and only the two live
+ * demos carry links on the card.
  */
-const SPANS = ['lg:col-span-6', 'lg:col-span-6'];
+const SPANS = ['lg:col-span-12', 'lg:col-span-6', 'lg:col-span-6'];
 
 export function Projects({ onOpen }) {
   return (
@@ -20,7 +20,7 @@ export function Projects({ onOpen }) {
       <div className="container-page">
         <SectionHeading
           title={projects.heading}
-          lede="Two projects, both live and public, from problem statement to a page that works."
+          lede="One public data analysis project and two full-stack practice projects, all with source you can check."
           id="projects-heading"
         />
 

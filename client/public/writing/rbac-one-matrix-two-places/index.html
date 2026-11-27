@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="color-scheme" content="dark" />
 <meta name="theme-color" content="#06080C" />
-<title>The RBAC pattern: one matrix, two readers — Manideep Daram</title>
+<title>The RBAC pattern: one matrix, two readers | Manideep Daram</title>
 <meta name="description" content="Role-based access control across two live apps. One permissions matrix read by the UI and by every API route, fail-closed by default, enforced before the database is touched." />
 <link rel="canonical" href="https://0535manideep.github.io/manideepdaram/writing/rbac-one-matrix-two-places/" />
 <meta property="og:type" content="article" />
@@ -41,9 +41,9 @@
 <body>
 
 <h1>The RBAC pattern: one matrix, two readers</h1>
-<p class="meta">Manideep Daram, 2026-11-15 — Full Stack Developer, Hyderabad · <a href="https://0535manideep.github.io/manideepdaram/">portfolio</a></p>
+<p class="meta">Manideep Daram, 2026-11-15, fresher Data Analyst, Hyderabad · <a href="https://0535manideep.github.io/manideepdaram/">portfolio</a></p>
 
-<p class="note"><strong>TL;DR.</strong> Role-based access control is not "hide the button." It is: one permissions matrix, read in two places — the UI decides what to render, and every API route decides what to allow. If only one of those two reads, the app leaks. This is how both my apps do it, with the actual code.</p>
+<p class="note"><strong>TL;DR.</strong> Role-based access control is not "hide the button." It is: one permissions matrix, read in two places. The UI decides what to render, and every API route decides what to allow. If only one of those two reads, the app leaks. This is how both my practice apps do it, with the actual code.</p>
 
 <h2>The matrix, straight from the source</h2>
 <p>DocVault's <code>src/lib/permissions.ts</code> is the entire authorization model in one file:</p>

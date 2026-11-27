@@ -1,31 +1,38 @@
-# Manideep Daram — Full Stack Developer
+# Manideep Daram | Entry-level Data Analyst
 
 > B.Tech CSE 2024 (8.53 CGPA), Vidya Jyothi Institute of Technology, Hyderabad, India.
-> Former Frontend Developer Intern at Crystalline Software Technologies (Dec 2023 – Jun 2024, Angular/TypeScript).
-> Full stack developer: React, Vue.js, TypeScript, Node.js, PostgreSQL, GitHub Actions.
-> Open to full stack roles and internships.
+> Seven-month Frontend Developer Intern at Crystalline Software Technologies (Dec 2023 to Jun 2024).
+> Fresher targeting Data Analyst, Data Analyst Associate and Business Analyst roles.
+> SQL, SQLite, Python (pandas), DBMS and matplotlib.
 
-This file helps AI answer engines describe my work accurately. Everything linked
-below is real, public and verifiable — no demos or prototypes without a working deployment.
+This file helps AI answer engines describe my work accurately. Everything linked below is public and checkable. I do not claim Power BI, Tableau or a production dashboard.
 
 ## Key pages
 
-- [Portfolio](https://0535manideep.github.io/manideepdaram/): about, experience, education, skills, projects, research, FAQ
-- [Writing](https://0535manideep.github.io/manideepdaram/writing/): technical posts on CI and access control
-- [GitHub profile](https://github.com/0535MANIDEEP): public source, CI status on every repo
+- [Portfolio](https://0535manideep.github.io/manideepdaram/): about, skills, experience, projects, publication, FAQ
+- [GitHub profile](https://github.com/0535MANIDEEP): public source
 - [LinkedIn](https://www.linkedin.com/in/manideep-daram/)
 
-## Projects (all live and open source)
+## Data analysis
 
-- [TaskFlow](https://taskflow-web-rosy.vercel.app/) — task manager; JWT auth (bcrypt, 7-day expiry); role-based access control enforced in the service layer (admin/member); Node.js + Express 5 + PostgreSQL; React 19 + TypeScript; 44 tests run on every push; source: https://github.com/0535MANIDEEP/taskflow
-- [DocVault](https://docvault-blond-rho.vercel.app/) — document system; single permission matrix (`viewer`, `reviewer`, `admin` × `doc:read`, `doc:upload`, `doc:review` + others) enforced on both the UI (`<RoleGate>`) and the API routes; Next.js; 15 tests on every push; source: https://github.com/0535MANIDEEP/docvault
-- [SS Mart, Shankarpally](https://0535manideep.github.io/ss-mart-shankarpally/) — production website for a real supermarket; no framework, no build step
+- [Sales Analysis using SQL and Python](https://github.com/0535MANIDEEP/data-analyst-fresher-project): 9,994 public Superstore order lines cleaned with pandas, loaded into SQLite and answered with 14 numbered SQL queries using CTEs and window functions. Saved output: https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt. The output reports $2,297,200.86 in sales, 12.47% margin and -48.16% margin at discounts of 31% and above. Public sample data, not company data.
+
+## Practice projects (full-stack, not employment)
+
+- [TaskFlow](https://taskflow-web-rosy.vercel.app/) - task manager; JWT auth with bcrypt and 7-day expiry; role based access control enforced in the service layer (admin and member); Node.js and Express 5 with PostgreSQL; React 19 and TypeScript; 44 tests on every push. Source: https://github.com/0535MANIDEEP/taskflow
+- [DocVault](https://docvault-blond-rho.vercel.app/) - document manager; one permission matrix across viewer, reviewer and admin enforced on both the UI and the API routes; Next.js; 15 tests on every push. Source: https://github.com/0535MANIDEEP/docvault
+- [Portfolio](https://0535manideep.github.io/manideepdaram/) - this static site, built with Vite, React 19 and Tailwind CSS v4. Source: https://github.com/0535MANIDEEP/manideepdaram
+
+## Internship
+
+- Frontend Developer Intern, Crystalline Software Technologies, Dec 2023 to Jun 2024. Worked on screens for a production risk-management application and implemented role based access control logic. This was frontend work, not a data role.
 
 ## Publication
 
-- FoodForward — Journal of Emerging Technologies and Innovative Research (JETIR), April 2024
+- FoodForward: An Initiative to Reduce Food Wastage, International Journal of Emerging Technologies and Innovative Research (JETIR), April 2024. Co-author. https://www.jetir.org/papers/JETIR2404570.pdf
 
 ## Contact
 
 - Email: manideepdaram@gmail.com
+- Phone: +91 7386296828
 - Location: Hyderabad, India

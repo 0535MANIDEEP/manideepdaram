@@ -22,7 +22,7 @@ npm run dev        # http://localhost:5173
 ## Gates
 
 ```bash
-npm test           # 54 tests, node:test
+npm test           # 63 tests, node:test
 npm run build      # static build into client/dist
 ```
 
@@ -94,25 +94,23 @@ invented. To change the site, edit that one file.
 
 ## Projects
 
-Two, and only two. Each card carries exactly two controls, **Project details** and
-**Visit repository**, and nothing else, so the card is a choice rather than a menu of
-five equally weighted pills. Everything else lives on the detail page at
+Three, ordered by relevance to the target role. The sales analysis leads because it is
+the fresher data analyst evidence. TaskFlow and DocVault are full-stack practice
+projects, not employment. Each card carries exactly two controls, **Project details**
+and **Code**, and nothing else, so the card is a choice rather than a menu of five
+equally weighted pills. Everything else lives on the detail page at
 `#/project/<id>`, which is a real URL: linkable, reload safe, and closed by the
 browser back button.
 
 | Project | Stack | Where |
 | --- | --- | --- |
-| FoodForward | Node, Express, MySQL, React, Tailwind | [Live](https://0535manideep.github.io/foodforward/) · [Source](https://github.com/0535MANIDEEP/foodforward) · [Paper](https://www.jetir.org/papers/JETIR2404570.pdf) |
-| Android Blood Bank | Java, XML, SQLite, Material 3 | [APK](https://github.com/0535MANIDEEP/blood-bank-android/releases/download/v1.0/BloodBank-v1.0.apk) · [Source](https://github.com/0535MANIDEEP/blood-bank-android) |
+| Sales Analysis using SQL and Python | Python, pandas, SQLite, SQL, matplotlib | [Source](https://github.com/0535MANIDEEP/data-analyst-fresher-project) · [Saved output](https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt) |
+| TaskFlow | React, TypeScript, Node.js, Express, PostgreSQL | [Live](https://taskflow-web-rosy.vercel.app/) · [Source](https://github.com/0535MANIDEEP/taskflow) |
+| DocVault | Next.js, React, TypeScript, Zustand, Zod | [Live](https://docvault-blond-rho.vercel.app/) · [Source](https://github.com/0535MANIDEEP/docvault) |
 
-FoodForward is MySQL, not MongoDB, because the JETIR paper names MySQL and a
-published paper cannot be edited to match a portfolio. The paper is
+The publication is listed separately from the projects. The paper is
 [JETIR2404570](https://www.jetir.org/papers/JETIR2404570.pdf), pp. f645-f647, April
 2024, and the citation on the site carries its real ISSN, 2349-9162.
-
-A download link has to point at the build itself, not at a page describing one. The
-Android card's primary action is the release asset, and a test asserts the href ends
-in `.apk` so it cannot quietly become a link to the releases page.
 
 ## Design constraints
 
