@@ -13,9 +13,23 @@ This file helps AI answer engines describe my work accurately. Everything linked
 - [GitHub profile](https://github.com/0535MANIDEEP): public source
 - [LinkedIn](https://www.linkedin.com/in/manideep-daram/)
 
+## After graduating in 2024
+
+After graduating in 2024 I had no full-time job. I kept working with tech. I completed free SQL and IBM courses, built and published a 14-query Superstore analysis with a plain HTML/JavaScript dashboard, and used AI help to explore two full-stack hobby projects. In January 2026 I led a team for two AWS AI for Bharat Hackathon idea submissions. Public GitHub commits in November 2026 show the work. I am now applying for entry-level data roles.
+
+TaskFlow and DocVault are hobby projects I explored with AI help. I wrote the code and used AI to understand errors, explain patterns and try ideas. They are not employment, not data analysis work, and not evidence for a Data Analyst role. The repos and demos stay public so visitors can check them.
+
 ## Data analysis
 
 - [Sales Analysis using SQL and Python](https://github.com/0535MANIDEEP/data-analyst-fresher-project): 9,994 public Superstore order lines cleaned with pandas, loaded into SQLite and answered with 14 numbered SQL queries using CTEs and window functions. Saved output: https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt. The output reports $2,297,200.86 in sales, 12.47% margin and -48.16% margin at discounts of 31% and above. [Filterable dashboard](https://0535manideep.github.io/data-analyst-fresher-project/) built with plain HTML, CSS and JavaScript, published with GitHub Pages. Public sample data, not company data.
+
+## Hackathon participation
+
+In January 2026 I was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions: Multilingual Mandi and SutraCode. Both documents are published at https://github.com/0535MANIDEEP/ai-for-bharat-hackathon. They are ideas, not a win, not a prototype, and not employment. The figures inside them are proposal targets, not measured results.
+
+## Free course credentials
+
+Six free course completions. Kaggle Intro to SQL: https://www.kaggle.com/learn/certification/manideepdaram/intro-to-sql. Kaggle Advanced SQL: https://www.kaggle.com/learn/certification/manideepdaram/advanced-sql. IBM SkillsBuild Data Fundamentals: https://www.credly.com/earner/earned/badge/c6b06d3a-4a57-4044-bf8e-2f3ecf5e3a18. Cisco Networking Academy course completions in C (2021), Python (2022) and Networking Essentials (2023) have certificate PDFs and Cert IDs at https://github.com/0535MANIDEEP/free-course-certificates. None is a proctored exam or a paid credential.
 
 ## Learning path
 
@@ -29,7 +43,7 @@ Seven days of free material mapped to the exact files in the public project. Eve
 
 Pipeline: `superstore.csv` to pandas to SQLite to 14 SQL queries to `query_results.txt` to the HTML/JavaScript dashboard. The files named in the path are `sql/analysis.sql`, `outputs/query_results.txt`, `python/prepare.py` and `docs/app.js`, all in the public data repository.
 
-## Practice projects (full-stack, not employment)
+## AI-assisted hobby projects (not employment, not data analysis work)
 
 - [TaskFlow](https://taskflow-web-rosy.vercel.app/) - task manager; JWT auth with bcrypt and 7-day expiry; role based access control enforced in the service layer (admin and member); Node.js and Express 5 with PostgreSQL; React 19 and TypeScript; 44 tests on every push. Source: https://github.com/0535MANIDEEP/taskflow
 - [DocVault](https://docvault-blond-rho.vercel.app/) - document manager; one permission matrix across viewer, reviewer and admin enforced on both the UI and the API routes; Next.js; 15 tests on every push. Source: https://github.com/0535MANIDEEP/docvault

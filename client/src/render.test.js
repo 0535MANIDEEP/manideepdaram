@@ -277,21 +277,13 @@ describe('every project renders with a diagram and working links', () => {
     }
   });
 
-  test('any MongoDB mention carries the internship qualifier', () => {
-    // MongoDB entered the content as a real claim through the internship:
-    // used via the team's API and data model, not from either shipped
-    // project. The blanket ban came from a false claim in the Android card.
-    // The claim is now true, and it is only allowed to appear in the
-    // qualified form, so it can never silently grow into a project claim.
+  test('MongoDB stays off the job-facing skills list', () => {
+    // MongoDB came in through the internship team's API, not from work the
+    // candidate owned. Keeping it off means no reader can turn it into a
+    // project or role claim. The hobby projects do not list it either.
     const prose = JSON.stringify(content);
     const mentions = prose.match(/mongo[^,"]*/gi) || [];
-    assert.ok(mentions.length > 0, 'the skills line lost the internship MongoDB exposure');
-    for (const mention of mentions) {
-      assert.ok(
-        /^MongoDB \(via team API\)/i.test(mention.trim()),
-        `"${mention}" is not the qualified internship phrase`,
-      );
-    }
+    assert.deepEqual(mentions, [], 'MongoDB crept back into the public copy');
   });
 });
 

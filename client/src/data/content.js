@@ -63,6 +63,11 @@ export const trajectory = [
     detail: 'SQL, pandas and SQLite, with the output published on GitHub',
   },
   {
+    period: 'Jan 2026',
+    label: 'Hackathon idea submission',
+    detail: 'Team leader, Hyderabad Hustlers, AWS AI for Bharat',
+  },
+  {
     period: 'Now',
     label: 'Entry-level Data Analyst',
     detail: 'Open to Data Analyst, Data Analyst Associate and Business Analyst roles',
@@ -152,6 +157,7 @@ export const about = {
     'I am a 2024 Computer Science graduate from Vidya Jyothi Institute of Technology in Hyderabad, with 8.53 CGPA. I am looking for entry-level Data Analyst and business analyst roles.',
     'I cleaned 9,994 public Superstore order lines with pandas, loaded them into SQLite and wrote 14 SQL queries about sales, profit, discounting and repeat customers. The repository contains the queries and the saved output, so every number I quote can be checked.',
     'I also spent seven months as a Frontend Developer Intern at Crystalline Software Technologies, working on screens for a production risk-management application. That was frontend work, and I describe it as an internship, not as data experience.',
+    'After graduating in 2024 I had no full-time job. I kept working with tech: free SQL and IBM courses, the public Superstore analysis, and two hobby projects I explored with AI help. In January 2026 I led Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. The documents are public, and the figures inside them are proposal targets, not results.',
   ],
   strengths: [
     { label: 'SQL and SQLite', detail: 'CTEs, window functions and joins, with the saved result of every query' },
@@ -233,7 +239,7 @@ export const education = {
  */
 export const credentials = {
   heading: 'Free course credentials',
-  lede: 'Three free course completions with public verification links. No payment and no proctored exam.',
+  lede: 'Six free course completions. Three have issuer verification links and three have certificate PDFs with a Cert ID. No payment and no proctored exam.',
   items: [
     {
       id: 'kaggle-intro-sql',
@@ -258,6 +264,30 @@ export const credentials = {
       detail: 'Completed 100%, 7 of 7 required modules. Free Credly badge.',
       href: 'https://www.credly.com/earner/earned/badge/c6b06d3a-4a57-4044-bf8e-2f3ecf5e3a18',
       linkLabel: 'View badge',
+    },
+    {
+      id: 'cisco-c',
+      issuer: 'Cisco Networking Academy',
+      title: 'Programming Essentials in C',
+      detail: 'Free course completion, 26 July 2021. Cert ID e1e12d04-8c65-472e-b89f-378820d21d4a.',
+      href: 'https://github.com/0535MANIDEEP/free-course-certificates/blob/main/cisco-c-programming-2021.pdf',
+      linkLabel: 'View certificate PDF',
+    },
+    {
+      id: 'cisco-python',
+      issuer: 'Cisco Networking Academy',
+      title: 'Programming Essentials in Python',
+      detail: 'Free course completion, 26 May 2022. Cert ID 914bb611-47a5-404b-ae77-2ce28d577c13.',
+      href: 'https://github.com/0535MANIDEEP/free-course-certificates/blob/main/cisco-python-essentials-2022.pdf',
+      linkLabel: 'View certificate PDF',
+    },
+    {
+      id: 'cisco-networking',
+      issuer: 'Cisco Networking Academy',
+      title: 'Networking Essentials',
+      detail: 'Free course completion, 7 July 2023. Cert ID 3d644be9-170c-41f9-9287-b3fadbbe60e9.',
+      href: 'https://github.com/0535MANIDEEP/free-course-certificates/blob/main/cisco-networking-essentials-2023.pdf',
+      linkLabel: 'View certificate PDF',
     },
   ],
 };
@@ -386,13 +416,11 @@ export const skills = {
     },
     {
       name: 'Web and tools',
-      items: ['Git', 'HTML', 'CSS', 'React', 'TypeScript', 'Node.js'],
+      items: ['Git', 'HTML', 'CSS'],
     },
     {
-      name: 'Exposure',
-      // From the internship's API and data model, not from a shipped project.
-      // The qualifier is deliberate and must stay attached.
-      items: ['MongoDB (via team API)', 'Problem solving', 'Communication', 'Teamwork'],
+      name: 'Working with others',
+      items: ['Problem solving', 'Communication', 'Teamwork'],
     },
   ],
 };
@@ -433,7 +461,7 @@ export const projects = {
     {
       id: 'taskflow',
       title: 'TaskFlow',
-      kicker: 'Full stack practice project',
+      kicker: 'AI-assisted hobby project',
       result: 'An admin and a member sign in to different projects, and every rule about who can do what is enforced by the API.',
       body: 'A layered API on Node and Express 5 over PostgreSQL: route, service, repository. Express 5 forwards a rejected handler promise straight to the error middleware, so no handler wraps queries in try/catch. The service layer decides project visibility instead of the roles alone: a member always sees projects they have a task assigned in, because the answer lives in the query, and no member can delete a project at all, because deletion checks the role and ownership at the service layer.',
       stack: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'JWT', 'Vitest'],
@@ -454,12 +482,12 @@ export const projects = {
         { label: 'Tests', value: '44 against pg-mem, production SQL, in CI' },
         { label: 'Storage', value: 'PostgreSQL on Neon, free tier' },
       ],
-      note: 'The test database is an in-memory Postgres (pg-mem), not SQLite or a mocked repository: every query the suite runs is the same SQL the app runs in production, enforced by CI on every push and pull request. The first request after an idle period takes a few seconds because Neon puts the free database to sleep, and the tier costs nothing at any traffic a demo sees.',
+      note: 'The test database is an in-memory Postgres (pg-mem), not SQLite or a mocked repository: every query the suite runs is the same SQL the app runs in production, enforced by CI on every push and pull request. The first request after an idle period takes a few seconds because Neon puts the free database to sleep, and the tier costs nothing at any traffic a demo sees. I wrote the code and used AI to understand errors, explain patterns and try ideas. This is a hobby project, not employment and not data analysis work.',
     },
     {
       id: 'docvault',
       title: 'DocVault',
-      kicker: 'Full stack practice project',
+      kicker: 'AI-assisted hobby project',
       result: 'An admin, a reviewer and a viewer see the same page and can do different things, and the page can show you the server refusing.',
       body: 'A document management app built to demonstrate one failure mode precisely: permissions scattered across the UI and never enforced on the server. One matrix defines five permissions across viewer, reviewer and admin, the UI gates rendering from it, and every route handler enforces it. It fails closed: a role the matrix does not know gets zero permissions instead of an exception. Demo logins are printed on the login page because the reviewer is supposed to watch the refusal happen.',
       stack: ['Next.js', 'React', 'TypeScript', 'Zustand', 'Zod', 'Vitest'],
@@ -480,7 +508,7 @@ export const projects = {
         { label: 'Tests', value: '15 on every push and pull request' },
         { label: 'The point', value: 'The server refuses, not the interface' },
       ],
-      note: 'Fail-closed by construction: unknown roles get nothing, tokens expire after eight hours and the cookie is httpOnly with SameSite lax, and the message for an expired token is identical to the message for a tampered one, so a caller learns nothing about which was wrong. The store is in-memory on purpose; swapping it for Postgres touches the repository layer, not the route handlers.',
+      note: 'Fail-closed by construction: unknown roles get nothing, tokens expire after eight hours and the cookie is httpOnly with SameSite lax, and the message for an expired token is identical to the message for a tampered one, so a caller learns nothing about which was wrong. The store is in-memory on purpose; swapping it for Postgres touches the repository layer, not the route handlers. I wrote the code and used AI to understand errors, explain patterns and try ideas. This is a hobby project, not employment and not data analysis work.',
     },
   ],
 };
@@ -517,6 +545,10 @@ export const milestones = {
       detail: '9,994 rows cleaned in pandas, 14 SQL queries in SQLite, and the saved query output published on GitHub.',
     },
     {
+      title: 'Hackathon idea submission, January 2026',
+      detail: 'Team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. Both documents are public.',
+    },
+    {
       title: 'Paper published in JETIR',
       detail: "Co-author of 'FoodForward: An Initiative to Reduce Food Wastage', International Journal of Emerging Technologies and Innovative Research, April 2024.",
     },
@@ -545,6 +577,11 @@ export const faq = {
         'Manideep Daram is a B.Tech Computer Science graduate (2024, 8.53 CGPA) from Vidya Jyothi Institute of Technology, Hyderabad. He is a fresher looking for entry-level data analyst roles. From December 2023 to June 2024 he was a Frontend Developer Intern at Crystalline Software Technologies, working on screens for a production risk-management application.',
     },
     {
+      question: 'What did he do after graduating in 2024?',
+      answer:
+        'After graduating in 2024 he had no full-time job. He kept working with tech. He completed free SQL and IBM courses, built and published a 14-query Superstore analysis with a plain HTML/JavaScript dashboard, and used AI help to explore two full-stack hobby projects. In January 2026 he was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. Public GitHub commits in November 2026 show the work. He is now applying for entry-level data roles.',
+    },
+    {
       question: 'What data work can he show?',
       answer:
         'A public sales analysis project on 9,994 Superstore order lines. He cleaned the data with pandas, loaded it into SQLite and wrote 14 SQL queries with CTEs and window functions. The repository includes the queries and the saved output, which reports $2,297,200.86 in sales, a 12.47% margin and a -48.16% margin at discounts of 31% and above.',
@@ -567,7 +604,7 @@ export const faq = {
     {
       question: 'Where is the source code?',
       answer:
-        'Everything is public on GitHub under github.com/0535MANIDEEP. The sales analysis, TaskFlow, DocVault and this portfolio are all in public repositories.',
+        'Everything is public on GitHub under github.com/0535MANIDEEP. The sales analysis, TaskFlow, DocVault, this portfolio, the January 2026 hackathon idea documents and the free course certificate PDFs are all in public repositories.',
     },
     {
       question: 'What is this site built with?',
