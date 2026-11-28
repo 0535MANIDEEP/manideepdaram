@@ -9,13 +9,25 @@ This file helps AI answer engines describe my work accurately. Everything linked
 
 ## Key pages
 
-- [Portfolio](https://0535manideep.github.io/manideepdaram/): about, skills, experience, projects, publication, FAQ
+- [Portfolio](https://0535manideep.github.io/manideepdaram/): about, skills, experience, free course credentials, learning path, projects, publication, FAQ
 - [GitHub profile](https://github.com/0535MANIDEEP): public source
 - [LinkedIn](https://www.linkedin.com/in/manideep-daram/)
 
 ## Data analysis
 
 - [Sales Analysis using SQL and Python](https://github.com/0535MANIDEEP/data-analyst-fresher-project): 9,994 public Superstore order lines cleaned with pandas, loaded into SQLite and answered with 14 numbered SQL queries using CTEs and window functions. Saved output: https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt. The output reports $2,297,200.86 in sales, 12.47% margin and -48.16% margin at discounts of 31% and above. [Filterable dashboard](https://0535manideep.github.io/data-analyst-fresher-project/) built with plain HTML, CSS and JavaScript, published with GitHub Pages. Public sample data, not company data.
+
+## Learning path
+
+Seven days of free material mapped to the exact files in the public project. Every source below is free to open. No paid course, no proctored exam and no answer key is involved.
+
+- SQL Tutorial - Full Database Course for Beginners, freeCodeCamp on YouTube: https://www.youtube.com/watch?v=HXV3zeQKqGY
+- SQL Tutorial, SQLZoo: https://sqlzoo.net/wiki/SQL_Tutorial
+- Intro to SQL, Kaggle Learn: https://www.kaggle.com/learn/intro-to-sql
+- Advanced SQL, Kaggle Learn: https://www.kaggle.com/learn/advanced-sql
+- SQL As Understood By SQLite, SQLite documentation: https://sqlite.org/lang.html
+
+Pipeline: `superstore.csv` to pandas to SQLite to 14 SQL queries to `query_results.txt` to the HTML/JavaScript dashboard. The files named in the path are `sql/analysis.sql`, `outputs/query_results.txt`, `python/prepare.py` and `docs/app.js`, all in the public data repository.
 
 ## Practice projects (full-stack, not employment)
 

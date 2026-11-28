@@ -24,6 +24,51 @@ export const identity = {
   availableForWork: true,
 };
 
+/**
+ * The hero identity record. This is a document about a real person, not a
+ * pretend terminal session. Every value below is already stated elsewhere on
+ * the page or in the linked profiles.
+ */
+export const identityRecord = {
+  file: 'sys://identity/manideep_daram.md',
+  status: 'STATUS: OPEN TO WORK',
+  fields: [
+    { key: 'name', value: identity.nameDisplay },
+    { key: 'role', value: identity.role },
+    { key: 'stack', value: 'SQL / Python (pandas) / SQLite' },
+    { key: 'base', value: 'Hyderabad, India' },
+  ],
+  manifest: [
+    { path: 'sql/analysis.sql', note: '14 answered questions' },
+    { path: 'python/prepare.py', note: 'pandas cleaning' },
+    { path: 'docs/app.js', note: 'dashboard filters' },
+  ],
+};
+
+/** Dated steps. Each one is a fact already on the page or in a public repo. */
+export const trajectory = [
+  {
+    period: '2020 to 2024',
+    label: 'B.Tech Computer Science',
+    detail: 'Vidya Jyothi Institute of Technology, 8.53 CGPA',
+  },
+  {
+    period: 'Dec 2023 to Jun 2024',
+    label: 'Frontend Developer Intern',
+    detail: 'Crystalline Software Technologies, Hyderabad',
+  },
+  {
+    period: 'Jul 2024 to present',
+    label: 'Public data practice',
+    detail: 'SQL, pandas and SQLite, with the output published on GitHub',
+  },
+  {
+    period: 'Now',
+    label: 'Entry-level Data Analyst',
+    detail: 'Open to Data Analyst, Data Analyst Associate and Business Analyst roles',
+  },
+];
+
 /** Hero. Max 4 text elements total (SS 4.7): eyebrow, headline, subtext, CTAs. */
 export const hero = {
   eyebrow: 'Open to entry-level Data Analyst roles',
@@ -214,6 +259,115 @@ export const credentials = {
       href: 'https://www.credly.com/earner/earned/badge/c6b06d3a-4a57-4044-bf8e-2f3ecf5e3a18',
       linkLabel: 'View badge',
     },
+  ],
+};
+
+/**
+ * The learning path, written so a visitor can repeat it. Every resource below
+ * is free to use and was checked in November 2026. No paid course, no proctored
+ * exam and no answer key is linked here.
+ */
+export const learningPath = {
+  heading: 'How I learned, and how to follow it',
+  lede: 'Seven days of free material, mapped to the exact files in the public project. The order is the order I would use again.',
+  file: 'sys://learning_path.md',
+  status: 'STATUS: LEARNING IN PUBLIC',
+  phases: [
+    {
+      day: 'Day 1',
+      title: 'SQL foundations',
+      detail: 'Watch the full beginner course once, then run the first SQLZoo exercises until SELECT and WHERE feel ordinary.',
+      resource: { label: 'freeCodeCamp SQL tutorial', href: 'https://www.youtube.com/watch?v=HXV3zeQKqGY' },
+      file: 'sql/analysis.sql',
+    },
+    {
+      day: 'Day 2',
+      title: 'Joins and aggregation',
+      detail: 'Work through JOIN and GROUP BY on SQLZoo, then repeat the same questions against the Superstore tables.',
+      resource: { label: 'SQLZoo tutorial', href: 'https://sqlzoo.net/wiki/SQL_Tutorial' },
+      file: 'sql/analysis.sql',
+    },
+    {
+      day: 'Day 3',
+      title: 'CTEs and window functions',
+      detail: 'Finish the Kaggle Intro and Advanced SQL lessons, then read the ranked and running total queries in the project.',
+      resource: { label: 'Kaggle Advanced SQL', href: 'https://www.kaggle.com/learn/advanced-sql' },
+      file: 'outputs/query_results.txt',
+    },
+    {
+      day: 'Day 4',
+      title: 'Cleaning with pandas',
+      detail: 'Read prepare.py line by line and run it. Change one cleaning decision and see which number moves.',
+      resource: { label: 'prepare.py source', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/python/prepare.py' },
+      file: 'python/prepare.py',
+    },
+    {
+      day: 'Day 5',
+      title: 'Querying SQLite',
+      detail: 'Open the SQLite language reference and look up each clause used in analysis.sql before running the file.',
+      resource: { label: 'SQLite language docs', href: 'https://sqlite.org/lang.html' },
+      file: 'sql/analysis.sql',
+    },
+    {
+      day: 'Day 6',
+      title: 'Building the dashboard',
+      detail: 'Read docs/app.js and trace how a filter changes the rendered KPIs. The dashboard is plain HTML and JavaScript.',
+      resource: { label: 'Dashboard source', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/docs/app.js' },
+      file: 'docs/app.js',
+    },
+    {
+      day: 'Day 7',
+      title: 'Reproduce and explain',
+      detail: 'Hide the saved output, answer the 14 questions yourself, then compare with query_results.txt and explain two findings out loud.',
+      resource: { label: 'Saved query output', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt' },
+      file: 'outputs/query_results.txt',
+    },
+  ],
+  resources: [
+    {
+      label: 'SQL Tutorial - Full Database Course for Beginners',
+      issuer: 'freeCodeCamp on YouTube',
+      use: 'A complete first pass through SQL before touching a dataset.',
+      href: 'https://www.youtube.com/watch?v=HXV3zeQKqGY',
+    },
+    {
+      label: 'SQL Tutorial',
+      issuer: 'SQLZoo',
+      use: 'Browser exercises from simple SELECT to window functions.',
+      href: 'https://sqlzoo.net/wiki/SQL_Tutorial',
+    },
+    {
+      label: 'Intro to SQL',
+      issuer: 'Kaggle Learn',
+      use: 'Short lessons and a free completion certificate.',
+      href: 'https://www.kaggle.com/learn/intro-to-sql',
+    },
+    {
+      label: 'Advanced SQL',
+      issuer: 'Kaggle Learn',
+      use: 'Joins, window functions and cleaner query structure.',
+      href: 'https://www.kaggle.com/learn/advanced-sql',
+    },
+    {
+      label: 'SQL As Understood By SQLite',
+      issuer: 'SQLite documentation',
+      use: 'The reference for the syntax used in the local database.',
+      href: 'https://sqlite.org/lang.html',
+    },
+  ],
+  pipeline: [
+    'superstore.csv',
+    'pandas',
+    'SQLite',
+    '14 SQL queries',
+    'query_results.txt',
+    'HTML/JS dashboard',
+  ],
+  repoFiles: [
+    { path: 'sql/analysis.sql', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/sql/analysis.sql' },
+    { path: 'outputs/query_results.txt', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt' },
+    { path: 'python/prepare.py', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/python/prepare.py' },
+    { path: 'docs/app.js', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/docs/app.js' },
   ],
 };
 

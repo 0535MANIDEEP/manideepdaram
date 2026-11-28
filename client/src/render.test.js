@@ -89,7 +89,7 @@ describe('the app renders', () => {
     // The projects section is in the list while Tasks flow, DocVault and the
     // Android app are all live and public. Drop it in the same commit if the
     // data or the card design ever regresses.
-    for (const id of ['hero', 'about', 'experience', 'projects', 'skills', 'education', 'credentials', 'contact']) {
+    for (const id of ['hero', 'about', 'experience', 'projects', 'skills', 'education', 'credentials', 'learning', 'contact']) {
       assert.ok(html.includes(`id="${id}"`), `section #${id} is missing from the render`);
     }
   });
@@ -581,6 +581,55 @@ describe('copy discipline', () => {
     // Stated as a rule for this site, so it is a rule with a test.
     const serialised = JSON.stringify({ projects, projectFlows });
     assert.ok(!serialised.includes('—'), 'an em dash is present in the content');
+  });
+});
+
+describe('the learning path is public and checkable', () => {
+  // Scoped to the roadmap. The FAQ already names Power BI to say he does not
+  // claim it, so checking the whole document would punish an honest denial.
+  const learningRegion = () => /<section id="learning"[\s\S]*?<\/section>/.exec(html)?.[0] ?? '';
+
+  test('the learning section is on the page', () => {
+    assert.ok(html.includes('id="learning"'), 'the roadmap section is missing from the render');
+  });
+
+  test('the roadmap links to every verified free resource', () => {
+    const section = learningRegion();
+    const links = [
+      'https://www.youtube.com/watch?v=HXV3zeQKqGY',
+      'https://sqlzoo.net/wiki/SQL_Tutorial',
+      'https://www.kaggle.com/learn/intro-to-sql',
+      'https://www.kaggle.com/learn/advanced-sql',
+      'https://sqlite.org/lang.html',
+    ];
+    for (const link of links) {
+      assert.ok(section.includes(`href="${link}"`), `the roadmap does not link ${link}`);
+    }
+  });
+
+  test('the roadmap links to the exact project files used for practice', () => {
+    const section = learningRegion();
+    for (const file of ['sql/analysis.sql', 'outputs/query_results.txt', 'python/prepare.py', 'docs/app.js']) {
+      assert.ok(section.includes(file), `the roadmap does not name ${file}`);
+    }
+  });
+
+  test('the roadmap names no paid credential and no BI platform', () => {
+    const section = learningRegion();
+    for (const term of ['Power BI', 'Tableau', 'PL-300', 'Coddy', 'Looker']) {
+      assert.ok(!section.includes(term), `the roadmap mentions ${term}`);
+    }
+  });
+
+  test('the hero identity record carries the real status and file label', () => {
+    assert.ok(html.includes('sys://identity/manideep_daram.md'), 'the identity record has no file label');
+    assert.ok(html.includes('STATUS: OPEN TO WORK'), 'the identity record has no real status');
+  });
+
+  test('the trajectory lists the four dated steps', () => {
+    for (const period of ['2020 to 2024', 'Dec 2023 to Jun 2024', 'Jul 2024 to present', 'Now']) {
+      assert.ok(html.includes(period), `the trajectory is missing ${period}`);
+    }
   });
 });
 

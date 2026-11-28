@@ -1,4 +1,4 @@
-import { about, identity } from '../data/content.js';
+import { about, identity, trajectory } from '../data/content.js';
 import { SectionHeading } from './SectionHeading.jsx';
 import { Reveal } from './Reveal.jsx';
 import { Icon } from './icons.jsx';
@@ -22,6 +22,22 @@ export function About() {
                 {paragraph}
               </p>
             ))}
+          </Reveal>
+
+          <Reveal delay={0.09} className="mt-10">
+            <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent">
+              Trajectory
+            </p>
+            <ol className="mt-5 border-l border-line-strong pl-5">
+              {trajectory.map((step) => (
+                <li key={step.period} className="relative pb-6 last:pb-0">
+                  <span className="absolute -left-[21px] top-1 h-2 w-2 rounded-full bg-accent" aria-hidden="true" />
+                  <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">{step.period}</p>
+                  <p className="mt-1 text-sm font-semibold text-primary">{step.label}</p>
+                  <p className="mt-1 text-sm leading-relaxed text-secondary">{step.detail}</p>
+                </li>
+              ))}
+            </ol>
           </Reveal>
 
           <Reveal delay={0.12} className="mt-10 flex flex-wrap gap-3">

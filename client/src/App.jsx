@@ -8,6 +8,7 @@ import { MarqueeBand } from './components/MarqueeBand.jsx';
 import { About } from './components/About.jsx';
 import { Education } from './components/Education.jsx';
 import { Credentials } from './components/Credentials.jsx';
+import { LearningPath } from './components/LearningPath.jsx';
 import { Experience } from './components/Experience.jsx';
 import { Skills } from './components/Skills.jsx';
 import { Projects } from './components/Projects.jsx';
@@ -80,6 +81,7 @@ export default function App() {
         <Experience />
         <Education />
         <Credentials />
+        <LearningPath />
         <Skills />
         <Projects onOpen={open} />
         <Research />

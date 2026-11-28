@@ -1,7 +1,7 @@
 import { motion, useReducedMotion } from 'motion/react';
 import { ArrowRight, ArrowDown, Icon } from './icons.jsx';
 import { ParticleField } from './ParticleField.jsx';
-import { hero, identity, images } from '../data/content.js';
+import { hero, identity, identityRecord, images } from '../data/content.js';
 
 const EASE = [0.16, 1, 0.3, 1];
 
@@ -44,19 +44,32 @@ export function Hero() {
           src={images.hero}
           alt=""
           fetchPriority="high"
-          className="h-full w-full object-cover opacity-[0.16]"
+          className="h-full w-full object-cover opacity-[0.12]"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/85 to-ink/55" />
+        <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/90 to-ink/60" />
         <div className="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-ink/70" />
       </div>
 
-      {/* Asymmetric split: text left, live canvas right. variance 8 forbids a
-          centred hero. (skill 4.3) */}
+      {/* The identity is presented as a record with a file name and a real
+          status. It is not a shell prompt: nothing here pretends a command
+          was typed. (variance 8, no centred hero) */}
       <div className="container-page relative grid grid-cols-1 items-center gap-12 pb-16 lg:grid-cols-12 lg:gap-8">
         <div className="lg:col-span-7 xl:col-span-6">
+          <motion.div
+            {...rise(0.06)}
+            className="flex flex-wrap items-center justify-between gap-x-5 gap-y-2 border-b border-line pb-3"
+          >
+            <span className="font-mono text-[11px] tracking-[0.14em] text-accent">
+              {identityRecord.file}
+            </span>
+            <span className="font-mono text-[11px] tracking-[0.14em] text-verified">
+              {identityRecord.status}
+            </span>
+          </motion.div>
+
           <motion.p
             {...rise(0.1)}
-            className="font-mono text-[11px] uppercase tracking-[0.2em] text-accent"
+            className="mt-7 font-mono text-[11px] uppercase tracking-[0.2em] text-accent"
           >
             {hero.eyebrow}
           </motion.p>
@@ -151,6 +164,31 @@ export function Hero() {
         <div className="relative hidden lg:col-span-5 lg:block xl:col-span-6">
           <ParticleField className="h-[540px] w-full" />
           <div className="pointer-events-none absolute inset-0 bg-gradient-to-l from-transparent via-transparent to-ink/80" />
+          <motion.div
+            {...rise(0.3)}
+            className="absolute bottom-6 left-0 right-8 rounded-surface border border-line bg-surface/95 p-5"
+          >
+            <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">Record fields</p>
+            <dl className="mt-4 space-y-2.5">
+              {identityRecord.fields.map((field) => (
+                <div key={field.key} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                  <dt className="font-mono text-[11px] text-muted">{field.key}</dt>
+                  <dd className="text-sm font-medium text-primary">{field.value}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-5 border-t border-line pt-4 font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
+              Public files
+            </p>
+            <ul className="mt-3 space-y-2">
+              {identityRecord.manifest.map((item) => (
+                <li key={item.path} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                  <span className="font-mono text-[11px] text-accent">{item.path}</span>
+                  <span className="text-xs text-secondary">{item.note}</span>
+                </li>
+              ))}
+            </ul>
+          </motion.div>
         </div>
       </div>
     </section>
