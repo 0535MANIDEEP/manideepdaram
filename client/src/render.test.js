@@ -89,7 +89,7 @@ describe('the app renders', () => {
     // The projects section is in the list while Tasks flow, DocVault and the
     // Android app are all live and public. Drop it in the same commit if the
     // data or the card design ever regresses.
-    for (const id of ['hero', 'about', 'experience', 'projects', 'skills', 'education', 'contact']) {
+    for (const id of ['hero', 'about', 'experience', 'projects', 'skills', 'education', 'credentials', 'contact']) {
       assert.ok(html.includes(`id="${id}"`), `section #${id} is missing from the render`);
     }
   });

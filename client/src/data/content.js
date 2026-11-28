@@ -182,6 +182,41 @@ export const education = {
   ],
 };
 
+/**
+ * Course completions only. Every link points to the issuer's own verification
+ * page. None of these is a proctored exam or a paid credential.
+ */
+export const credentials = {
+  heading: 'Free course credentials',
+  lede: 'Three free course completions with public verification links. No payment and no proctored exam.',
+  items: [
+    {
+      id: 'kaggle-intro-sql',
+      issuer: 'Kaggle Learn',
+      title: 'Intro to SQL',
+      detail: 'Completed 100%. Free course completion certificate.',
+      href: 'https://www.kaggle.com/learn/certification/manideepdaram/intro-to-sql',
+      linkLabel: 'Verify certificate',
+    },
+    {
+      id: 'kaggle-advanced-sql',
+      issuer: 'Kaggle Learn',
+      title: 'Advanced SQL',
+      detail: 'Completed 100%. Free course completion certificate.',
+      href: 'https://www.kaggle.com/learn/certification/manideepdaram/advanced-sql',
+      linkLabel: 'Verify certificate',
+    },
+    {
+      id: 'ibm-data-fundamentals',
+      issuer: 'IBM SkillsBuild',
+      title: 'Data Fundamentals',
+      detail: 'Completed 100%, 7 of 7 required modules. Free Credly badge.',
+      href: 'https://www.credly.com/earner/earned/badge/c6b06d3a-4a57-4044-bf8e-2f3ecf5e3a18',
+      linkLabel: 'View badge',
+    },
+  ],
+};
+
 export const skills = {
   heading: 'Skills',
   categories: [
