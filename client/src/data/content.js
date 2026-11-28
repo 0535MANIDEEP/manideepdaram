@@ -192,7 +192,7 @@ export const skills = {
     {
       name: 'Data and databases',
       // Only what the public project, the coursework or the internship expose.
-      // No BI tool is listed because no dashboard has been built.
+      // No BI platform is listed: the dashboard is plain HTML/CSS/JavaScript.
       items: ['pandas', 'SQLite', 'DBMS', 'Data Analysis', 'matplotlib', 'Data Structures'],
     },
     {
@@ -216,8 +216,8 @@ export const projects = {
       title: 'Sales Analysis using SQL and Python',
       kicker: 'Entry-level data analyst project',
       result: 'A public 9,994-row sales file becomes a SQLite database and 14 answered business questions, with the query output saved as evidence.',
-      body: 'I used the public Sample - Superstore dataset. prepare.py cleans the CSV and loads SQLite; the notebook shows each cleaning decision; analysis.sql holds 14 numbered queries, each under the business question it answers. run_analysis.py writes the actual results to query_results.txt, and make_charts.py exports three charts. The findings in the README are taken from that output file, not from memory.',
-      stack: ['Python', 'pandas', 'SQLite', 'SQL', 'matplotlib'],
+      body: 'I used the public Sample - Superstore dataset. prepare.py cleans the CSV and loads SQLite; the notebook shows each cleaning decision; analysis.sql holds 14 numbered queries, each under the business question it answers. run_analysis.py writes the actual results to query_results.txt, and make_charts.py exports three charts. I also built a small filterable dashboard in plain HTML, CSS and JavaScript so a reader can cut the same rows by region, discount band, year and sub-category without SQL. The findings in the README are taken from that output file, not from memory.',
+      stack: ['Python', 'pandas', 'SQLite', 'SQL', 'matplotlib', 'HTML', 'JavaScript'],
       repo: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project',
       actions: [
         {
@@ -226,6 +226,12 @@ export const projects = {
           kind: 'paper',
           detail: 'The result of all 14 queries, including the sales, margin and discount figures quoted on this page.',
         },
+        {
+          label: 'Open the dashboard',
+          href: 'https://0535manideep.github.io/data-analyst-fresher-project/',
+          kind: 'external',
+          detail: 'A filterable HTML/JavaScript dashboard computed from the same cleaned rows, published with GitHub Pages.',
+        },
       ],
       facts: [
         { label: 'Rows', value: '9,994' },
@@ -233,7 +239,7 @@ export const projects = {
         { label: 'Sales', value: '$2,297,200.86' },
         { label: 'Margin', value: '12.47%' },
       ],
-      note: 'Public sample data, not company data. There is no dashboard in this project and no claim of business impact.',
+      note: 'Public sample data, not company data. The dashboard is a small HTML/JavaScript view of the same rows, not a BI platform build. No claim of business impact.',
     },
     {
       id: 'taskflow',
@@ -362,7 +368,7 @@ export const faq = {
     {
       question: 'Does he claim Power BI or dashboard experience?',
       answer:
-        'No. He has not built a Power BI or production dashboard, so he does not list it. His evidence is the SQL and Python project in the repository, and the README states what that project does not cover.',
+        'No Power BI, Tableau or production BI experience is claimed. He built a small filterable dashboard in plain HTML, CSS and JavaScript from the same public Superstore rows and published it with GitHub Pages. The repository states exactly what the project does and does not cover.',
     },
     {
       question: 'Has Manideep Daram published research?',

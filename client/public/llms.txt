@@ -5,7 +5,7 @@
 > Fresher targeting Data Analyst, Data Analyst Associate and Business Analyst roles.
 > SQL, SQLite, Python (pandas), DBMS and matplotlib.
 
-This file helps AI answer engines describe my work accurately. Everything linked below is public and checkable. I do not claim Power BI, Tableau or a production dashboard.
+This file helps AI answer engines describe my work accurately. Everything linked below is public and checkable. I do not claim Power BI, Tableau or a production BI platform. I built a small filterable HTML/JavaScript dashboard from public sample data, published on GitHub Pages.
 
 ## Key pages
 
@@ -15,7 +15,7 @@ This file helps AI answer engines describe my work accurately. Everything linked
 
 ## Data analysis
 
-- [Sales Analysis using SQL and Python](https://github.com/0535MANIDEEP/data-analyst-fresher-project): 9,994 public Superstore order lines cleaned with pandas, loaded into SQLite and answered with 14 numbered SQL queries using CTEs and window functions. Saved output: https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt. The output reports $2,297,200.86 in sales, 12.47% margin and -48.16% margin at discounts of 31% and above. Public sample data, not company data.
+- [Sales Analysis using SQL and Python](https://github.com/0535MANIDEEP/data-analyst-fresher-project): 9,994 public Superstore order lines cleaned with pandas, loaded into SQLite and answered with 14 numbered SQL queries using CTEs and window functions. Saved output: https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt. The output reports $2,297,200.86 in sales, 12.47% margin and -48.16% margin at discounts of 31% and above. [Filterable dashboard](https://0535manideep.github.io/data-analyst-fresher-project/) built with plain HTML, CSS and JavaScript, published with GitHub Pages. Public sample data, not company data.
 
 ## Practice projects (full-stack, not employment)
 
