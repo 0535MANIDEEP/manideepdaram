@@ -30,7 +30,7 @@ export function Projects({ onOpen }) {
               <RevealItem key={p.id} className={SPANS[i]}>
                 <article
                   data-testid={`project-card-${p.id}`}
-                  className="edge-lit group flex h-full flex-col overflow-hidden rounded-surface bg-surface"
+                  className="edge-lit group flex h-full flex-col overflow-hidden rounded-card bg-surface"
                 >
                   {p.screenshot ? (
                     <div className="aspect-[16/10] overflow-hidden bg-ink">
@@ -44,7 +44,10 @@ export function Projects({ onOpen }) {
                   ) : null}
 
                   <div className="flex flex-1 flex-col p-7">
-                    <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent-70">
+                    <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent-70">
+                      {p.cardLabel}
+                    </p>
+                    <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
                       {p.kicker}
                     </p>
                     <h3 className="mt-3 text-xl font-bold tracking-tight text-primary sm:text-2xl">

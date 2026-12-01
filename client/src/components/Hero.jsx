@@ -67,12 +67,33 @@ export function Hero() {
             </span>
           </motion.div>
 
+          <motion.div
+            {...rise(0.08)}
+            className="mt-7 inline-flex items-center gap-2 rounded-pill border border-accent-40 bg-accent-12 px-3 py-1.5"
+          >
+            <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
+            <span className="font-mono text-[10px] tracking-[0.16em] text-accent">
+              {hero.availability}
+            </span>
+          </motion.div>
+
           <motion.p
             {...rise(0.1)}
-            className="mt-7 font-mono text-[11px] uppercase tracking-[0.2em] text-accent"
+            className="mt-5 font-mono text-[11px] uppercase tracking-[0.2em] text-accent"
           >
             {hero.eyebrow}
           </motion.p>
+
+          <motion.div
+            {...rise(0.12)}
+            className="mt-2 font-display text-lg font-bold tracking-tight text-primary"
+          >
+            <span className="greeting-rotor" aria-hidden="true">
+              {hero.greetings.map((greeting) => (
+                <span key={greeting}>{greeting}</span>
+              ))}
+            </span>
+          </motion.div>
 
           <h1
             data-testid="hero-headline"

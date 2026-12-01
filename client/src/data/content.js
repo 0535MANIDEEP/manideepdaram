@@ -12,9 +12,10 @@
 export const identity = {
   name: 'Manideep Daram',
   nameDisplay: 'MANIDEEP DARAM',
+  systemLabel: 'md.sys // fresher',
   initials: 'MD',
-  role: 'Data Analyst (Fresher)',
-  roleStack: ['SQL', 'Python (pandas)', 'DBMS'],
+  role: 'B.Tech CSE Fresher (2024)',
+  roleStack: ['SQL', 'Python', 'Web'],
   location: 'Hyderabad, Telangana, India',
   email: 'manideepdaram@gmail.com',
   phone: '+917386296828',
@@ -32,6 +33,7 @@ export const identity = {
 export const identityRecord = {
   file: 'sys://identity/manideep_daram.md',
   status: 'STATUS: OPEN TO WORK',
+  idCard: 'ID_CARD // FRESHER',
   fields: [
     { key: 'name', value: identity.nameDisplay },
     { key: 'role', value: identity.role },
@@ -53,7 +55,7 @@ export const trajectory = [
     detail: 'Vidya Jyothi Institute of Technology, 8.53 CGPA',
   },
   {
-    period: 'Dec 2023 to Jun 2024',
+    period: 'Dec 2023 to May 2024',
     label: 'Frontend Developer Intern',
     detail: 'Crystalline Software Technologies, Hyderabad',
   },
@@ -69,17 +71,19 @@ export const trajectory = [
   },
   {
     period: 'Now',
-    label: 'Entry-level Data Analyst',
-    detail: 'Open to Data Analyst, Data Analyst Associate and Business Analyst roles',
+    label: 'Open to entry-level roles',
+    detail: 'SQL, Python, Git, HTML and CSS',
   },
 ];
 
 /** Hero. Max 4 text elements total (SS 4.7): eyebrow, headline, subtext, CTAs. */
 export const hero = {
-  eyebrow: 'Open to entry-level Data Analyst roles',
+  availability: 'AVAILABLE FOR ENTRY-LEVEL ROLES',
+  greetings: ['Hello', 'नमस्ते', 'నమస్కారం'],
+  eyebrow: 'Open to entry-level roles',
   headlineLines: ['MANIDEEP', 'DARAM'],
   subtext:
-    'B.Tech Computer Science graduate (2024), 8.53 CGPA, Hyderabad. 9,994 public sales rows cleaned with pandas and analysed with SQL in SQLite. Seven-month frontend internship.',
+    'B.Tech CSE graduate (2024), Hyderabad. SQL, Python (pandas), SQLite, Git, HTML and CSS. Six-month frontend internship. Public SQL and Python project with 14 queries and a plain HTML, CSS and JavaScript dashboard. Open to entry-level roles.',
   primaryCta: { label: 'Request Resume', target: '#contact' },
   secondaryCta: { label: 'View Projects', target: '#projects' },
 };
@@ -135,7 +139,7 @@ export const projectFlows = {
 /** Metrics band sits directly under the hero, never inside it (SS 4.7). */
 export const metrics = [
   { value: '8.53', label: 'B.Tech CGPA', sub: 'out of 10.0' },
-  { value: '7 months', label: 'Frontend internship', sub: 'Dec 2023 to Jun 2024' },
+  { value: '6 months', label: 'Frontend internship', sub: 'Dec 2023 to May 2024' },
   { value: '9,994', label: 'Rows cleaned', sub: 'public sales data' },
   { value: '2024', label: 'Graduate', sub: 'Vidya Jyothi Institute' },
 ];
@@ -154,9 +158,9 @@ export const marqueeItems = [
 export const about = {
   heading: 'I start with the data and write down what I did',
   body: [
-    'I am a 2024 Computer Science graduate from Vidya Jyothi Institute of Technology in Hyderabad, with 8.53 CGPA. I am looking for entry-level Data Analyst and business analyst roles.',
+    'I am a 2024 Computer Science graduate from Vidya Jyothi Institute of Technology in Hyderabad, with 8.53 CGPA. I am open to entry-level roles. My core skills are SQL, Python (pandas), SQLite, Git, HTML and CSS.',
     'I cleaned 9,994 public Superstore order lines with pandas, loaded them into SQLite and wrote 14 SQL queries about sales, profit, discounting and repeat customers. The repository contains the queries and the saved output, so every number I quote can be checked.',
-    'I also spent seven months as a Frontend Developer Intern at Crystalline Software Technologies, working on screens for a production risk-management application. That was frontend work, and I describe it as an internship, not as data experience.',
+    'I also spent six months as a Frontend Developer Intern at Crystalline Software Technologies, working on screens for a production risk-management application. That was frontend work, and I describe it as an internship, not as data experience.',
     'After graduating in 2024 I had no full-time job. I kept working with tech: free SQL and IBM courses, the public Superstore analysis, and two hobby projects I explored with AI help. In January 2026 I led Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. The documents are public, and the figures inside them are proposal targets, not results.',
   ],
   strengths: [
@@ -187,7 +191,7 @@ export const experience = {
       company: 'Crystalline Software Technologies',
       location: 'Hyderabad, India',
       role: 'Frontend Developer Intern',
-      period: 'Dec 2023 to Jun 2024',
+      period: 'Dec 2023 to May 2024',
       bullets: [
         { label: 'Worked on screens for a production risk-management application.' },
         {
@@ -211,7 +215,7 @@ export const experience = {
       period: 'Jul 2024 to Present',
       bullets: [
         { label: 'Cleaned 9,994 public Superstore order lines with pandas, loaded them into SQLite and wrote 14 SQL queries with the output saved as evidence.' },
-        { label: 'Continued with Git, SQL and problem solving while applying for entry-level data roles.' },
+        { label: 'Continued with Git, SQL and problem solving while applying for entry-level roles.' },
       ],
     },
   ],
@@ -431,7 +435,8 @@ export const projects = {
     {
       id: 'sales-analysis',
       title: 'Sales Analysis using SQL and Python',
-      kicker: 'Entry-level data analyst project',
+      cardLabel: 'SOURCE + SQL + DASHBOARD',
+      kicker: 'Public SQL and Python project',
       result: 'A public 9,994-row sales file becomes a SQLite database and 14 answered business questions, with the query output saved as evidence.',
       body: 'I used the public Sample - Superstore dataset. prepare.py cleans the CSV and loads SQLite; the notebook shows each cleaning decision; analysis.sql holds 14 numbered queries, each under the business question it answers. run_analysis.py writes the actual results to query_results.txt, and make_charts.py exports three charts. I also built a small filterable dashboard in plain HTML, CSS and JavaScript so a reader can cut the same rows by region, discount band, year and sub-category without SQL. The findings in the README are taken from that output file, not from memory.',
       stack: ['Python', 'pandas', 'SQLite', 'SQL', 'matplotlib', 'HTML', 'JavaScript'],
@@ -461,6 +466,7 @@ export const projects = {
     {
       id: 'taskflow',
       title: 'TaskFlow',
+      cardLabel: 'HOBBY PROJECT + AI HELP',
       kicker: 'AI-assisted hobby project',
       result: 'An admin and a member sign in to different projects, and every rule about who can do what is enforced by the API.',
       body: 'A layered API on Node and Express 5 over PostgreSQL: route, service, repository. Express 5 forwards a rejected handler promise straight to the error middleware, so no handler wraps queries in try/catch. The service layer decides project visibility instead of the roles alone: a member always sees projects they have a task assigned in, because the answer lives in the query, and no member can delete a project at all, because deletion checks the role and ownership at the service layer.',
@@ -487,6 +493,7 @@ export const projects = {
     {
       id: 'docvault',
       title: 'DocVault',
+      cardLabel: 'HOBBY PROJECT + AI HELP',
       kicker: 'AI-assisted hobby project',
       result: 'An admin, a reviewer and a viewer see the same page and can do different things, and the page can show you the server refusing.',
       body: 'A document management app built to demonstrate one failure mode precisely: permissions scattered across the UI and never enforced on the server. One matrix defines five permissions across viewer, reviewer and admin, the UI gates rendering from it, and every route handler enforces it. It fails closed: a role the matrix does not know gets zero permissions instead of an exception. Demo logins are printed on the login page because the reviewer is supposed to watch the refusal happen.',
@@ -557,7 +564,7 @@ export const milestones = {
       detail: 'Graduated Computer Science from Vidya Jyothi Institute of Technology.',
     },
     {
-      title: 'Seven months in a product team',
+      title: 'Six months in a product team',
       detail: 'Worked on screens for a production risk-management application as a frontend intern.',
     },
   ],
@@ -574,12 +581,12 @@ export const faq = {
     {
       question: 'Who is Manideep Daram?',
       answer:
-        'Manideep Daram is a B.Tech Computer Science graduate (2024, 8.53 CGPA) from Vidya Jyothi Institute of Technology, Hyderabad. He is a fresher looking for entry-level data analyst roles. From December 2023 to June 2024 he was a Frontend Developer Intern at Crystalline Software Technologies, working on screens for a production risk-management application.',
+        'Manideep Daram is a B.Tech Computer Science graduate (2024, 8.53 CGPA) from Vidya Jyothi Institute of Technology, Hyderabad. He is a fresher open to entry-level roles. From December 2023 to May 2024 he was a Frontend Developer Intern at Crystalline Software Technologies, working on screens for a production risk-management application.',
     },
     {
       question: 'What did he do after graduating in 2024?',
       answer:
-        'After graduating in 2024 he had no full-time job. He kept working with tech. He completed free SQL and IBM courses, built and published a 14-query Superstore analysis with a plain HTML/JavaScript dashboard, and used AI help to explore two full-stack hobby projects. In January 2026 he was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. Public GitHub commits in November 2026 show the work. He is now applying for entry-level data roles.',
+        'After graduating in 2024 he had no full-time job. He kept working with tech. He completed free SQL and IBM courses, built and published a 14-query Superstore analysis with a plain HTML/JavaScript dashboard, and used AI help to explore two hobby web projects. In January 2026 he was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. Public GitHub commits in November 2026 show the work. He is now applying for entry-level roles.',
     },
     {
       question: 'What data work can he show?',
@@ -589,7 +596,7 @@ export const faq = {
     {
       question: 'Is Manideep Daram available for hire?',
       answer:
-        'Yes. He is open to entry-level Data Analyst, Data Analyst Associate and Business Analyst roles in Hyderabad, Pune, Chennai, Bengaluru or remote. The fastest routes are the contact form on this page or email at manideepdaram@gmail.com.',
+        'Yes. He is open to entry-level roles in Hyderabad, Pune, Chennai, Bengaluru or remote. The fastest routes are the contact form on this page or email at manideepdaram@gmail.com.',
     },
     {
       question: 'Does he claim Power BI or dashboard experience?',
@@ -617,12 +624,18 @@ export const faq = {
 export const contact = {
   heading: 'Want to hire me? Request my resume.',
   body: 'Tell me the role you are hiring for and I will send you my resume, along with anything relevant to that position.',
+  channels: [
+    { name: 'LinkedIn', value: 'linkedin.com/in/manideep-daram', href: identity.linkedin, testId: 'contact-channel-linkedin' },
+    { name: 'GitHub', value: 'github.com/0535MANIDEEP', href: identity.github, testId: 'contact-channel-github' },
+    { name: 'Email', value: identity.email, href: `mailto:${identity.email}`, testId: 'contact-channel-email' },
+    { name: 'Phone', value: identity.phone, href: identity.phoneHref, testId: 'contact-channel-phone' },
+  ],
   fields: {
     name: { label: 'Full name', placeholder: 'Priya Sharma', testId: 'contact-form-name' },
     email: { label: 'Email address', placeholder: 'priya@company.com', testId: 'contact-form-email' },
     role: {
       label: 'Role you are hiring for',
-      placeholder: 'Data Analyst',
+      placeholder: 'Entry-level role',
       testId: 'contact-form-role',
       required: true,
     },
@@ -665,8 +678,7 @@ export const footer = {
  * adding an item without checking that fails the build rather than shipping
  * a broken header.
  *
- * There is no Projects link while that section is switched off. A link to a
- * section that is not on the page scrolls nowhere, which reads as a dead link.
+ * Projects is a real section again, so its nav link stays.
  */
 export const nav = [
   { label: 'About', target: '#about', testId: 'nav-link-about' },

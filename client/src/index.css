@@ -90,6 +90,7 @@
      This is the documented mixed rule permitted by skill 4.4. */
   --radius-surface: 4px;
   --radius-control: 4px;
+  --radius-card: 18px;
   --radius-pill: 999px;
 
   /* Layout */
@@ -190,6 +191,12 @@
   .edge-lit:hover {
     border-color: var(--color-accent-40);
     background-color: var(--color-surface-hover);
+  }
+
+  /* Large shells for the reference-style project and skill cards. The rest of
+     the UI keeps the near-sharp surface radius. */
+  .rounded-card {
+    border-radius: var(--radius-card);
   }
 
   /* Film grain. Fixed and pointer-events-none ONLY, never on a scrolling
@@ -297,6 +304,53 @@
   }
 }
 
+
+/* The greeting rotor. All three words stay in the document, so the page is
+   readable without JavaScript and the reduced-motion fallback can show them
+   as a plain inline list instead of overlapping them. */
+.greeting-rotor {
+  display: inline-grid;
+  min-height: 1.4em;
+  vertical-align: baseline;
+}
+
+.greeting-rotor > span {
+  grid-area: 1 / 1;
+  opacity: 0;
+  animation: greeting-cycle 9s linear infinite;
+}
+
+.greeting-rotor > span:nth-child(2) {
+  animation-delay: 3s;
+}
+
+.greeting-rotor > span:nth-child(3) {
+  animation-delay: 6s;
+}
+
+@keyframes greeting-cycle {
+  0%,
+  30% {
+    opacity: 1;
+  }
+  33%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .greeting-rotor {
+    display: inline-flex;
+    gap: 0.5rem;
+    min-height: 0;
+  }
+  .greeting-rotor > span {
+    grid-area: auto;
+    opacity: 1 !important;
+    animation: none !important;
+  }
+}
 
 /* FAQ: the plus rotates 45deg into an × when the answer is open. */
 .faq-mark {

@@ -95,7 +95,7 @@ invented. To change the site, edit that one file.
 ## Projects
 
 Three, ordered by relevance to the target role. The sales analysis leads because it is
-the fresher data analyst evidence. TaskFlow and DocVault are full-stack practice
+the public SQL and Python evidence. TaskFlow and DocVault are AI-assisted hobby
 projects, not employment. Each card carries exactly two controls, **Project details**
 and **Code**, and nothing else, so the card is a choice rather than a menu of five
 equally weighted pills. Everything else lives on the detail page at
@@ -116,8 +116,8 @@ The publication is listed separately from the projects. The paper is
 
 Built to the `design-taste-frontend` skill. The rules that visibly shaped it:
 
-- One accent colour (cyan `#00F0FF`) across the whole page. Emerald appears only as the
-  "published" marker on the JETIR card.
+- One accent colour (mint `#34d399`) across the whole page. Amber (`#fbbf24`) is
+  reserved for verified markers.
 - One corner-radius system, one type scale, dark theme locked page-wide.
 - Zero em-dashes in any user-visible string.
 - The hero holds at most four text elements. Metrics sit in their own band below it.

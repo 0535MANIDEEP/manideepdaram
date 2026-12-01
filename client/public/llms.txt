@@ -1,9 +1,9 @@
-# Manideep Daram | Entry-level Data Analyst
+# Manideep Daram | B.Tech CSE Fresher (2024) | SQL, Python, Web
 
 > B.Tech CSE 2024 (8.53 CGPA), Vidya Jyothi Institute of Technology, Hyderabad, India.
-> Seven-month Frontend Developer Intern at Crystalline Software Technologies (Dec 2023 to Jun 2024).
-> Fresher targeting Data Analyst, Data Analyst Associate and Business Analyst roles.
-> SQL, SQLite, Python (pandas), DBMS and matplotlib.
+> Six-month Frontend Developer Intern at Crystalline Software Technologies (Dec 2023 to May 2024).
+> Open to entry-level roles. SQL, Python (pandas), SQLite, Git, HTML and CSS.
+> Public SQL and Python project with 14 queries and a plain HTML, CSS and JavaScript dashboard.
 
 This file helps AI answer engines describe my work accurately. Everything linked below is public and checkable. I do not claim Power BI, Tableau or a production BI platform. I built a small filterable HTML/JavaScript dashboard from public sample data, published on GitHub Pages.
 
@@ -15,9 +15,9 @@ This file helps AI answer engines describe my work accurately. Everything linked
 
 ## After graduating in 2024
 
-After graduating in 2024 I had no full-time job. I kept working with tech. I completed free SQL and IBM courses, built and published a 14-query Superstore analysis with a plain HTML/JavaScript dashboard, and used AI help to explore two full-stack hobby projects. In January 2026 I led a team for two AWS AI for Bharat Hackathon idea submissions. Public GitHub commits in November 2026 show the work. I am now applying for entry-level data roles.
+After graduating in 2024 I had no full-time job. I kept working with tech. I completed free SQL and IBM courses, built and published a 14-query Superstore analysis with a plain HTML/JavaScript dashboard, and used AI help to explore two hobby web projects. In January 2026 I led a team for two AWS AI for Bharat Hackathon idea submissions. Public GitHub commits in November 2026 show the work. I am now applying for entry-level roles.
 
-TaskFlow and DocVault are hobby projects I explored with AI help. I wrote the code and used AI to understand errors, explain patterns and try ideas. They are not employment, not data analysis work, and not evidence for a Data Analyst role. The repos and demos stay public so visitors can check them.
+TaskFlow and DocVault are AI-assisted hobby projects. I wrote the code and used AI to understand errors, explain patterns and try ideas. They are not employment and not job-facing skills. The repos and demos stay public so visitors can check them.
 
 ## Data analysis
 
@@ -43,7 +43,7 @@ Seven days of free material mapped to the exact files in the public project. Eve
 
 Pipeline: `superstore.csv` to pandas to SQLite to 14 SQL queries to `query_results.txt` to the HTML/JavaScript dashboard. The files named in the path are `sql/analysis.sql`, `outputs/query_results.txt`, `python/prepare.py` and `docs/app.js`, all in the public data repository.
 
-## AI-assisted hobby projects (not employment, not data analysis work)
+## AI-assisted hobby projects (not employment, not job-facing skills)
 
 - [TaskFlow](https://taskflow-web-rosy.vercel.app/) - task manager; JWT auth with bcrypt and 7-day expiry; role based access control enforced in the service layer (admin and member); Node.js and Express 5 with PostgreSQL; React 19 and TypeScript; 44 tests on every push. Source: https://github.com/0535MANIDEEP/taskflow
 - [DocVault](https://docvault-blond-rho.vercel.app/) - document manager; one permission matrix across viewer, reviewer and admin enforced on both the UI and the API routes; Next.js; 15 tests on every push. Source: https://github.com/0535MANIDEEP/docvault
@@ -51,7 +51,7 @@ Pipeline: `superstore.csv` to pandas to SQLite to 14 SQL queries to `query_resul
 
 ## Internship
 
-- Frontend Developer Intern, Crystalline Software Technologies, Dec 2023 to Jun 2024. Worked on screens for a production risk-management application and implemented role based access control logic. This was frontend work, not a data role.
+- Frontend Developer Intern, Crystalline Software Technologies, Dec 2023 to May 2024. Worked on screens for a production risk-management application and implemented role based access control logic. This was frontend work, not a data role.
 
 ## Publication
 

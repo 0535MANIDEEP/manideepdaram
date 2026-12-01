@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { List, X } from './icons.jsx';
-import { Monogram } from './Monogram.jsx';
 import { nav, identity } from '../data/content.js';
 
 export function Header() {
@@ -43,15 +42,10 @@ export function Header() {
         <a
           href="#top"
           data-testid="nav-brand-logo"
-          className="flex min-w-0 shrink items-center gap-3"
+          className="flex min-w-0 shrink items-center rounded-pill border border-line-strong bg-ink/70 px-3 py-1.5 backdrop-blur-sm"
         >
-          <Monogram size={34} />
-          {/* Always visible, not hidden below sm. When this was hidden on
-              mobile the monogram glyphs were the only rendered text in the
-              link, which broke the accessible-name-matches-visible-label rule
-              and hid the brand from anyone reading the header on a phone. */}
-          <span className="font-display text-[15px] font-bold tracking-tight text-primary">
-            Manideep Daram
+          <span className="font-mono text-[11px] tracking-[0.14em] text-accent">
+            {identity.systemLabel}
           </span>
         </a>
 

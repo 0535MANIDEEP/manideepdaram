@@ -436,13 +436,17 @@ describe('no link in the content is smaller than a thumb can hit', () => {
     assert.ok(main.includes('mailto:'), 'the main region does not contain the contact links');
   });
 
-  test('the contact links carry a hit area that cancels its own layout', () => {
-    // py-1 alone would grow the row and overlap the next row's link, because the
-    // gap between rows is 16px. The negative margin is what makes the padding
-    // safe, so the two have to stay together.
-    assert.ok(
-      /class="[^"]*py-1[^"]*-my-1[^"]*"/.test(mainRegion()),
-      'the inline contact links lost their py-1 -my-1 pair',
+  test('the contact channel cards carry an explicit tap height', () => {
+    // The anchor wraps the whole card, so the card height is the tap height.
+    assert.equal(
+      (mainRegion().match(/data-testid="contact-channel-[^"]+"/g) ?? []).length,
+      4,
+      'the four contact channels are not all present',
+    );
+    assert.match(
+      mainRegion(),
+      /class="[^"]*min-h-\[84px\][^"]*"/,
+      'a contact channel lost its explicit tap height',
     );
   });
 });
@@ -512,11 +516,10 @@ describe('the project detail page', () => {  for (const project of projects.item
   });
 });
 
-describe('the internship carries the site while the project section is off', () => {
-  // The projects section is switched off until the next projects are live, so
-  // the experience entry is the only work on the page. It has to be complete
-  // and it has to be checkable, which is why the access control bullet
-  // carries a public build beside it.
+describe('the internship stays checkable beside the projects', () => {
+  // The internship is the only employment entry on the page. It has to be
+  // complete and checkable, which is why the access control bullet carries a
+  // public build beside it.
   const experience = content.experience;
 
   test('the experience section is on the page', () => {
@@ -529,8 +532,13 @@ describe('the internship carries the site while the project section is off', () 
     assert.match(internship.company, /Crystalline/i);
     assert.match(internship.role, /Frontend/i);
     assert.match(internship.period, /Dec 2023/);
-    assert.match(internship.period, /Jun 2024/);
+    assert.match(internship.period, /May 2024/);
     assert.ok(internship.bullets.length >= 4, 'the internship entry is thin');
+    assert.ok(html.includes('6 months'), 'the rendered internship does not say six months');
+    assert.ok(
+      !/seven months|seven-month|7 months|Jun 2024|June 2024/i.test(html + JSON.stringify(content)),
+      'a seven-month internship wording is still present',
+    );
   });
 
   test('the access control bullet carries a public build beside it', () => {
@@ -571,7 +579,7 @@ describe('the internship carries the site while the project section is off', () 
 describe('copy discipline', () => {
   test('no em dashes anywhere in the content', () => {
     // Stated as a rule for this site, so it is a rule with a test.
-    const serialised = JSON.stringify({ projects, projectFlows });
+    const serialised = JSON.stringify(content);
     assert.ok(!serialised.includes('—'), 'an em dash is present in the content');
   });
 });
@@ -619,8 +627,177 @@ describe('the learning path is public and checkable', () => {
   });
 
   test('the trajectory lists the four dated steps', () => {
-    for (const period of ['2020 to 2024', 'Dec 2023 to Jun 2024', 'Jul 2024 to present', 'Now']) {
+    for (const period of ['2020 to 2024', 'Dec 2023 to May 2024', 'Jul 2024 to present', 'Now']) {
       assert.ok(html.includes(period), `the trajectory is missing ${period}`);
+    }
+  });
+});
+
+describe('the reference composition, told with only verified facts', () => {
+  test('the hero carries an availability pill and three known greetings', () => {
+    assert.ok(
+      html.includes('AVAILABLE FOR ENTRY-LEVEL ROLES'),
+      'the hero has no availability pill',
+    );
+    for (const greeting of ['Hello', 'नमस्ते', 'నమస్కారం']) {
+      assert.ok(html.includes(greeting), `the hero is missing the greeting ${greeting}`);
+    }
+  });
+
+  test('the greeting rotor is decorative for assistive technology', () => {
+    assert.match(
+      html,
+      /class="greeting-rotor" aria-hidden="true"/,
+      'the three rotor words are all announced even though only one is visible',
+    );
+  });
+
+  test('the identity card is labelled as a fresher record', () => {
+    assert.ok(html.includes('ID_CARD // FRESHER'), 'the identity card has no fresher label');
+  });
+
+  test('the nav brand uses a system label, not the reference version', () => {
+    assert.ok(html.includes('md.sys // fresher'), 'the nav brand has no system label');
+  });
+
+  test('the sections render in the approved order', () => {
+    const expected = [
+      'hero',
+      'about',
+      'projects',
+      'experience',
+      'education',
+      'credentials',
+      'learning',
+      'skills',
+      'research',
+      'milestones',
+      'faq',
+      'contact',
+    ];
+    const rendered = [...html.matchAll(/<section[^>]*\bid="([^"]+)"/g)].map((m) => m[1]);
+    assert.deepEqual(rendered, expected, 'a section was inserted, removed or moved');
+  });
+
+  test('project cards name what they actually are', () => {
+    assert.ok(
+      html.includes('SOURCE + SQL + DASHBOARD'),
+      'the data project has no truthful architecture label',
+    );
+    const hobby = html.match(/HOBBY PROJECT \+ AI HELP/g) ?? [];
+    assert.equal(hobby.length, 2, `expected two hobby labels, found ${hobby.length}`);
+  });
+
+  test('the contact section offers four real channel cards', () => {
+    const cards = html.match(/data-testid="contact-channel-[^"]+"/g) ?? [];
+    assert.equal(cards.length, 4, `expected four contact channels, found ${cards.length}`);
+    for (const href of [
+      content.identity.linkedin,
+      content.identity.github,
+      `mailto:${content.identity.email}`,
+      content.identity.phoneHref,
+    ]) {
+      assert.ok(html.includes(`href="${href}"`), `the contact channels omit ${href}`);
+    }
+  });
+
+  test('the footer offers a back-to-top link', () => {
+    assert.ok(html.includes('data-testid="back-to-top"'), 'the footer has no back-to-top link');
+  });
+
+  test('no reference-site identity appears on the page', () => {
+    for (const borrowed of [
+      'DEPLOYED ARCHITECTURE',
+      'Rishi Mistry',
+      'dev.sys // v2.6',
+      'production-ready',
+      'v2.6',
+    ]) {
+      assert.ok(!html.includes(borrowed), `the page borrowed "${borrowed}" from the reference`);
+    }
+  });
+
+  test('banned tools and credentials stay out of the new composition', () => {
+    // The FAQ names Power BI to deny it, so the check is scoped to the new
+    // composition regions and the page chrome instead of the whole document.
+    const sections = ['hero', 'projects', 'skills', 'contact']
+      .map(
+        (id) =>
+          new RegExp(`<section\\b[^>]*\\bid="${id}"[\\s\\S]*?<\\/section>`).exec(html)?.[0] ?? '',
+      )
+      .join('');
+    const chrome = [
+      /<header[\s\S]*?<\/header>/.exec(html)?.[0] ?? '',
+      /<footer[\s\S]*?<\/footer>/.exec(html)?.[0] ?? '',
+    ].join('');
+    const composed = sections + chrome;
+
+    for (const term of [
+      'Power BI',
+      'Looker',
+      'Tableau',
+      'Metabase',
+      'GA4',
+      'Google Analytics',
+      'LinkedIn Assessment',
+      'paid course',
+      'DEPLOYED ARCHITECTURE',
+      'production-ready',
+    ]) {
+      assert.ok(!composed.includes(term), `a banned term leaked into the composition: ${term}`);
+    }
+  });
+});
+
+describe('fresher-first public copy', () => {
+  test('the hero carries the approved fresher headline', () => {
+    assert.ok(
+      html.includes('B.Tech CSE Fresher (2024)'),
+      'the hero does not use the approved fresher headline',
+    );
+    assert.ok(html.includes('SQL / Python / Web'), 'the hero does not show the three skill areas');
+  });
+
+  test('no data analyst role label remains on the page', () => {
+    for (const term of [
+      'Data Analyst (Fresher)',
+      'Entry-level Data Analyst',
+      'Data Analyst Associate',
+      'fresher Data Analyst',
+      'entry-level data analyst roles',
+      'entry-level data roles',
+    ]) {
+      assert.ok(!html.includes(term), `the page still uses the role label "${term}"`);
+    }
+  });
+
+  test('the document head uses the approved headline and summary', async () => {
+    const head = await fs.readFile(path.join(CLIENT_ROOT, 'index.html'), 'utf8');
+    assert.ok(
+      head.includes('B.Tech CSE Fresher (2024) | SQL, Python, Web'),
+      'the head does not carry the approved headline',
+    );
+    assert.ok(
+      head.includes('Six-month frontend internship'),
+      'the head does not carry the approved summary',
+    );
+    for (const term of ['Entry-level Data Analyst', 'Data Analyst (Fresher)']) {
+      assert.ok(!head.includes(term), `the head still says "${term}"`);
+    }
+  });
+
+  test('the static pages use the fresher byline', async () => {
+    const files = [
+      'public/llms.txt',
+      'public/writing/index.html',
+      'public/writing/two-apps-green-on-every-push/index.html',
+      'public/writing/rbac-one-matrix-two-places/index.html',
+    ];
+    for (const file of files) {
+      const text = await fs.readFile(path.join(CLIENT_ROOT, file), 'utf8');
+      assert.ok(!text.includes('fresher Data Analyst'), `${file} still uses the data analyst byline`);
+      assert.ok(!text.includes('Entry-level Data Analyst'), `${file} still uses the old title`);
+      assert.ok(!text.includes('entry-level data roles'), `${file} still points at data roles`);
     }
   });
 });

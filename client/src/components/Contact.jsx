@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { toast } from 'sonner';
 import { CircleNotch } from './icons.jsx';
-import { contact, identity } from '../data/content.js';
+import { contact } from '../data/content.js';
 import { SectionHeading } from './SectionHeading.jsx';
 import { Reveal } from './Reveal.jsx';
 import { submitResumeRequest, SubmitError } from '../lib/api.js';
@@ -111,42 +111,25 @@ export function Contact() {
           <SectionHeading title={contact.heading} lede={contact.body} id="contact-heading" />
 
           <Reveal delay={0.08}>
-            {/* Plain elements, not <dl>: a <div> wrapper between <dl> and
-                <dt>/<dd> fails the axe definition-list rule. */}
-            <div className="mt-10 space-y-4">
-              {[
-                ['Email', identity.email, `mailto:${identity.email}`],
-                ['Phone', identity.phone, identity.phoneHref],
-                ['Location', identity.location, null],
-                ['LinkedIn', 'linkedin.com/in/manideep-daram', identity.linkedin],
-              ].map(([label, value, href]) => (
-                <div key={label} className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:gap-6">
-                  <p className="w-24 shrink-0 font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
-                    {label}
-                  </p>
-                  <p className="text-sm text-primary">
-                    {href ? (
-                      // py-1 with -my-1 adds 8px of tap height and cancels the
-                      // layout growth, so the hit box goes from a measured 18px to
-                      // 28px without moving anything. 18px fails the WCAG 2.2 target
-                      // size minimum of 24 by six, on the links a reader is most
-                      // likely to press: email, phone and LinkedIn. Negative margin
-                      // rather than padding alone, because these sit in a 16px gap
-                      // and padding without the cancellation would overlap the
-                      // neighbouring row's hit area.
-                      <a
-                        href={href}
-                        target={href.startsWith('http') ? '_blank' : undefined}
-                        rel={href.startsWith('http') ? 'noreferrer noopener' : undefined}
-                        className="inline-block py-1 -my-1 transition-colors hover:text-accent"
-                      >
-                        {value}
-                      </a>
-                    ) : (
-                      value
-                    )}
-                  </p>
-                </div>
+            <div className="mt-10 grid grid-cols-1 gap-3 sm:grid-cols-2">
+              {contact.channels.map((channel) => (
+                <a
+                  key={channel.name}
+                  href={channel.href}
+                  data-testid={channel.testId}
+                  target={channel.href.startsWith('http') ? '_blank' : undefined}
+                  rel={channel.href.startsWith('http') ? 'noreferrer noopener' : undefined}
+                  className="edge-lit group flex min-h-[84px] flex-col justify-between rounded-card bg-surface p-4 transition-colors duration-200 hover:border-accent-40 active:translate-y-[1px]"
+                >
+                  <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
+                    {channel.name}
+                  </span>
+                  {/* The whole card is the tap target. This keeps the value
+                      clear of the border without shifting the layout. */}
+                  <span className="inline-block py-1 -my-1 text-sm text-primary transition-colors group-hover:text-accent">
+                    {channel.value}
+                  </span>
+                </a>
               ))}
             </div>
           </Reveal>

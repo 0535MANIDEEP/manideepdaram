@@ -25,8 +25,14 @@ export function Skills() {
         >
           {skills.categories.map((cat, i) => (
             <RevealItem key={cat.name} className={SPANS[i]}>
-              <div className="edge-lit h-full rounded-surface bg-surface p-7">
-                <h3 className="text-base font-semibold text-primary">{cat.name}</h3>
+              <div className="edge-lit h-full rounded-card bg-surface p-7">
+                <div className="flex items-center gap-3">
+                  <span className="h-px w-8 bg-accent-40" aria-hidden="true" />
+                  <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
+                    Cluster {String(i + 1).padStart(2, '0')}
+                  </p>
+                </div>
+                <h3 className="mt-3 text-base font-semibold text-primary">{cat.name}</h3>
                 <ul className="mt-5 flex flex-wrap gap-2">
                   {cat.items.map((item) => (
                     <li

@@ -78,12 +78,12 @@ export default function App() {
         <MetricsBand />
         <MarqueeBand />
         <About />
+        <Projects onOpen={open} />
         <Experience />
         <Education />
         <Credentials />
         <LearningPath />
         <Skills />
-        <Projects onOpen={open} />
         <Research />
         <Milestones />
         <Faq />

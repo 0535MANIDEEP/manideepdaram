@@ -1,4 +1,4 @@
-import { identity, footer } from '../data/content.js';
+import { identity, footer, nav } from '../data/content.js';
 import { Icon } from './icons.jsx';
 
 export function Footer() {
@@ -6,7 +6,7 @@ export function Footer() {
 
   return (
     <footer className="border-t border-line bg-ink-raised">
-      <div className="container-page flex flex-col gap-10 py-14 sm:flex-row sm:items-start sm:justify-between">
+      <div className="container-page grid grid-cols-1 gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <p className="font-display text-lg font-bold tracking-tight text-primary">
             {identity.name}
@@ -18,7 +18,24 @@ export function Footer() {
         </div>
 
         <nav aria-label="Elsewhere">
-          <ul className="flex flex-wrap items-center gap-3">
+          <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">Sections</p>
+          <ul className="mt-4 space-y-2">
+            {nav.map((item) => (
+              <li key={item.label}>
+                <a
+                  href={item.target}
+                  className="inline-block py-1 -my-1 text-sm text-secondary transition-colors hover:text-accent"
+                >
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <div>
+          <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">Channels</p>
+          <ul className="mt-4 flex flex-wrap items-center gap-3">
             {footer.socials.map((s) => (
               <li key={s.name}>
                 <a
@@ -35,7 +52,18 @@ export function Footer() {
               </li>
             ))}
           </ul>
-        </nav>
+        </div>
+
+        <div className="flex flex-col items-start justify-between gap-4 sm:items-end">
+          <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">Page</p>
+          <a
+            href="#top"
+            data-testid="back-to-top"
+            className="inline-flex items-center gap-2 rounded-pill border border-line-strong px-4 py-2 font-mono text-[11px] uppercase tracking-[0.14em] text-primary transition-colors duration-200 hover:border-accent-40 hover:bg-accent-12 active:translate-y-[1px]"
+          >
+            Back to top
+          </a>
+        </div>
       </div>
 
       <div className="border-t border-line">

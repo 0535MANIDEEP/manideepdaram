@@ -18,7 +18,7 @@ export function Experience() {
       <div className="container-page">
         <SectionHeading
           title={experience.heading}
-          lede="Seven months in a product team, and what I built after it."
+          lede="Six months in a product team, and what I built after it."
           id="experience-heading"
         />
 
