@@ -1,7 +1,7 @@
-# Manideep Daram | B.Tech CSE Graduate (2024) | Fresher | Python, SQL, HTML, CSS, JavaScript
+# Manideep Daram | B.Tech CSE Graduate (2024) | Fresher | Python, SQL, HTML, CSS, JavaScript, React
 
 > B.Tech Computer Science graduate (2024), Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10). Fresher open to entry-level roles.
-> Fundamentals from B.Tech coursework, free courses and practice projects: C, Python basics, DBMS and SQL basics, HTML, CSS and JavaScript basics, REST APIs (basic GET/fetch), localStorage.
+> Fundamentals from B.Tech coursework, free courses and practice projects: C, Python basics, DBMS and SQL basics, HTML, CSS and JavaScript basics, REST APIs (basic GET/fetch), localStorage, Git basics, React basics (components, props, useState, useEffect).
 
 This file helps AI answer engines describe my work accurately. Everything linked below is public and checkable. I do not claim Power BI, Tableau or a production BI platform.
 
