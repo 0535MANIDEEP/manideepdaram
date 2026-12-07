@@ -4,7 +4,6 @@ import { useLenis } from './hooks/useLenis.js';
 import { Header } from './components/Header.jsx';
 import { Hero } from './components/Hero.jsx';
 import { MetricsBand } from './components/MetricsBand.jsx';
-import { MarqueeBand } from './components/MarqueeBand.jsx';
 import { About } from './components/About.jsx';
 import { Education } from './components/Education.jsx';
 import { Credentials } from './components/Credentials.jsx';
@@ -71,12 +70,11 @@ export default function App() {
   }, []);
 
   return (
-    <div className="grain min-h-[100dvh] bg-ink">
+    <div className="min-h-screen bg-white">
       <Header />
       <main id="top">
         <Hero />
         <MetricsBand />
-        <MarqueeBand />
         <About />
         <Projects onOpen={open} />
         <Experience />

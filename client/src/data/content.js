@@ -31,7 +31,7 @@ export const identity = {
  * the page or in the linked profiles.
  */
 export const identityRecord = {
-  file: 'sys://identity/manideep_daram.md',
+  file: 'identity/manideep_daram.md',
   status: 'STATUS: OPEN TO WORK',
   idCard: 'ID_CARD // FRESHER',
   fields: [
@@ -302,8 +302,8 @@ export const credentials = {
 export const learningPath = {
   heading: 'How I learned, and how to follow it',
   lede: 'Seven days of free material, mapped to the exact files in the public project. The order is the order I would use again.',
-  file: 'sys://learning_path.md',
-  status: 'STATUS: LEARNING IN PUBLIC',
+  file: 'learning_path.md',
+  status: 'LEARNING IN PUBLIC',
   phases: [
     {
       day: 'Day 1',

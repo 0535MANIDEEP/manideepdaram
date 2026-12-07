@@ -42,11 +42,9 @@ export function Header() {
         <a
           href="#top"
           data-testid="nav-brand-logo"
-          className="flex min-w-0 shrink items-center rounded-pill border border-line-strong bg-ink/70 px-3 py-1.5 backdrop-blur-sm"
+          className="flex min-w-0 shrink items-center"
         >
-          <span className="font-mono text-[11px] tracking-[0.14em] text-accent">
-            {identity.systemLabel}
-          </span>
+          <span className="text-[15px] font-semibold text-primary">{identity.name}</span>
         </a>
 
         {/* Desktop: must stay on one line and under 80px tall. */}

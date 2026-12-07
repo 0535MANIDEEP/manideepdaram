@@ -44,45 +44,39 @@
 
 /* ------------------------------------------------------------------
    DESIGN TOKENS
-   One accent (mint). Amber is reserved for a single semantic meaning:
-   published and confirmed status. Never decorative. (skill 4.2, 4.2 lock)
-   One radius system. One type scale. One theme: dark, locked. (4.4, 4.11)
-   Background is off-black, never #000000. (skill 9.A)
+   Light professional theme: white surfaces, slate text, navy accent.
+   Amber is reserved for published/confirmed status only.
+   One radius system. One type scale. One sans font family throughout.
 ------------------------------------------------------------------- */
 @theme {
   /* Surfaces */
-  --color-ink: #09090b;
-  --color-ink-raised: #0e0e12;
-  --color-surface: #12141a;
-  --color-surface-hover: #1a1d26;
+  --color-ink: #ffffff;
+  --color-ink-raised: #f8fafc;
+  --color-surface: #f8fafc;
+  --color-surface-hover: #f1f5f9;
 
   /* Text */
-  --color-primary: #f4f4f6;
-  --color-secondary: #a1a1aa;
-  /* Was #64748b, which measured 3.90:1 on --color-surface and failed WCAG AA
-     on every small mono label. This reads 5.4:1 on the lightest surface while
-     staying visibly recessed below --color-secondary. */
-  --color-muted: #8294a8;
+  --color-primary: #111827;
+  --color-secondary: #475569;
+  --color-muted: #64748b;
 
-  /* THE accent. Mint. */
-  --color-accent: #34d399;
-  /* Large fills and 1px strokes use these, so full-strength cyan
-     never floods a surface. */
-  --color-accent-12: rgb(52 211 153 / 0.12);
-  --color-accent-20: rgb(52 211 153 / 0.2);
-  --color-accent-40: rgb(52 211 153 / 0.4);
-  --color-accent-70: rgb(52 211 153 / 0.7);
+  /* THE accent. Navy (matches the resume). */
+  --color-accent: #1b2a4b;
+  --color-accent-12: rgb(27 42 75 / 0.08);
+  --color-accent-20: rgb(27 42 75 / 0.12);
+  --color-accent-40: rgb(27 42 75 / 0.35);
+  --color-accent-70: rgb(27 42 75 / 0.65);
 
   /* Semantic only: published / confirmed status. */
-  --color-verified: #fbbf24;
+  --color-verified: #b45309;
 
-  --color-line: rgb(255 255 255 / 0.08);
-  --color-line-strong: rgb(255 255 255 / 0.16);
+  --color-line: rgb(15 23 42 / 0.1);
+  --color-line-strong: rgb(15 23 42 / 0.2);
 
-  /* Type */
-  --font-display: 'Syne', ui-sans-serif, system-ui, sans-serif;
-  --font-body: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', monospace;
+  /* Type: one plain sans family everywhere. */
+  --font-display: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
 
   /* Radius: ONE system.
      Surfaces and inputs are near-sharp (tactical register).

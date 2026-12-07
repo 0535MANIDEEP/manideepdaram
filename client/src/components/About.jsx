@@ -1,4 +1,4 @@
-import { about, identity, identityRecord, trajectory } from '../data/content.js';
+import { about, identity, trajectory } from '../data/content.js';
 import { SectionHeading } from './SectionHeading.jsx';
 import { Reveal } from './Reveal.jsx';
 import { Icon } from './icons.jsx';
@@ -59,23 +59,7 @@ export function About() {
         </div>
 
         <div className="lg:col-span-5">
-          <Reveal delay={0.07}>
-            <div className="rounded-card border border-line bg-surface p-6">
-              <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent">
-                {identityRecord.idCard}
-              </p>
-              <dl className="mt-4 space-y-2.5">
-                {identityRecord.fields.map((field) => (
-                  <div key={field.key} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                    <dt className="font-mono text-[11px] text-muted">{field.key}</dt>
-                    <dd className="text-sm font-medium text-primary">{field.value}</dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-          </Reveal>
-
-          <Reveal delay={0.1} className="mt-4">
+          <Reveal delay={0.1}>
             <ul className="space-y-3">
               {about.strengths.map((s, i) => (
                 <li

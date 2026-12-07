@@ -605,9 +605,9 @@ describe('the learning path is public and checkable', () => {
     }
   });
 
-  test('the hero identity record carries the real status and file label', () => {
-    assert.ok(html.includes('sys://identity/manideep_daram.md'), 'the identity record has no file label');
-    assert.ok(html.includes('STATUS: OPEN TO WORK'), 'the identity record has no real status');
+  test('the hero is plain professional copy', () => {
+    assert.ok(html.includes('Manideep Daram'), 'the hero does not show the name');
+    assert.ok(!html.includes('sys://'), 'the hero still uses a terminal file label');
   });
 
   test('the trajectory lists the four dated steps', () => {
@@ -618,30 +618,27 @@ describe('the learning path is public and checkable', () => {
 });
 
 describe('the reference composition, told with only verified facts', () => {
-  test('the hero carries an availability pill and three known greetings', () => {
+  test('the hero shows availability without playful effects', () => {
     assert.ok(
-      html.includes('AVAILABLE FOR ENTRY-LEVEL ROLES'),
-      'the hero has no availability pill',
+      html.includes('Open to entry-level roles'),
+      'the hero does not state availability',
     );
-    for (const greeting of ['Hello', 'नमस्ते', 'నమస్కారం']) {
-      assert.ok(html.includes(greeting), `the hero is missing the greeting ${greeting}`);
+    for (const greeting of ['नमस्ते', 'నమస్కారం']) {
+      assert.ok(!html.includes(greeting), `the hero still shows a greeting effect: ${greeting}`);
     }
   });
 
-  test('the greeting rotor is decorative for assistive technology', () => {
-    assert.match(
-      html,
-      /class="greeting-rotor" aria-hidden="true"/,
-      'the three rotor words are all announced even though only one is visible',
-    );
+  test('there is no greeting rotor effect', () => {
+    assert.ok(!html.includes('greeting-rotor'), 'the hero still has a greeting rotor');
   });
 
-  test('the identity card is labelled as a fresher record', () => {
-    assert.ok(html.includes('ID_CARD // FRESHER'), 'the identity card has no fresher label');
+  test('the hero shows the name plainly', () => {
+    assert.ok(html.includes('Manideep Daram'), 'the hero does not show the name plainly');
+    assert.ok(!html.includes('ID_CARD'), 'the hero still shows a terminal identity card');
   });
 
-  test('the nav brand uses a system label, not the reference version', () => {
-    assert.ok(html.includes('md.sys // fresher'), 'the nav brand has no system label');
+  test('the nav brand is the plain name', () => {
+    assert.ok(!html.includes('md.sys'), 'the nav brand still uses a system label');
   });
 
   test('the sections render in the approved order', () => {
