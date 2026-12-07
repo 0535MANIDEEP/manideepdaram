@@ -83,7 +83,7 @@ export const hero = {
   eyebrow: 'Open to entry-level roles',
   headlineLines: ['MANIDEEP', 'DARAM'],
   subtext:
-    'B.Tech CSE graduate (2024), Hyderabad. Fresher open to entry-level roles. Fundamentals: C, Python basics, DBMS and SQL basics, HTML, CSS and JavaScript basics, REST APIs (basic GET/fetch), localStorage.',
+    'B.Tech CSE graduate (2024), Hyderabad. Fresher open to entry-level roles. Fundamentals: C, Python basics, DBMS and SQL basics, HTML, CSS and JavaScript basics, REST APIs (basic GET/fetch), localStorage, Git basics, React basics (components, props, useState, useEffect).',
   primaryCta: { label: 'Request Resume', target: '#contact' },
   secondaryCta: { label: 'View Projects', target: '#projects' },
 };
@@ -158,7 +158,7 @@ export const projectFlows = {
 export const metrics = [
   { value: '8.53', label: 'B.Tech CGPA', sub: 'out of 10.0' },
   { value: '6 months', label: 'Frontend internship', sub: 'Dec 2023 to May 2024' },
-  { value: '9,994', label: 'Dataset rows', sub: 'public sales data' },
+  { value: '2', label: 'Practice projects', sub: 'Student Result + Weather App' },
   { value: '2024', label: 'Graduate', sub: 'Vidya Jyothi Institute' },
 ];
 
@@ -411,6 +411,10 @@ export const skills = {
     {
       name: 'APIs and storage',
       items: ['REST APIs', 'localStorage'],
+    },
+    {
+      name: 'Tools',
+      items: ['Git'],
     },
     {
       name: 'Working with others',
