@@ -37,13 +37,13 @@ export const identityRecord = {
   fields: [
     { key: 'name', value: identity.nameDisplay },
     { key: 'role', value: identity.role },
-    { key: 'stack', value: 'Python / SQL / HTML / CSS' },
+    { key: 'stack', value: 'Python / SQL / HTML / CSS / JavaScript' },
     { key: 'base', value: 'Hyderabad, India' },
   ],
   manifest: [
-    { path: 'sql/analysis.sql', note: 'AI-assisted practice project' },
-    { path: 'python/prepare.py', note: 'AI-assisted practice project' },
-    { path: 'docs/app.js', note: 'AI-assisted practice project' },
+    { path: 'student_result.py', note: 'Practice project' },
+    { path: 'weather-app/script.js', note: 'Practice project' },
+    { path: 'student-result-web/index.html', note: 'Practice project' },
   ],
 };
 
@@ -111,7 +111,7 @@ export const projectFlows = {
       { icon: 'drop', label: 'The raw file', detail: '9,994 public Superstore order lines, kept unchanged as superstore.csv' },
       { icon: 'code', label: 'Cleaning in pandas', detail: 'Dates parsed, text trimmed, duplicates checked, derived columns added, negative profits kept' },
       { icon: 'list', label: 'Queries in SQLite', detail: 'Fourteen numbered SQL statements in an AI-assisted practice project' },
-      { icon: 'chartLine', label: 'Output saved', detail: 'Every query result written to query_results.txt and three charts exported with matplotlib' },
+      { icon: 'chartLine', label: 'Output saved', detail: 'Results saved in the project and shown on the page' },
     ],
   },
   'student-result': {
@@ -310,21 +310,21 @@ export const learningPath = {
       title: 'SQL foundations',
       detail: 'Watch the full beginner course once, then run the first SQLZoo exercises until SELECT and WHERE feel ordinary.',
       resource: { label: 'freeCodeCamp SQL tutorial', href: 'https://www.youtube.com/watch?v=HXV3zeQKqGY' },
-      file: 'sql/analysis.sql',
+      file: 'schema.sql',
     },
     {
       day: 'Day 2',
       title: 'Basic SELECT queries',
       detail: 'Work through SELECT and WHERE exercises, then read the queries in the practice project.',
       resource: { label: 'SQLZoo tutorial', href: 'https://sqlzoo.net/wiki/SQL_Tutorial' },
-      file: 'sql/analysis.sql',
+      file: 'schema.sql',
     },
     {
       day: 'Day 3',
       title: 'Reading SQL queries',
       detail: 'Finish the Kaggle Intro to SQL lessons, then read the queries in the project.',
-      resource: { label: 'Saved query output', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt' },
-      file: 'outputs/query_results.txt',
+      resource: { label: 'GitHub profile', href: 'https://github.com/0535MANIDEEP' },
+      file: 'student_result.py',
     },
     {
       day: 'Day 4',
@@ -386,10 +386,10 @@ export const learningPath = {
     'Public source on GitHub',
   ],
   repoFiles: [
-    { path: 'sql/analysis.sql', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/sql/analysis.sql' },
-    { path: 'outputs/query_results.txt', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt' },
-    { path: 'python/prepare.py', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/python/prepare.py' },
-    { path: 'docs/app.js', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/docs/app.js' },
+    { path: 'schema.sql', href: 'https://github.com/0535MANIDEEP/student-result-calculator/blob/main/schema.sql' },
+    { path: 'student_result.py', href: 'https://github.com/0535MANIDEEP/student-result-calculator/blob/main/student_result.py' },
+    { path: 'weather-app/script.js', href: 'https://github.com/0535MANIDEEP/weather-app/blob/main/script.js' },
+    { path: 'weather-app/index.html', href: 'https://github.com/0535MANIDEEP/weather-app/blob/main/index.html' },
   ],
 };
 
@@ -430,17 +430,17 @@ export const projects = {
       result: 'Enter marks for 5 subjects and get the total, percentage and grade.',
       body: 'A simple command-line program: enter a student name and marks for 5 subjects, then the program calculates the total, percentage and grade, saves the result in SQLite, and prints all students by percentage. Built to practice Python basics and SQL basics from college subjects.',
       stack: ['Python', 'SQLite', 'SQL'],
-      repo: 'https://github.com/0535MANIDEEP',
+      repo: 'https://github.com/0535MANIDEEP/student-result-calculator',
       actions: [
         {
           label: 'See the approach',
-          href: 'https://github.com/0535MANIDEEP',
+          href: 'https://github.com/0535MANIDEEP/student-result-calculator',
           kind: 'paper',
           detail: 'Practice projects are public on the GitHub profile so a reader can open the source and run them.',
         },
         {
           label: 'Run it yourself',
-          href: 'https://github.com/0535MANIDEEP',
+          href: 'https://github.com/0535MANIDEEP/student-result-calculator/blob/main/README.md',
           kind: 'external',
           detail: 'Run student_result.py with Python 3 and type a name plus five marks to see the total, percentage and grade.',
         },
@@ -461,17 +461,17 @@ export const projects = {
       result: 'Search a city and get its current weather from a free REST API.',
       body: 'Type a city name: a first GET request to the geocoding API returns latitude and longitude, then a second GET request to the forecast API returns current temperature, weather code and wind speed. The last result is saved in localStorage and shown again on reload without a new API call.',
       stack: ['JavaScript', 'REST API', 'localStorage', 'HTML', 'CSS'],
-      repo: 'https://github.com/0535MANIDEEP',
+      repo: 'https://github.com/0535MANIDEEP/weather-app',
       actions: [
         {
           label: 'See the approach',
-          href: 'https://github.com/0535MANIDEEP',
+          href: 'https://github.com/0535MANIDEEP/weather-app',
           kind: 'paper',
           detail: 'Practice projects are public on the GitHub profile so a reader can open the source and run them.',
         },
         {
           label: 'Run it yourself',
-          href: 'https://github.com/0535MANIDEEP',
+          href: 'https://github.com/0535MANIDEEP/weather-app/blob/main/README.md',
           kind: 'external',
           detail: 'Serve the folder locally, type a city name, and watch the two API calls fill in temperature, weather and wind.',
         },
