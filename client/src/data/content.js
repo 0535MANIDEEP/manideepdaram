@@ -15,7 +15,7 @@ export const identity = {
   systemLabel: 'md.sys // fresher',
   initials: 'MD',
   role: 'B.Tech CSE Graduate (2024) | Fresher',
-  roleStack: ['Python', 'SQL', 'HTML', 'CSS', 'JavaScript'],
+  roleStack: ['Python', 'SQL', 'HTML', 'CSS', 'JavaScript', 'React'],
   location: 'Hyderabad, Telangana, India',
   email: 'manideepdaram@gmail.com',
   phone: '+917386296828',
@@ -42,7 +42,7 @@ export const identityRecord = {
   ],
   manifest: [
     { path: 'student_result.py', note: 'Practice project' },
-    { path: 'weather-app/script.js', note: 'Practice project' },
+    { path: 'weather-app-react/src/App.jsx', note: 'Practice project' },
     { path: 'student-result-web/index.html', note: 'Practice project' },
   ],
 };
@@ -388,8 +388,8 @@ export const learningPath = {
   repoFiles: [
     { path: 'schema.sql', href: 'https://github.com/0535MANIDEEP/student-result-calculator/blob/main/schema.sql' },
     { path: 'student_result.py', href: 'https://github.com/0535MANIDEEP/student-result-calculator/blob/main/student_result.py' },
-    { path: 'weather-app/script.js', href: 'https://github.com/0535MANIDEEP/weather-app/blob/main/script.js' },
-    { path: 'weather-app/index.html', href: 'https://github.com/0535MANIDEEP/weather-app/blob/main/index.html' },
+    { path: 'weather-app-react/src/App.jsx', href: 'https://github.com/0535MANIDEEP/weather-app-react/blob/main/src/App.jsx' },
+    { path: 'weather-app-react/index.html', href: 'https://github.com/0535MANIDEEP/weather-app-react/blob/main/index.html' },
   ],
 };
 
@@ -398,7 +398,7 @@ export const skills = {
   categories: [
     {
       name: 'Programming',
-      items: ['Python', 'JavaScript'],
+      items: ['Python', 'JavaScript', 'React'],
     },
     {
       name: 'Database',
@@ -456,29 +456,29 @@ export const projects = {
     {
       id: 'weather-app',
       title: 'Weather App',
-      cardLabel: 'JAVASCRIPT + REST API',
+      cardLabel: 'REACT + REST API',
       kicker: 'Practice project',
       result: 'Search a city and get its current weather from a free REST API.',
-      body: 'Type a city name: a first GET request to the geocoding API returns latitude and longitude, then a second GET request to the forecast API returns current temperature, weather code and wind speed. The last result is saved in localStorage and shown again on reload without a new API call.',
-      stack: ['JavaScript', 'REST API', 'localStorage', 'HTML', 'CSS'],
-      repo: 'https://github.com/0535MANIDEEP/weather-app',
+      body: 'React practice project: SearchForm collects the city, App fetches two GET APIs (geocoding, then forecast), and WeatherCard displays the result. The last result is saved in localStorage and restored on reload with useEffect.',
+      stack: ['React', 'JavaScript', 'REST API', 'localStorage', 'HTML', 'CSS'],
+      repo: 'https://github.com/0535MANIDEEP/weather-app-react',
       actions: [
         {
           label: 'See the approach',
-          href: 'https://github.com/0535MANIDEEP/weather-app',
+          href: 'https://github.com/0535MANIDEEP/weather-app-react',
           kind: 'paper',
           detail: 'Practice projects are public on the GitHub profile so a reader can open the source and run them.',
         },
         {
           label: 'Run it yourself',
-          href: 'https://github.com/0535MANIDEEP/weather-app/blob/main/README.md',
+          href: 'https://github.com/0535MANIDEEP/weather-app-react/blob/main/README.md',
           kind: 'external',
-          detail: 'Serve the folder locally, type a city name, and watch the two API calls fill in temperature, weather and wind.',
+          detail: 'Run npm install and npm run dev, type a city name, and watch the two API calls fill in temperature, weather and wind.',
         },
       ],
       facts: [
         { label: 'API', value: 'Open-Meteo, no key needed' },
-        { label: 'Method', value: 'GET with fetch/await' },
+        { label: 'Method', value: 'React components + fetch/await' },
         { label: 'Storage', value: 'localStorage (last result)' },
         { label: 'Data shown', value: 'Temperature, weather, wind' },
       ],
@@ -558,7 +558,7 @@ export const faq = {
     {
       question: 'What data work can he show?',
       answer:
-        'Two simple practice projects: a Student Result Calculator in Python and SQLite (enter marks for 5 subjects, calculate total/percentage/grade, save with basic SQL), and a Weather App in JavaScript (GET requests to a free weather API, last result saved in localStorage).',
+        'Two simple practice projects: a Student Result Calculator in Python and SQLite (enter marks for 5 subjects, calculate total/percentage/grade, save with basic SQL), and a Weather App in React (GET requests to a free weather API, last result saved in localStorage).',
     },
     {
       question: 'Is Manideep Daram available for hire?',

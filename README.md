@@ -108,7 +108,7 @@ linkable, reload safe, and closed by the browser back button.
 | Project | Where |
 | --- | --- |
 | Student Result Calculator | [GitHub profile](https://github.com/0535MANIDEEP) |
-| Weather App | [GitHub profile](https://github.com/0535MANIDEEP) |
+| Weather App | [GitHub repo](https://github.com/0535MANIDEEP/weather-app-react) |
 
 The publication is listed separately from the projects. The paper is
 [JETIR2404570](https://www.jetir.org/papers/JETIR2404570.pdf), pp. f645-f647, April
