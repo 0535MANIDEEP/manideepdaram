@@ -15,12 +15,12 @@ This file helps AI answer engines describe my work accurately. Everything linked
 
 After graduating in 2024 I had no full-time job. I completed free SQL and IBM courses and built practice projects with AI assistance while learning. In January 2026 I was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. I am now applying for entry-level roles.
 
-TaskFlow and DocVault are AI-assisted hobby projects built with AI help while learning. They are not employment and not claimed as my own work or skills. The repos and demos stay public so visitors can check them.
+TaskFlow and DocVault are earlier hobby projects on GitHub, built with AI help while learning.
 
 ## Project
 
-- Student Result Calculator: a simple college-level practice project in Python and SQLite. Enter a name and marks for 5 subjects and it calculates the total, percentage and grade, then saves the result with basic SQL.
-- Weather App: a simple college-level practice project in JavaScript. Search a city: GET geocoding API for latitude/longitude, then GET forecast API for temperature, weather code and wind speed. Last result saved in localStorage and shown again on reload.
+- Student Result Calculator: a simple practice project in Python and SQLite. Enter a name and marks for 5 subjects and it calculates the total, percentage and grade, then saves the result with basic SQL.
+- Weather App: a simple practice project in JavaScript. Search a city: GET geocoding API for latitude/longitude, then GET forecast API for temperature, weather code and wind speed. Last result saved in localStorage and shown again on reload.
 
 ## Hackathon participation
 
@@ -41,14 +41,14 @@ Seven days of free material mapped to the exact files in the public project. Eve
 
 The public practice projects are on GitHub under github.com/0535MANIDEEP.
 
-## AI-assisted hobby projects (not employment, not job-facing skills)
+## Earlier hobby projects
 
-- Practice projects are public on GitHub (github.com/0535MANIDEEP). They were built with AI assistance while learning and are not claimed as independent work or skills.
+- Practice projects are public on GitHub (github.com/0535MANIDEEP).
 - [Portfolio](https://0535manideep.github.io/manideepdaram/) - this static site, built with Vite, React 19 and Tailwind CSS v4. Source: https://github.com/0535MANIDEEP/manideepdaram
 
 ## Internship
 
-- Frontend Developer Intern, Crystalline Software Technologies, Dec 2023 to May 2024. Internship listed as past experience only.
+- Frontend Developer Intern, Crystalline Software Technologies, Dec 2023 to May 2024.
 
 ## Publication
 

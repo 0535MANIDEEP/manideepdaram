@@ -94,7 +94,7 @@ invented. To change the site, edit that one file.
 
 ## Projects
 
-Two simple college-level practice projects: Student Result Calculator (Python basics
+Two simple practice projects: Student Result Calculator (Python basics
 and SQL basics, command-line input of marks for 5 subjects, total/percentage/grade
 calculation, saved in SQLite) and Weather App (JavaScript basics, GET requests with
 fetch to a free weather API, last result saved in localStorage). Other practice

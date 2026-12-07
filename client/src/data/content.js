@@ -211,7 +211,7 @@ export const experience = {
       role: 'Frontend Developer Intern',
       period: 'Dec 2023 to May 2024',
       bullets: [
-        { label: 'Frontend Developer Intern internship (Dec 2023 to May 2024). Historical only.' },
+        { label: 'Frontend Developer Intern internship at Crystalline Software Technologies, Hyderabad (Dec 2023 to May 2024).' },
       ],
     },
     {
@@ -426,7 +426,7 @@ export const projects = {
       id: 'student-result',
       title: 'Student Result Calculator',
       cardLabel: 'PYTHON + SQL BASICS',
-      kicker: 'College-level practice project',
+      kicker: 'Practice project',
       result: 'Enter marks for 5 subjects and get the total, percentage and grade.',
       body: 'A simple command-line program: enter a student name and marks for 5 subjects, then the program calculates the total, percentage and grade, saves the result in SQLite, and prints all students by percentage. Built to practice Python basics and SQL basics from college subjects.',
       stack: ['Python', 'SQLite', 'SQL'],
@@ -436,7 +436,7 @@ export const projects = {
           label: 'See the approach',
           href: 'https://github.com/0535MANIDEEP',
           kind: 'paper',
-          detail: 'Practice projects are public on the GitHub profile so a reader can check what exists and what is not claimed.',
+          detail: 'Practice projects are public on the GitHub profile so a reader can open the source and run them.',
         },
         {
           label: 'Run it yourself',
@@ -451,13 +451,13 @@ export const projects = {
         { label: 'Input', value: 'Marks for 5 subjects' },
         { label: 'Output', value: 'Total, percentage, grade' },
       ],
-      note: 'Command-line practice project only. No GUI, no login, no professional claim.',
+      note: 'Command-line practice project. No GUI and no login.',
     },
     {
       id: 'weather-app',
       title: 'Weather App',
       cardLabel: 'JAVASCRIPT + REST API',
-      kicker: 'College-level practice project',
+      kicker: 'Practice project',
       result: 'Search a city and get its current weather from a free REST API.',
       body: 'Type a city name: a first GET request to the geocoding API returns latitude and longitude, then a second GET request to the forecast API returns current temperature, weather code and wind speed. The last result is saved in localStorage and shown again on reload without a new API call.',
       stack: ['JavaScript', 'REST API', 'localStorage', 'HTML', 'CSS'],
@@ -467,7 +467,7 @@ export const projects = {
           label: 'See the approach',
           href: 'https://github.com/0535MANIDEEP',
           kind: 'paper',
-          detail: 'Practice projects are public on the GitHub profile so a reader can check what exists and what is not claimed.',
+          detail: 'Practice projects are public on the GitHub profile so a reader can open the source and run them.',
         },
         {
           label: 'Run it yourself',
@@ -482,7 +482,7 @@ export const projects = {
         { label: 'Storage', value: 'localStorage (last result)' },
         { label: 'Data shown', value: 'Temperature, weather, wind' },
       ],
-      note: 'Needs internet for new searches. The saved last result is shown from localStorage. Not claimed as professional work.',
+      note: 'Needs internet for new searches. The saved last result is stored in localStorage and shown on reload.',
     },
   ],
 };
@@ -558,7 +558,7 @@ export const faq = {
     {
       question: 'What data work can he show?',
       answer:
-        'Two simple college-level practice projects: a Student Result Calculator in Python and SQLite (enter marks for 5 subjects, calculate total/percentage/grade, save with basic SQL), and a Weather App in JavaScript (GET requests to a free weather API, last result saved in localStorage).',
+        'Two simple practice projects: a Student Result Calculator in Python and SQLite (enter marks for 5 subjects, calculate total/percentage/grade, save with basic SQL), and a Weather App in JavaScript (GET requests to a free weather API, last result saved in localStorage).',
     },
     {
       question: 'Is Manideep Daram available for hire?',
@@ -568,7 +568,7 @@ export const faq = {
     {
       question: 'Does he claim Power BI or dashboard experience?',
       answer:
-        'No Power BI, Tableau or production BI experience is claimed. Dashboard and data tools in the practice projects are not claimed as his skills.',
+        'No Power BI or Tableau experience. Practice projects use HTML, CSS, JavaScript, Python and SQL basics.',
     },
     {
       question: 'Has Manideep Daram published research?',
