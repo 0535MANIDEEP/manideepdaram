@@ -758,7 +758,7 @@ describe('fresher-first public copy', () => {
   test('the document head uses the approved headline and summary', async () => {
     const head = await fs.readFile(path.join(CLIENT_ROOT, 'index.html'), 'utf8');
     assert.ok(
-      head.includes('Manideep Daram | B.Tech CSE Graduate (2024) | Fresher | Python, SQL, HTML, CSS'),
+      head.includes('Manideep Daram | B.Tech CSE Graduate (2024) | Fresher | Python, SQL, HTML, CSS, JavaScript'),
       'the head does not carry the approved headline',
     );
     assert.ok(

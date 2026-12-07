@@ -15,7 +15,7 @@ export const identity = {
   systemLabel: 'md.sys // fresher',
   initials: 'MD',
   role: 'B.Tech CSE Graduate (2024) | Fresher',
-  roleStack: ['Python', 'SQL', 'HTML', 'CSS'],
+  roleStack: ['Python', 'SQL', 'HTML', 'CSS', 'JavaScript'],
   location: 'Hyderabad, Telangana, India',
   email: 'manideepdaram@gmail.com',
   phone: '+917386296828',
@@ -83,7 +83,7 @@ export const hero = {
   eyebrow: 'Open to entry-level roles',
   headlineLines: ['MANIDEEP', 'DARAM'],
   subtext:
-    'B.Tech CSE graduate (2024), Hyderabad. Fresher open to entry-level roles. Fundamentals: C, Python basics, DBMS and SQL basics, HTML and CSS basics.',
+    'B.Tech CSE graduate (2024), Hyderabad. Fresher open to entry-level roles. Fundamentals: C, Python basics, DBMS and SQL basics, HTML, CSS and JavaScript basics, REST APIs (basic GET/fetch), localStorage.',
   primaryCta: { label: 'Request Resume', target: '#contact' },
   secondaryCta: { label: 'View Projects', target: '#projects' },
 };
@@ -121,6 +121,15 @@ export const projectFlows = {
       { icon: 'list', label: 'Calculate', detail: 'Total and percentage are calculated, then a grade is chosen with if-elif conditions' },
       { icon: 'checkCircle', label: 'Save in SQLite', detail: 'One INSERT statement stores name, total, percentage and grade' },
       { icon: 'chartLine', label: 'Show all students', detail: 'One SELECT statement prints every student by percentage, highest first' },
+    ],
+  },
+  'weather-app': {
+    caption: 'How it works',
+    steps: [
+      { icon: 'code', label: 'Enter a city name', detail: 'The form submits the city name to the search handler' },
+      { icon: 'list', label: 'Get coordinates', detail: 'First GET request asks the geocoding API for latitude and longitude' },
+      { icon: 'checkCircle', label: 'Fetch weather', detail: 'Second GET request asks the forecast API using those coordinates' },
+      { icon: 'chartLine', label: 'Save and show', detail: 'Result is shown on the page and saved in localStorage for next time' },
     ],
   },
   taskflow: {
@@ -167,7 +176,7 @@ export const marqueeItems = [
 export const about = {
   heading: 'I start with the data and write down what I did',
   body: [
-    'B.Tech Computer Science graduate (2024), Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10). Fresher open to entry-level roles. Fundamentals from B.Tech coursework and free courses: C, Python basics, DBMS and SQL basics, HTML and CSS basics.',
+    'B.Tech Computer Science graduate (2024), Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10). Fresher open to entry-level roles. Fundamentals from B.Tech coursework, free courses and practice projects: C, Python basics, DBMS and SQL basics, HTML, CSS and JavaScript basics, REST APIs (basic GET/fetch), localStorage.',
     'All projects on GitHub were built with AI assistance while learning and are not claimed as my own work or skills.',
     'Six-month Frontend Developer Intern internship at Crystalline Software Technologies (Dec 2023 to May 2024), listed as past experience only.',
     'In January 2026 I was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. The documents are ideas, not a prototype or an award.',
@@ -389,7 +398,7 @@ export const skills = {
   categories: [
     {
       name: 'Programming',
-      items: ['Python'],
+      items: ['Python', 'JavaScript'],
     },
     {
       name: 'Database',
@@ -398,6 +407,10 @@ export const skills = {
     {
       name: 'Web',
       items: ['HTML', 'CSS'],
+    },
+    {
+      name: 'APIs and storage',
+      items: ['REST APIs', 'localStorage'],
     },
     {
       name: 'Working with others',
@@ -439,6 +452,37 @@ export const projects = {
         { label: 'Output', value: 'Total, percentage, grade' },
       ],
       note: 'Command-line practice project only. No GUI, no login, no professional claim.',
+    },
+    {
+      id: 'weather-app',
+      title: 'Weather App',
+      cardLabel: 'JAVASCRIPT + REST API',
+      kicker: 'College-level practice project',
+      result: 'Search a city and get its current weather from a free REST API.',
+      body: 'Type a city name: a first GET request to the geocoding API returns latitude and longitude, then a second GET request to the forecast API returns current temperature, weather code and wind speed. The last result is saved in localStorage and shown again on reload without a new API call.',
+      stack: ['JavaScript', 'REST API', 'localStorage', 'HTML', 'CSS'],
+      repo: 'https://github.com/0535MANIDEEP',
+      actions: [
+        {
+          label: 'See the approach',
+          href: 'https://github.com/0535MANIDEEP',
+          kind: 'paper',
+          detail: 'Practice projects are public on the GitHub profile so a reader can check what exists and what is not claimed.',
+        },
+        {
+          label: 'Run it yourself',
+          href: 'https://github.com/0535MANIDEEP',
+          kind: 'external',
+          detail: 'Serve the folder locally, type a city name, and watch the two API calls fill in temperature, weather and wind.',
+        },
+      ],
+      facts: [
+        { label: 'API', value: 'Open-Meteo, no key needed' },
+        { label: 'Method', value: 'GET with fetch/await' },
+        { label: 'Storage', value: 'localStorage (last result)' },
+        { label: 'Data shown', value: 'Temperature, weather, wind' },
+      ],
+      note: 'Needs internet for new searches. The saved last result is shown from localStorage. Not claimed as professional work.',
     },
   ],
 };
@@ -514,7 +558,7 @@ export const faq = {
     {
       question: 'What data work can he show?',
       answer:
-        'One simple college-level practice project: a Student Result Calculator in Python and SQLite. Enter a name and marks for 5 subjects and it calculates the total, percentage and grade, then saves the result with basic SQL.',
+        'Two simple college-level practice projects: a Student Result Calculator in Python and SQLite (enter marks for 5 subjects, calculate total/percentage/grade, save with basic SQL), and a Weather App in JavaScript (GET requests to a free weather API, last result saved in localStorage).',
     },
     {
       question: 'Is Manideep Daram available for hire?',

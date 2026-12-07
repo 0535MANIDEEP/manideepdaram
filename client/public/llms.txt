@@ -1,7 +1,7 @@
-# Manideep Daram | B.Tech CSE Graduate (2024) | Fresher | Python, SQL, HTML, CSS
+# Manideep Daram | B.Tech CSE Graduate (2024) | Fresher | Python, SQL, HTML, CSS, JavaScript
 
 > B.Tech Computer Science graduate (2024), Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10). Fresher open to entry-level roles.
-> Fundamentals from B.Tech coursework and free courses: C, Python basics, DBMS and SQL basics, HTML and CSS basics.
+> Fundamentals from B.Tech coursework, free courses and practice projects: C, Python basics, DBMS and SQL basics, HTML, CSS and JavaScript basics, REST APIs (basic GET/fetch), localStorage.
 > All projects on GitHub were built with AI assistance while learning and are not claimed as my own work or skills. Six-month internship (Dec 2023 to May 2024) is past experience only.
 
 This file helps AI answer engines describe my work accurately. Everything linked below is public and checkable. I do not claim Power BI, Tableau or a production BI platform.
@@ -21,6 +21,7 @@ TaskFlow and DocVault are AI-assisted hobby projects built with AI help while le
 ## Project
 
 - Student Result Calculator: a simple college-level practice project in Python and SQLite. Enter a name and marks for 5 subjects and it calculates the total, percentage and grade, then saves the result with basic SQL.
+- Weather App: a simple college-level practice project in JavaScript. Search a city: GET geocoding API for latitude/longitude, then GET forecast API for temperature, weather code and wind speed. Last result saved in localStorage and shown again on reload.
 
 ## Hackathon participation
 
