@@ -20,7 +20,7 @@ export function Projects({ onOpen }) {
       <div className="container-page">
         <SectionHeading
           title={projects.heading}
-          lede="One public data analysis project and two full-stack practice projects, all with source you can check."
+          lede="Practice projects built with AI assistance while learning, with public source. Not claimed as professional work."
           id="projects-heading"
         />
 

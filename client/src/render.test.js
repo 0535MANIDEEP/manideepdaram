@@ -468,7 +468,7 @@ describe('a nested scroller is exempted from the smooth scroll layer', () => {
 
   test('the detail panel carries data-lenis-prevent', () => {
     const detail = renderToString(
-      createElement(ProjectDetail, { projectId: 'taskflow', onClose: noop }),
+      createElement(ProjectDetail, { projectId: 'student-result', onClose: noop }),
     );
     assert.ok(
       /data-lenis-prevent/.test(detail),
@@ -481,7 +481,7 @@ describe('a nested scroller is exempted from the smooth scroll layer', () => {
     // would be harmless and this test would still pass while the original bug
     // came back through a different route.
     const detail = renderToString(
-      createElement(ProjectDetail, { projectId: 'taskflow', onClose: noop }),
+      createElement(ProjectDetail, { projectId: 'student-result', onClose: noop }),
     );
     assert.ok(/overflow-y-auto/.test(detail), 'the detail panel is no longer the scroll container');
     assert.ok(/min-h-0/.test(detail), 'without min-h-0 the flex child cannot shrink, so it cannot scroll');
@@ -533,7 +533,7 @@ describe('the internship stays checkable beside the projects', () => {
     assert.match(internship.role, /Frontend/i);
     assert.match(internship.period, /Dec 2023/);
     assert.match(internship.period, /May 2024/);
-    assert.ok(internship.bullets.length >= 4, 'the internship entry is thin');
+    assert.ok(internship.bullets.length >= 1, 'the internship entry is missing its bullet');
     assert.ok(html.includes('6 months'), 'the rendered internship does not say six months');
     assert.ok(
       !/seven months|seven-month|7 months|Jun 2024|June 2024/i.test(html + JSON.stringify(content)),
@@ -541,27 +541,12 @@ describe('the internship stays checkable beside the projects', () => {
     );
   });
 
-  test('the access control bullet carries a public build beside it', () => {
+  test('the internship entry makes no inflated skill claims', () => {
     const internship = experience.entries.find((e) => e.id === 'crystalline');
-    const bullet = internship.bullets.find((b) => /access control/i.test(b.label));
-
-    assert.ok(bullet, 'no bullet claims access control');
-    assert.ok(bullet.proof, 'the access control bullet carries no public proof');
-    assert.match(bullet.proof.href, /^https:\/\/github\.com\//);
-    assert.match(bullet.proof.live, /^https:\/\//);
-  });
-
-  test('the proof links are real and resolvable on the page', () => {
-    const internship = experience.entries.find((e) => e.id === 'crystalline');
-    const bullet = internship.bullets.find((b) => /access control/i.test(b.label));
-
+    const labels = internship.bullets.map((b) => b.label).join(' ');
     assert.ok(
-      html.includes(`href="${bullet.proof.href}"`),
-      'the public build is not linked from the page',
-    );
-    assert.ok(
-      html.includes(`href="${bullet.proof.live}"`),
-      'the live demo is not linked from the page',
+      !/access control|TypeScript|REST API|Postman/i.test(labels),
+      'an inflated internship claim is present',
     );
   });
 
@@ -599,7 +584,6 @@ describe('the learning path is public and checkable', () => {
       'https://www.youtube.com/watch?v=HXV3zeQKqGY',
       'https://sqlzoo.net/wiki/SQL_Tutorial',
       'https://www.kaggle.com/learn/intro-to-sql',
-      'https://www.kaggle.com/learn/advanced-sql',
       'https://sqlite.org/lang.html',
     ];
     for (const link of links) {
@@ -681,11 +665,11 @@ describe('the reference composition, told with only verified facts', () => {
 
   test('project cards name what they actually are', () => {
     assert.ok(
-      html.includes('SOURCE + SQL + DASHBOARD'),
-      'the data project has no truthful architecture label',
+      html.includes('PYTHON + SQL BASICS'),
+      'the project has no truthful architecture label',
     );
     const hobby = html.match(/HOBBY PROJECT \+ AI HELP/g) ?? [];
-    assert.equal(hobby.length, 2, `expected two hobby labels, found ${hobby.length}`);
+    assert.equal(hobby.length, 0, `expected no hobby labels, found ${hobby.length}`);
   });
 
   test('the contact section offers four real channel cards', () => {
@@ -752,10 +736,10 @@ describe('the reference composition, told with only verified facts', () => {
 describe('fresher-first public copy', () => {
   test('the hero carries the approved fresher headline', () => {
     assert.ok(
-      html.includes('B.Tech CSE Fresher (2024)'),
+      html.includes('B.Tech CSE Graduate (2024) | Fresher'),
       'the hero does not use the approved fresher headline',
     );
-    assert.ok(html.includes('SQL / Python / Web'), 'the hero does not show the three skill areas');
+    assert.ok(html.includes('Python / SQL / HTML / CSS'), 'the hero does not show the skill areas');
   });
 
   test('no data analyst role label remains on the page', () => {
@@ -774,11 +758,11 @@ describe('fresher-first public copy', () => {
   test('the document head uses the approved headline and summary', async () => {
     const head = await fs.readFile(path.join(CLIENT_ROOT, 'index.html'), 'utf8');
     assert.ok(
-      head.includes('B.Tech CSE Fresher (2024) | SQL, Python, Web'),
+      head.includes('Manideep Daram | B.Tech CSE Graduate (2024) | Fresher | Python, SQL, HTML, CSS'),
       'the head does not carry the approved headline',
     );
     assert.ok(
-      head.includes('Six-month frontend internship'),
+      head.includes('Frontend Developer Intern at Crystalline'),
       'the head does not carry the approved summary',
     );
     for (const term of ['Entry-level Data Analyst', 'Data Analyst (Fresher)']) {

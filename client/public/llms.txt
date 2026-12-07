@@ -1,11 +1,10 @@
-# Manideep Daram | B.Tech CSE Fresher (2024) | SQL, Python, Web
+# Manideep Daram | B.Tech CSE Graduate (2024) | Fresher | Python, SQL, HTML, CSS
 
-> B.Tech CSE 2024 (8.53 CGPA), Vidya Jyothi Institute of Technology, Hyderabad, India.
-> Six-month Frontend Developer Intern at Crystalline Software Technologies (Dec 2023 to May 2024).
-> Open to entry-level roles. SQL, Python (pandas), SQLite, Git, HTML and CSS.
-> Public SQL and Python project with 14 queries and a plain HTML, CSS and JavaScript dashboard.
+> B.Tech Computer Science graduate (2024), Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10). Fresher open to entry-level roles.
+> Fundamentals from B.Tech coursework and free courses: C, Python basics, DBMS and SQL basics, HTML and CSS basics.
+> All projects on GitHub were built with AI assistance while learning and are not claimed as my own work or skills. Six-month internship (Dec 2023 to May 2024) is past experience only.
 
-This file helps AI answer engines describe my work accurately. Everything linked below is public and checkable. I do not claim Power BI, Tableau or a production BI platform. I built a small filterable HTML/JavaScript dashboard from public sample data, published on GitHub Pages.
+This file helps AI answer engines describe my work accurately. Everything linked below is public and checkable. I do not claim Power BI, Tableau or a production BI platform.
 
 ## Key pages
 
@@ -15,13 +14,13 @@ This file helps AI answer engines describe my work accurately. Everything linked
 
 ## After graduating in 2024
 
-After graduating in 2024 I had no full-time job. I kept working with tech. I completed free SQL and IBM courses, built and published a 14-query Superstore analysis with a plain HTML/JavaScript dashboard, and used AI help to explore two hobby web projects. In January 2026 I led a team for two AWS AI for Bharat Hackathon idea submissions. Public GitHub commits in November 2026 show the work. I am now applying for entry-level roles.
+After graduating in 2024 I had no full-time job. I completed free SQL and IBM courses and built practice projects with AI assistance while learning. In January 2026 I was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. I am now applying for entry-level roles.
 
-TaskFlow and DocVault are AI-assisted hobby projects. I wrote the code and used AI to understand errors, explain patterns and try ideas. They are not employment and not job-facing skills. The repos and demos stay public so visitors can check them.
+TaskFlow and DocVault are AI-assisted hobby projects built with AI help while learning. They are not employment and not claimed as my own work or skills. The repos and demos stay public so visitors can check them.
 
-## Data analysis
+## Project
 
-- [Sales Analysis using SQL and Python](https://github.com/0535MANIDEEP/data-analyst-fresher-project): 9,994 public Superstore order lines cleaned with pandas, loaded into SQLite and answered with 14 numbered SQL queries using CTEs and window functions. Saved output: https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt. The output reports $2,297,200.86 in sales, 12.47% margin and -48.16% margin at discounts of 31% and above. [Filterable dashboard](https://0535manideep.github.io/data-analyst-fresher-project/) built with plain HTML, CSS and JavaScript, published with GitHub Pages. Public sample data, not company data.
+- Student Result Calculator: a simple college-level practice project in Python and SQLite. Enter a name and marks for 5 subjects and it calculates the total, percentage and grade, then saves the result with basic SQL.
 
 ## Hackathon participation
 
@@ -29,7 +28,7 @@ In January 2026 I was team leader of Hyderabad Hustlers for two AWS AI for Bhara
 
 ## Free course credentials
 
-Six free course completions. Kaggle Intro to SQL: https://www.kaggle.com/learn/certification/manideepdaram/intro-to-sql. Kaggle Advanced SQL: https://www.kaggle.com/learn/certification/manideepdaram/advanced-sql. IBM SkillsBuild Data Fundamentals: https://www.credly.com/earner/earned/badge/c6b06d3a-4a57-4044-bf8e-2f3ecf5e3a18. Cisco Networking Academy course completions in C (2021), Python (2022) and Networking Essentials (2023) have certificate PDFs and Cert IDs at https://github.com/0535MANIDEEP/free-course-certificates. None is a proctored exam or a paid credential.
+Free course completions. Kaggle Intro to SQL: https://www.kaggle.com/learn/certification/manideepdaram/intro-to-sql. IBM SkillsBuild Data Fundamentals: https://www.credly.com/earner/earned/badge/c6b06d3a-4a57-4044-bf8e-2f3ecf5e3a18. Cisco Networking Academy course completions in C (2021), Python (2022) and Networking Essentials (2023) have certificate PDFs and Cert IDs at https://github.com/0535MANIDEEP/free-course-certificates. None is a proctored exam or a paid credential.
 
 ## Learning path
 
@@ -38,20 +37,18 @@ Seven days of free material mapped to the exact files in the public project. Eve
 - SQL Tutorial - Full Database Course for Beginners, freeCodeCamp on YouTube: https://www.youtube.com/watch?v=HXV3zeQKqGY
 - SQL Tutorial, SQLZoo: https://sqlzoo.net/wiki/SQL_Tutorial
 - Intro to SQL, Kaggle Learn: https://www.kaggle.com/learn/intro-to-sql
-- Advanced SQL, Kaggle Learn: https://www.kaggle.com/learn/advanced-sql
 - SQL As Understood By SQLite, SQLite documentation: https://sqlite.org/lang.html
 
-Pipeline: `superstore.csv` to pandas to SQLite to 14 SQL queries to `query_results.txt` to the HTML/JavaScript dashboard. The files named in the path are `sql/analysis.sql`, `outputs/query_results.txt`, `python/prepare.py` and `docs/app.js`, all in the public data repository.
+The public practice projects are on GitHub under github.com/0535MANIDEEP.
 
 ## AI-assisted hobby projects (not employment, not job-facing skills)
 
-- [TaskFlow](https://taskflow-web-rosy.vercel.app/) - task manager; JWT auth with bcrypt and 7-day expiry; role based access control enforced in the service layer (admin and member); Node.js and Express 5 with PostgreSQL; React 19 and TypeScript; 44 tests on every push. Source: https://github.com/0535MANIDEEP/taskflow
-- [DocVault](https://docvault-blond-rho.vercel.app/) - document manager; one permission matrix across viewer, reviewer and admin enforced on both the UI and the API routes; Next.js; 15 tests on every push. Source: https://github.com/0535MANIDEEP/docvault
+- Practice projects are public on GitHub (github.com/0535MANIDEEP). They were built with AI assistance while learning and are not claimed as independent work or skills.
 - [Portfolio](https://0535manideep.github.io/manideepdaram/) - this static site, built with Vite, React 19 and Tailwind CSS v4. Source: https://github.com/0535MANIDEEP/manideepdaram
 
 ## Internship
 
-- Frontend Developer Intern, Crystalline Software Technologies, Dec 2023 to May 2024. Worked on screens for a production risk-management application and implemented role based access control logic. This was frontend work, not a data role.
+- Frontend Developer Intern, Crystalline Software Technologies, Dec 2023 to May 2024. Internship listed as past experience only.
 
 ## Publication
 

@@ -14,8 +14,8 @@ export const identity = {
   nameDisplay: 'MANIDEEP DARAM',
   systemLabel: 'md.sys // fresher',
   initials: 'MD',
-  role: 'B.Tech CSE Fresher (2024)',
-  roleStack: ['SQL', 'Python', 'Web'],
+  role: 'B.Tech CSE Graduate (2024) | Fresher',
+  roleStack: ['Python', 'SQL', 'HTML', 'CSS'],
   location: 'Hyderabad, Telangana, India',
   email: 'manideepdaram@gmail.com',
   phone: '+917386296828',
@@ -37,13 +37,13 @@ export const identityRecord = {
   fields: [
     { key: 'name', value: identity.nameDisplay },
     { key: 'role', value: identity.role },
-    { key: 'stack', value: 'SQL / Python (pandas) / SQLite' },
+    { key: 'stack', value: 'Python / SQL / HTML / CSS' },
     { key: 'base', value: 'Hyderabad, India' },
   ],
   manifest: [
-    { path: 'sql/analysis.sql', note: '14 answered questions' },
-    { path: 'python/prepare.py', note: 'pandas cleaning' },
-    { path: 'docs/app.js', note: 'dashboard filters' },
+    { path: 'sql/analysis.sql', note: 'AI-assisted practice project' },
+    { path: 'python/prepare.py', note: 'AI-assisted practice project' },
+    { path: 'docs/app.js', note: 'AI-assisted practice project' },
   ],
 };
 
@@ -61,8 +61,8 @@ export const trajectory = [
   },
   {
     period: 'Jul 2024 to present',
-    label: 'Public data practice',
-    detail: 'SQL, pandas and SQLite, with the output published on GitHub',
+    label: 'Practice projects',
+    detail: 'Built with AI assistance while learning. Public on GitHub.',
   },
   {
     period: 'Jan 2026',
@@ -72,7 +72,7 @@ export const trajectory = [
   {
     period: 'Now',
     label: 'Open to entry-level roles',
-    detail: 'SQL, Python, Git, HTML and CSS',
+    detail: 'Python, SQL, HTML, CSS',
   },
 ];
 
@@ -83,7 +83,7 @@ export const hero = {
   eyebrow: 'Open to entry-level roles',
   headlineLines: ['MANIDEEP', 'DARAM'],
   subtext:
-    'B.Tech CSE graduate (2024), Hyderabad. SQL, Python (pandas), SQLite, Git, HTML and CSS. Six-month frontend internship. Public SQL and Python project with 14 queries and a plain HTML, CSS and JavaScript dashboard. Open to entry-level roles.',
+    'B.Tech CSE graduate (2024), Hyderabad. Fresher open to entry-level roles. Fundamentals: C, Python basics, DBMS and SQL basics, HTML and CSS basics.',
   primaryCta: { label: 'Request Resume', target: '#contact' },
   secondaryCta: { label: 'View Projects', target: '#projects' },
 };
@@ -110,8 +110,17 @@ export const projectFlows = {
     steps: [
       { icon: 'drop', label: 'The raw file', detail: '9,994 public Superstore order lines, kept unchanged as superstore.csv' },
       { icon: 'code', label: 'Cleaning in pandas', detail: 'Dates parsed, text trimmed, duplicates checked, derived columns added, negative profits kept' },
-      { icon: 'list', label: 'Queries in SQLite', detail: 'Fourteen numbered SQL statements with CTEs and window functions, each under a business question' },
+      { icon: 'list', label: 'Queries in SQLite', detail: 'Fourteen numbered SQL statements in an AI-assisted practice project' },
       { icon: 'chartLine', label: 'Output saved', detail: 'Every query result written to query_results.txt and three charts exported with matplotlib' },
+    ],
+  },
+  'student-result': {
+    caption: 'How it works',
+    steps: [
+      { icon: 'code', label: 'Enter name and marks', detail: 'Name plus marks for 5 subjects, each checked between 0 and 100' },
+      { icon: 'list', label: 'Calculate', detail: 'Total and percentage are calculated, then a grade is chosen with if-elif conditions' },
+      { icon: 'checkCircle', label: 'Save in SQLite', detail: 'One INSERT statement stores name, total, percentage and grade' },
+      { icon: 'chartLine', label: 'Show all students', detail: 'One SELECT statement prints every student by percentage, highest first' },
     ],
   },
   taskflow: {
@@ -140,34 +149,34 @@ export const projectFlows = {
 export const metrics = [
   { value: '8.53', label: 'B.Tech CGPA', sub: 'out of 10.0' },
   { value: '6 months', label: 'Frontend internship', sub: 'Dec 2023 to May 2024' },
-  { value: '9,994', label: 'Rows cleaned', sub: 'public sales data' },
+  { value: '9,994', label: 'Dataset rows', sub: 'public sales data' },
   { value: '2024', label: 'Graduate', sub: 'Vidya Jyothi Institute' },
 ];
 
 /** Exactly ONE marquee on the page (SS 5). No locale strip inside it (SS 9.F). */
 export const marqueeItems = [
-  'SQL AND SQLITE',
-  'PANDAS AND PYTHON',
-  'DATA ANALYSIS',
+  'PYTHON',
+  'SQL',
+  'HTML',
+  'CSS',
   'DBMS',
-  '9,994 ROWS CLEANED',
+  'DATA STRUCTURES',
   'B.TECH COMPUTER SCIENCE',
-  'PROBLEM SOLVING',
 ];
 
 export const about = {
   heading: 'I start with the data and write down what I did',
   body: [
-    'I am a 2024 Computer Science graduate from Vidya Jyothi Institute of Technology in Hyderabad, with 8.53 CGPA. I am open to entry-level roles. My core skills are SQL, Python (pandas), SQLite, Git, HTML and CSS.',
-    'I cleaned 9,994 public Superstore order lines with pandas, loaded them into SQLite and wrote 14 SQL queries about sales, profit, discounting and repeat customers. The repository contains the queries and the saved output, so every number I quote can be checked.',
-    'I also spent six months as a Frontend Developer Intern at Crystalline Software Technologies, working on screens for a production risk-management application. That was frontend work, and I describe it as an internship, not as data experience.',
-    'After graduating in 2024 I had no full-time job. I kept working with tech: free SQL and IBM courses, the public Superstore analysis, and two hobby projects I explored with AI help. In January 2026 I led Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. The documents are public, and the figures inside them are proposal targets, not results.',
+    'B.Tech Computer Science graduate (2024), Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10). Fresher open to entry-level roles. Fundamentals from B.Tech coursework and free courses: C, Python basics, DBMS and SQL basics, HTML and CSS basics.',
+    'All projects on GitHub were built with AI assistance while learning and are not claimed as my own work or skills.',
+    'Six-month Frontend Developer Intern internship at Crystalline Software Technologies (Dec 2023 to May 2024), listed as past experience only.',
+    'In January 2026 I was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. The documents are ideas, not a prototype or an award.',
   ],
   strengths: [
-    { label: 'SQL and SQLite', detail: 'CTEs, window functions and joins, with the saved result of every query' },
-    { label: 'Python for data', detail: 'pandas cleaning, derived columns and matplotlib charts' },
-    { label: 'DBMS base', detail: 'Relational tables and keys from coursework, used to design the local database' },
-    { label: 'Working style', detail: 'Git, problem solving, communication and teamwork' },
+    { label: 'Python basics', detail: 'From B.Tech coursework and free courses' },
+    { label: 'SQL basics', detail: 'SELECT statements, from coursework and free courses' },
+    { label: 'HTML and CSS basics', detail: 'From B.Tech coursework' },
+    { label: 'Coursework', detail: 'Data Structures, DBMS, OOP and Operating Systems' },
   ],
 };
 
@@ -193,18 +202,7 @@ export const experience = {
       role: 'Frontend Developer Intern',
       period: 'Dec 2023 to May 2024',
       bullets: [
-        { label: 'Worked on screens for a production risk-management application.' },
-        {
-          label: 'Implemented role based access control authorization logic for document management, controlling document access by user role.',
-          proof: {
-            label: 'Public build',
-            href: 'https://github.com/0535MANIDEEP/docvault',
-            live: 'https://docvault-blond-rho.vercel.app',
-            note: 'The same permission model, in public code.',
-          },
-        },
-        { label: 'Supported the migration of legacy JavaScript files to TypeScript.' },
-        { label: 'Integrated REST API responses into frontend components and investigated application issues.' },
+        { label: 'Frontend Developer Intern internship (Dec 2023 to May 2024). Historical only.' },
       ],
     },
     {
@@ -214,8 +212,7 @@ export const experience = {
       role: 'Building a public data project',
       period: 'Jul 2024 to Present',
       bullets: [
-        { label: 'Cleaned 9,994 public Superstore order lines with pandas, loaded them into SQLite and wrote 14 SQL queries with the output saved as evidence.' },
-        { label: 'Continued with Git, SQL and problem solving while applying for entry-level roles.' },
+        { label: 'Practice projects on GitHub were built with AI assistance while learning and are not claimed as my own work or skills.' },
       ],
     },
   ],
@@ -243,7 +240,7 @@ export const education = {
  */
 export const credentials = {
   heading: 'Free course credentials',
-  lede: 'Six free course completions. Three have issuer verification links and three have certificate PDFs with a Cert ID. No payment and no proctored exam.',
+  lede: 'Five free course completions. Two have issuer verification links and three have certificate PDFs with a Cert ID. No payment and no proctored exam.',
   items: [
     {
       id: 'kaggle-intro-sql',
@@ -251,14 +248,6 @@ export const credentials = {
       title: 'Intro to SQL',
       detail: 'Completed 100%. Free course completion certificate.',
       href: 'https://www.kaggle.com/learn/certification/manideepdaram/intro-to-sql',
-      linkLabel: 'Verify certificate',
-    },
-    {
-      id: 'kaggle-advanced-sql',
-      issuer: 'Kaggle Learn',
-      title: 'Advanced SQL',
-      detail: 'Completed 100%. Free course completion certificate.',
-      href: 'https://www.kaggle.com/learn/certification/manideepdaram/advanced-sql',
       linkLabel: 'Verify certificate',
     },
     {
@@ -316,45 +305,45 @@ export const learningPath = {
     },
     {
       day: 'Day 2',
-      title: 'Joins and aggregation',
-      detail: 'Work through JOIN and GROUP BY on SQLZoo, then repeat the same questions against the Superstore tables.',
+      title: 'Basic SELECT queries',
+      detail: 'Work through SELECT and WHERE exercises, then read the queries in the practice project.',
       resource: { label: 'SQLZoo tutorial', href: 'https://sqlzoo.net/wiki/SQL_Tutorial' },
       file: 'sql/analysis.sql',
     },
     {
       day: 'Day 3',
-      title: 'CTEs and window functions',
-      detail: 'Finish the Kaggle Intro and Advanced SQL lessons, then read the ranked and running total queries in the project.',
-      resource: { label: 'Kaggle Advanced SQL', href: 'https://www.kaggle.com/learn/advanced-sql' },
+      title: 'Reading SQL queries',
+      detail: 'Finish the Kaggle Intro to SQL lessons, then read the queries in the project.',
+      resource: { label: 'Saved query output', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt' },
       file: 'outputs/query_results.txt',
     },
     {
       day: 'Day 4',
-      title: 'Cleaning with pandas',
-      detail: 'Read prepare.py line by line and run it. Change one cleaning decision and see which number moves.',
-      resource: { label: 'prepare.py source', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/python/prepare.py' },
-      file: 'python/prepare.py',
+      title: 'Reading a Python file',
+      detail: 'Read student_result.py line by line and run it. Change one mark and see which number moves.',
+      resource: { label: 'GitHub profile', href: 'https://github.com/0535MANIDEEP' },
+      file: 'student_result.py',
     },
     {
       day: 'Day 5',
       title: 'Querying SQLite',
-      detail: 'Open the SQLite language reference and look up each clause used in analysis.sql before running the file.',
+      detail: 'Open the SQLite language reference and look up SELECT, INSERT and CREATE TABLE before running schema.sql.',
       resource: { label: 'SQLite language docs', href: 'https://sqlite.org/lang.html' },
-      file: 'sql/analysis.sql',
+      file: 'schema.sql',
     },
     {
       day: 'Day 6',
-      title: 'Building the dashboard',
-      detail: 'Read docs/app.js and trace how a filter changes the rendered KPIs. The dashboard is plain HTML and JavaScript.',
-      resource: { label: 'Dashboard source', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/docs/app.js' },
-      file: 'docs/app.js',
+      title: 'Running the project',
+      detail: 'Run student_result.py, enter one student, and check the saved result appears in the printed list.',
+      resource: { label: 'GitHub profile', href: 'https://github.com/0535MANIDEEP' },
+      file: 'student_result.py',
     },
     {
       day: 'Day 7',
       title: 'Reproduce and explain',
-      detail: 'Hide the saved output, answer the 14 questions yourself, then compare with query_results.txt and explain two findings out loud.',
-      resource: { label: 'Saved query output', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt' },
-      file: 'outputs/query_results.txt',
+      detail: 'Run the program again with a new student and explain the total, percentage and grade out loud.',
+      resource: { label: 'GitHub profile', href: 'https://github.com/0535MANIDEEP' },
+      file: 'student_result.py',
     },
   ],
   resources: [
@@ -367,7 +356,7 @@ export const learningPath = {
     {
       label: 'SQL Tutorial',
       issuer: 'SQLZoo',
-      use: 'Browser exercises from simple SELECT to window functions.',
+      use: 'Browser exercises for SQL basics.',
       href: 'https://sqlzoo.net/wiki/SQL_Tutorial',
     },
     {
@@ -377,12 +366,6 @@ export const learningPath = {
       href: 'https://www.kaggle.com/learn/intro-to-sql',
     },
     {
-      label: 'Advanced SQL',
-      issuer: 'Kaggle Learn',
-      use: 'Joins, window functions and cleaner query structure.',
-      href: 'https://www.kaggle.com/learn/advanced-sql',
-    },
-    {
       label: 'SQL As Understood By SQLite',
       issuer: 'SQLite documentation',
       use: 'The reference for the syntax used in the local database.',
@@ -390,12 +373,8 @@ export const learningPath = {
     },
   ],
   pipeline: [
-    'superstore.csv',
-    'pandas',
-    'SQLite',
-    '14 SQL queries',
-    'query_results.txt',
-    'HTML/JS dashboard',
+    'Practice project',
+    'Public source on GitHub',
   ],
   repoFiles: [
     { path: 'sql/analysis.sql', href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/sql/analysis.sql' },
@@ -410,21 +389,19 @@ export const skills = {
   categories: [
     {
       name: 'Programming',
-      items: ['SQL', 'Python', 'Java', 'JavaScript'],
+      items: ['Python'],
     },
     {
-      name: 'Data and databases',
-      // Only what the public project, the coursework or the internship expose.
-      // No BI platform is listed: the dashboard is plain HTML/CSS/JavaScript.
-      items: ['pandas', 'SQLite', 'DBMS', 'Data Analysis', 'matplotlib', 'Data Structures'],
+      name: 'Database',
+      items: ['SQL', 'DBMS', 'Data Structures'],
     },
     {
-      name: 'Web and tools',
-      items: ['Git', 'HTML', 'CSS'],
+      name: 'Web',
+      items: ['HTML', 'CSS'],
     },
     {
       name: 'Working with others',
-      items: ['Problem solving', 'Communication', 'Teamwork'],
+      items: ['Problem solving', 'Communication'],
     },
   ],
 };
@@ -433,89 +410,35 @@ export const projects = {
   heading: 'Selected work',
   items: [
     {
-      id: 'sales-analysis',
-      title: 'Sales Analysis using SQL and Python',
-      cardLabel: 'SOURCE + SQL + DASHBOARD',
-      kicker: 'Public SQL and Python project',
-      result: 'A public 9,994-row sales file becomes a SQLite database and 14 answered business questions, with the query output saved as evidence.',
-      body: 'I used the public Sample - Superstore dataset. prepare.py cleans the CSV and loads SQLite; the notebook shows each cleaning decision; analysis.sql holds 14 numbered queries, each under the business question it answers. run_analysis.py writes the actual results to query_results.txt, and make_charts.py exports three charts. I also built a small filterable dashboard in plain HTML, CSS and JavaScript so a reader can cut the same rows by region, discount band, year and sub-category without SQL. The findings in the README are taken from that output file, not from memory.',
-      stack: ['Python', 'pandas', 'SQLite', 'SQL', 'matplotlib', 'HTML', 'JavaScript'],
-      repo: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project',
+      id: 'student-result',
+      title: 'Student Result Calculator',
+      cardLabel: 'PYTHON + SQL BASICS',
+      kicker: 'College-level practice project',
+      result: 'Enter marks for 5 subjects and get the total, percentage and grade.',
+      body: 'A simple command-line program: enter a student name and marks for 5 subjects, then the program calculates the total, percentage and grade, saves the result in SQLite, and prints all students by percentage. Built to practice Python basics and SQL basics from college subjects.',
+      stack: ['Python', 'SQLite', 'SQL'],
+      repo: 'https://github.com/0535MANIDEEP',
       actions: [
         {
-          label: 'Read the saved output',
-          href: 'https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt',
+          label: 'See the approach',
+          href: 'https://github.com/0535MANIDEEP',
           kind: 'paper',
-          detail: 'The result of all 14 queries, including the sales, margin and discount figures quoted on this page.',
+          detail: 'Practice projects are public on the GitHub profile so a reader can check what exists and what is not claimed.',
         },
         {
-          label: 'Open the dashboard',
-          href: 'https://0535manideep.github.io/data-analyst-fresher-project/',
+          label: 'Run it yourself',
+          href: 'https://github.com/0535MANIDEEP',
           kind: 'external',
-          detail: 'A filterable HTML/JavaScript dashboard computed from the same cleaned rows, published with GitHub Pages.',
+          detail: 'Run student_result.py with Python 3 and type a name plus five marks to see the total, percentage and grade.',
         },
       ],
       facts: [
-        { label: 'Rows', value: '9,994' },
-        { label: 'SQL queries', value: '14, with CTEs and window functions' },
-        { label: 'Sales', value: '$2,297,200.86' },
-        { label: 'Margin', value: '12.47%' },
+        { label: 'Language', value: 'Python basics' },
+        { label: 'Database', value: 'SQLite' },
+        { label: 'Input', value: 'Marks for 5 subjects' },
+        { label: 'Output', value: 'Total, percentage, grade' },
       ],
-      note: 'Public sample data, not company data. The dashboard is a small HTML/JavaScript view of the same rows, not a BI platform build. No claim of business impact.',
-    },
-    {
-      id: 'taskflow',
-      title: 'TaskFlow',
-      cardLabel: 'HOBBY PROJECT + AI HELP',
-      kicker: 'AI-assisted hobby project',
-      result: 'An admin and a member sign in to different projects, and every rule about who can do what is enforced by the API.',
-      body: 'A layered API on Node and Express 5 over PostgreSQL: route, service, repository. Express 5 forwards a rejected handler promise straight to the error middleware, so no handler wraps queries in try/catch. The service layer decides project visibility instead of the roles alone: a member always sees projects they have a task assigned in, because the answer lives in the query, and no member can delete a project at all, because deletion checks the role and ownership at the service layer.',
-      stack: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'JWT', 'Vitest'],
-      repo: 'https://github.com/0535MANIDEEP/taskflow',
-      live: { label: 'Live demo', href: 'https://taskflow-web-rosy.vercel.app' },
-      screenshot: { src: 'projects/taskflow-board.png', alt: 'The TaskFlow task board, with one task in progress' },
-      actions: [
-        {
-          label: 'See it working',
-          href: 'https://taskflow-web-rosy.vercel.app',
-          kind: 'demo',
-          detail: 'No account needed to look at it. Register, and the account you make becomes the admin.',
-        },
-      ],
-      facts: [
-        { label: 'Roles', value: 'Admin and member' },
-        { label: 'Auth', value: 'Bcrypt and JWT, 7-day expiry' },
-        { label: 'Tests', value: '44 against pg-mem, production SQL, in CI' },
-        { label: 'Storage', value: 'PostgreSQL on Neon, free tier' },
-      ],
-      note: 'The test database is an in-memory Postgres (pg-mem), not SQLite or a mocked repository: every query the suite runs is the same SQL the app runs in production, enforced by CI on every push and pull request. The first request after an idle period takes a few seconds because Neon puts the free database to sleep, and the tier costs nothing at any traffic a demo sees. I wrote the code and used AI to understand errors, explain patterns and try ideas. This is a hobby project, not employment and not data analysis work.',
-    },
-    {
-      id: 'docvault',
-      title: 'DocVault',
-      cardLabel: 'HOBBY PROJECT + AI HELP',
-      kicker: 'AI-assisted hobby project',
-      result: 'An admin, a reviewer and a viewer see the same page and can do different things, and the page can show you the server refusing.',
-      body: 'A document management app built to demonstrate one failure mode precisely: permissions scattered across the UI and never enforced on the server. One matrix defines five permissions across viewer, reviewer and admin, the UI gates rendering from it, and every route handler enforces it. It fails closed: a role the matrix does not know gets zero permissions instead of an exception. Demo logins are printed on the login page because the reviewer is supposed to watch the refusal happen.',
-      stack: ['Next.js', 'React', 'TypeScript', 'Zustand', 'Zod', 'Vitest'],
-      repo: 'https://github.com/0535MANIDEEP/docvault',
-      live: { label: 'Live demo', href: 'https://docvault-blond-rho.vercel.app' },
-      screenshot: { src: 'projects/docvault-register.png', alt: 'The DocVault register, listing documents with their statuses' },
-      actions: [
-        {
-          label: 'See it working',
-          href: 'https://docvault-blond-rho.vercel.app',
-          kind: 'demo',
-          detail: 'Sign in as the admin, the reviewer or the viewer from the login page, and the demo fills the credentials in for you.',
-        },
-      ],
-      facts: [
-        { label: 'Roles', value: 'Admin, reviewer, viewer' },
-        { label: 'Permissions', value: 'Five, one per action, fail-closed' },
-        { label: 'Tests', value: '15 on every push and pull request' },
-        { label: 'The point', value: 'The server refuses, not the interface' },
-      ],
-      note: 'Fail-closed by construction: unknown roles get nothing, tokens expire after eight hours and the cookie is httpOnly with SameSite lax, and the message for an expired token is identical to the message for a tampered one, so a caller learns nothing about which was wrong. The store is in-memory on purpose; swapping it for Postgres touches the repository layer, not the route handlers. I wrote the code and used AI to understand errors, explain patterns and try ideas. This is a hobby project, not employment and not data analysis work.',
+      note: 'Command-line practice project only. No GUI, no login, no professional claim.',
     },
   ],
 };
@@ -581,17 +504,17 @@ export const faq = {
     {
       question: 'Who is Manideep Daram?',
       answer:
-        'Manideep Daram is a B.Tech Computer Science graduate (2024, 8.53 CGPA) from Vidya Jyothi Institute of Technology, Hyderabad. He is a fresher open to entry-level roles. From December 2023 to May 2024 he was a Frontend Developer Intern at Crystalline Software Technologies, working on screens for a production risk-management application.',
+        'Manideep Daram is a B.Tech Computer Science graduate (2024, 8.53 CGPA) from Vidya Jyothi Institute of Technology, Hyderabad. He is a fresher open to entry-level roles. From December 2023 to May 2024 he was a Frontend Developer Intern at Crystalline Software Technologies.',
     },
     {
       question: 'What did he do after graduating in 2024?',
       answer:
-        'After graduating in 2024 he had no full-time job. He kept working with tech. He completed free SQL and IBM courses, built and published a 14-query Superstore analysis with a plain HTML/JavaScript dashboard, and used AI help to explore two hobby web projects. In January 2026 he was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. Public GitHub commits in November 2026 show the work. He is now applying for entry-level roles.',
+        'After graduating in 2024 he had no full-time job. He completed free SQL and IBM courses and built practice projects with AI assistance while learning. In January 2026 he was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. He is now applying for entry-level roles.',
     },
     {
       question: 'What data work can he show?',
       answer:
-        'A public sales analysis project on 9,994 Superstore order lines. He cleaned the data with pandas, loaded it into SQLite and wrote 14 SQL queries with CTEs and window functions. The repository includes the queries and the saved output, which reports $2,297,200.86 in sales, a 12.47% margin and a -48.16% margin at discounts of 31% and above.',
+        'One simple college-level practice project: a Student Result Calculator in Python and SQLite. Enter a name and marks for 5 subjects and it calculates the total, percentage and grade, then saves the result with basic SQL.',
     },
     {
       question: 'Is Manideep Daram available for hire?',
@@ -601,7 +524,7 @@ export const faq = {
     {
       question: 'Does he claim Power BI or dashboard experience?',
       answer:
-        'No Power BI, Tableau or production BI experience is claimed. He built a small filterable dashboard in plain HTML, CSS and JavaScript from the same public Superstore rows and published it with GitHub Pages. The repository states exactly what the project does and does not cover.',
+        'No Power BI, Tableau or production BI experience is claimed. Dashboard and data tools in the practice projects are not claimed as his skills.',
     },
     {
       question: 'Has Manideep Daram published research?',

@@ -94,19 +94,18 @@ invented. To change the site, edit that one file.
 
 ## Projects
 
-Three, ordered by relevance to the target role. The sales analysis leads because it is
-the public SQL and Python evidence. TaskFlow and DocVault are AI-assisted hobby
-projects, not employment. Each card carries exactly two controls, **Project details**
-and **Code**, and nothing else, so the card is a choice rather than a menu of five
-equally weighted pills. Everything else lives on the detail page at
-`#/project/<id>`, which is a real URL: linkable, reload safe, and closed by the
-browser back button.
+One simple college-level practice project: Student Result Calculator (Python basics
+and SQL basics, command-line input of marks for 5 subjects, total/percentage/grade
+calculation, saved in SQLite). Other practice projects on GitHub were built with AI
+assistance while learning and are not claimed as independent work or skills. Each
+card carries exactly two controls, **Project details** and **Code**, and nothing
+else, so the card is a choice rather than a menu of five equally weighted pills.
+Everything else lives on the detail page at `#/project/<id>`, which is a real URL:
+linkable, reload safe, and closed by the browser back button.
 
-| Project | Stack | Where |
-| --- | --- | --- |
-| Sales Analysis using SQL and Python | Python, pandas, SQLite, SQL, matplotlib | [Source](https://github.com/0535MANIDEEP/data-analyst-fresher-project) · [Saved output](https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt) |
-| TaskFlow | React, TypeScript, Node.js, Express, PostgreSQL | [Live](https://taskflow-web-rosy.vercel.app/) · [Source](https://github.com/0535MANIDEEP/taskflow) |
-| DocVault | Next.js, React, TypeScript, Zustand, Zod | [Live](https://docvault-blond-rho.vercel.app/) · [Source](https://github.com/0535MANIDEEP/docvault) |
+| Project | Where |
+| --- | --- |
+| Student Result Calculator | [GitHub profile](https://github.com/0535MANIDEEP) |
 
 The publication is listed separately from the projects. The paper is
 [JETIR2404570](https://www.jetir.org/papers/JETIR2404570.pdf), pp. f645-f647, April
