@@ -593,7 +593,7 @@ describe('the learning path is public and checkable', () => {
 
   test('the roadmap links to the exact project files used for practice', () => {
     const section = learningRegion();
-    for (const file of ['sql/analysis.sql', 'outputs/query_results.txt', 'python/prepare.py', 'docs/app.js']) {
+    for (const file of ['schema.sql', 'student_result.py', 'weather-app/script.js', 'weather-app/index.html']) {
       assert.ok(section.includes(file), `the roadmap does not name ${file}`);
     }
   });
