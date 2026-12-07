@@ -177,8 +177,8 @@ export const about = {
   heading: 'I start with the data and write down what I did',
   body: [
     'B.Tech Computer Science graduate (2024), Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10). Fresher open to entry-level roles. Fundamentals from B.Tech coursework, free courses and practice projects: C, Python basics, DBMS and SQL basics, HTML, CSS and JavaScript basics, REST APIs (basic GET/fetch), localStorage.',
-    'All projects on GitHub were built with AI assistance while learning and are not claimed as my own work or skills.',
-    'Six-month Frontend Developer Intern internship at Crystalline Software Technologies (Dec 2023 to May 2024), listed as past experience only.',
+    'Two simple practice projects are listed below: Student Result Calculator and Weather App.',
+    'Six-month Frontend Developer Intern internship at Crystalline Software Technologies (Dec 2023 to May 2024).',
     'In January 2026 I was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. The documents are ideas, not a prototype or an award.',
   ],
   strengths: [
@@ -221,7 +221,7 @@ export const experience = {
       role: 'Building a public data project',
       period: 'Jul 2024 to Present',
       bullets: [
-        { label: 'Practice projects on GitHub were built with AI assistance while learning and are not claimed as my own work or skills.' },
+        { label: 'Worked on two simple practice projects: Student Result Calculator and Weather App.' },
       ],
     },
   ],
@@ -553,7 +553,7 @@ export const faq = {
     {
       question: 'What did he do after graduating in 2024?',
       answer:
-        'After graduating in 2024 he had no full-time job. He completed free SQL and IBM courses and built practice projects with AI assistance while learning. In January 2026 he was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. He is now applying for entry-level roles.',
+        'After graduating in 2024 he had no full-time job. He completed free SQL and IBM courses and worked on practice projects while learning. In January 2026 he was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. He is now applying for entry-level roles.',
     },
     {
       question: 'What data work can he show?',
