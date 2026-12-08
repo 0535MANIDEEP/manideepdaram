@@ -466,6 +466,10 @@ export const projects = {
       body: 'React practice project: SearchForm collects the city, App fetches two GET APIs (geocoding, then forecast), and WeatherCard displays the result. The last result is saved in localStorage and restored on reload with useEffect.',
       stack: ['React', 'JavaScript', 'REST API', 'localStorage', 'HTML', 'CSS'],
       repo: 'https://github.com/0535MANIDEEP/weather-app-react',
+      live: {
+        href: 'https://0535manideep.github.io/weather-app-react/',
+        label: 'Live demo',
+      },
       actions: [
         {
           label: 'See the approach',

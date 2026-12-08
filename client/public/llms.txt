@@ -20,7 +20,7 @@ TaskFlow and DocVault are earlier hobby projects on GitHub, built with AI help w
 ## Project
 
 - Student Result Calculator: a simple practice project in Python and SQLite. Enter a name and marks for 5 subjects and it calculates the total, percentage and grade, then saves the result with basic SQL.
-- Weather App: a simple practice project in React. Search a city: GET geocoding API for latitude/longitude, then GET forecast API for temperature, weather code and wind speed. Components (App, SearchForm, WeatherCard) use useState/useEffect; last result saved in localStorage and shown again on reload.
+- Weather App: a simple practice project in React. Search a city: GET geocoding API for latitude/longitude, then GET forecast API for temperature, weather code and wind speed. Components (App, SearchForm, WeatherCard) use useState/useEffect; last result saved in localStorage and shown again on reload. Live demo: https://0535manideep.github.io/weather-app-react/
 
 ## Hackathon participation
 
