@@ -12,20 +12,20 @@ import { RevealGroup, RevealItem } from './Reveal.jsx';
  */
 export function MetricsBand() {
   return (
-    <section aria-label="Key facts" className="border-y border-line bg-ink-raised">
+    <section aria-label="Key facts" className="border-y border-accent bg-accent">
       <RevealGroup className="container-page grid grid-cols-2 md:grid-cols-4">
         {metrics.map((m, i) => (
           <RevealItem
             key={m.label}
-            className={`px-1 py-8 sm:px-6 ${i > 0 ? 'border-l border-line' : ''} ${
-              i >= 2 ? 'border-t border-line md:border-t-0' : ''
+            className={`px-1 py-8 sm:px-6 ${i > 0 ? 'border-l border-white/15' : ''} ${
+              i >= 2 ? 'border-t border-white/15 md:border-t-0' : ''
             }`}
           >
-            <p className="font-display text-3xl font-bold tracking-tight text-primary sm:text-4xl">
+            <p className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
               {m.value}
             </p>
-            <p className="mt-2 text-sm font-medium text-primary">{m.label}</p>
-            <p className="mt-1 font-mono text-[11px] leading-relaxed text-muted">{m.sub}</p>
+            <p className="mt-2 text-sm font-medium text-white">{m.label}</p>
+            <p className="mt-1 font-mono text-[11px] leading-relaxed text-white/70">{m.sub}</p>
           </RevealItem>
         ))}
       </RevealGroup>

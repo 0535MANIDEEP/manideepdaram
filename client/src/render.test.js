@@ -613,6 +613,7 @@ describe('the reference composition, told with only verified facts', () => {
       'projects',
       'experience',
       'education',
+      'credentials',
       'skills',
       'research',
       'contact',

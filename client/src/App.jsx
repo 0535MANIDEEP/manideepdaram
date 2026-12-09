@@ -6,6 +6,7 @@ import { Hero } from './components/Hero.jsx';
 import { MetricsBand } from './components/MetricsBand.jsx';
 import { About } from './components/About.jsx';
 import { Education } from './components/Education.jsx';
+import { Credentials } from './components/Credentials.jsx';
 import { Experience } from './components/Experience.jsx';
 import { Skills } from './components/Skills.jsx';
 import { Projects } from './components/Projects.jsx';
@@ -75,6 +76,7 @@ export default function App() {
         <Projects onOpen={open} />
         <Experience />
         <Education />
+        <Credentials />
         <Skills />
         <Research />
         <Contact />
