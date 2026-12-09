@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#06080C" />
+<title>From CLI to REST API in Python with no framework | Manideep Daram</title>
+<meta name="description" content="Adding an HTTP API to a Python + SQLite CLI project using only the standard library: validation at the boundary, status codes, and tests against a real server. Practice project, not employment." />
+<link rel="icon" type="image/svg+xml" href="/manideepdaram/favicon.svg" />
+<link rel="canonical" href="https://0535manideep.github.io/manideepdaram/writing/cli-to-rest-api/" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="From CLI to REST API in Python with no framework" />
+<meta property="og:url" content="https://0535manideep.github.io/manideepdaram/writing/cli-to-rest-api/" />
+<meta property="og:image" content="https://0535manideep.github.io/manideepdaram/og.png" />
+<meta property="og:site_name" content="Manideep Daram" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="From CLI to REST API in Python with no framework" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "From CLI to REST API in Python with no framework",
+  "author": { "@type": "Person", "@id": "https://0535manideep.github.io/manideepdaram/#person", "name": "Manideep Daram" },
+  "publisher": { "@type": "Person", "name": "Manideep Daram" },
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "url": "https://0535manideep.github.io/manideepdaram/writing/cli-to-rest-api/",
+  "description": "Adding an HTTP API to a Python + SQLite CLI project using only the standard library."
+}
+</script>
+<style>
+  body{background:#06080C;color:#e6e6e6;font:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65;margin:0;padding:2.5rem 1rem;max-width:48rem;margin:auto}
+  a{color:#67e8f9} h1,h2,h3{color:#fff;line-height:1.25}
+  h1{font-size:1.75rem;margin:0 0 1rem} h2{font-size:1.25rem;margin:1.75rem 0 .5rem}
+  code{background:#111827;padding:.1em .35em;border-radius:4px}
+  pre{background:#111827;border:1px solid #1f2937;padding:.75rem 1rem;border-radius:.5rem;overflow-x:auto;font-size:.85rem}
+  .note{border:1px solid #1f2937;background:#0b1016;padding:.75rem 1rem;border-radius:.5rem}
+  .meta{color:#9ca3af;font-size:.85rem}
+</style>
+</head>
+<body>
+
+<h1>From CLI to REST API in Python with no framework</h1>
+<p class="meta">Manideep Daram, 2026-12-09, B.Tech CSE fresher (2024), Hyderabad | <a href="https://0535manideep.github.io/manideepdaram/">portfolio</a></p>
+
+<p class="note"><strong>TL;DR.</strong> A command-line project is a good first project and a bad last one. I added an HTTP API to my Student Result Calculator using only <code>http.server</code> and <code>sqlite3</code>: no Flask, no FastAPI, no dependencies. What it taught me: the boundary is where the real thinking happens, status codes are part of the interface, and tests against a real server catch what mocks never do.</p>
+
+<p>Source: <a href="https://github.com/0535MANIDEEP/student-result-calculator">github.com/0535MANIDEEP/student-result-calculator</a> (<code>api.py</code>, <code>test_api.py</code>).</p>
+
+<h2>1. The boundary is where the real thinking happens</h2>
+<p>The CLI trusted <code>input()</code> after a validation loop. The browser does not. An API receives anything: a string where a list belongs, four marks instead of five, a mark of 101. Each of those is now a check:</p>
+<pre>if not isinstance(name, str) or not name.strip():
+    raise ValueError("name is required")
+if (not isinstance(marks, list) or len(marks) != 5
+        or not all(isinstance(m, int) and not isinstance(m, bool) and 0 &lt;= m &lt;= 100 for m in marks)):
+    raise ValueError("marks must be a list of 5 integers between 0 and 100")</pre>
+<p>The <code>not isinstance(m, bool)</code> looks paranoid until you remember that in Python <code>True</code> is an <code>int</code>, so a JSON <code>true</code> in the marks array would pass a naive check.</p>
+
+<h2>2. Status codes are part of the interface</h2>
+<p>A CLI prints. An API answers. 201 when a student is created, 204 when a delete worked, 404 for a row that is not there, 400 for bad input. Each code is a small contract, and both clients and tests rely on it. A 204 with a body is a bug the browser will not complain about, but the tests do.</p>
+
+<h2>3. Tests against a real server, not mocks</h2>
+<p>The suite starts the actual HTTP server on a random port with a temporary database, then talks to it with <code>urllib</code>:</p>
+<pre>cls.server = ThreadingHTTPServer(("127.0.0.1", 0), api.Handler)
+cls.thread = threading.Thread(target=cls.server.serve_forever, daemon=True)
+cls.thread.start()
+cls.base = f"http://127.0.0.1:{cls.server.server_address[1]}"</pre>
+<p>That catches what a mock never would: wrong routing, missing JSON headers, a connection left open. Six tests, every one exercising the real stack. The first run failed in teardown, not in the assertions: a SQLite connection in the test helper was never closed, so Windows refused to delete the temp database. The fix was <code>contextlib.closing</code>, which is also what the API itself uses.</p>
+
+<h2>4. What I did not do</h2>
+<p>No authentication, no ORM, no deployment. It runs locally. Saying that out loud is part of the project: it is a learning backend, not a production service. The honest scope is what makes the rest believable.</p>
+
+<p>The CLI still works. The API is just a second door to the same SQLite file. If you have a CLI project, this is the cheapest way to learn backend basics without hiding behind a framework.</p>
+
+<p class="meta">Practice project, built with AI assistance while learning. Not employment, not a skill claim. The code is public and can be read line by line.</p>
+
+<p><a href="/manideepdaram/writing/">&larr; back to writing</a></p>
+</body>
+</html>
