@@ -41,7 +41,7 @@ export const identityRecord = {
     { key: 'base', value: 'Hyderabad, India' },
   ],
   manifest: [
-    { path: 'weather-app-react/src/App.jsx', note: 'React project' },
+    { path: 'mini-store/api.py', note: 'Python API project' },
     { path: 'student_result.py', note: 'Python + SQLite project' },
   ],
 };
@@ -126,6 +126,15 @@ export const projectFlows = {
       { icon: 'chartLine', label: 'Save and show', detail: 'Result is shown on the page and saved in localStorage for next time' },
     ],
   },
+  'mini-store': {
+    caption: 'How it works',
+    steps: [
+      { icon: 'code', label: 'Browse the catalog', detail: 'The page fetches GET /products and renders each product with textContent' },
+      { icon: 'userPlus', label: 'Add to cart', detail: 'The cart lives in localStorage, so it survives a reload' },
+      { icon: 'sealCheck', label: 'Place the order', detail: 'POST /orders sends only product ids and quantities, never prices' },
+      { icon: 'checkCircle', label: 'The server decides', detail: 'It re-reads prices, checks stock, writes the order and decrements stock in one transaction' },
+    ],
+  },
   'linkedin-badge': {
     caption: 'How it works',
     steps: [
@@ -180,7 +189,7 @@ export const about = {
   heading: 'About',
   body: [
     'B.Tech Computer Science graduate (2024), Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10). Fresher open to entry-level frontend and software roles.',
-    'I build with Python, SQL, HTML, CSS, JavaScript and React: a Weather App in React and a Student Result Calculator in Python and SQLite. I was a Frontend Developer Intern at Crystalline Software Technologies (Dec 2023 to May 2024).',
+    'I build with Python, SQL, HTML, CSS, JavaScript and React: a Mini Store (e-commerce) with a tested REST API, a Student Result Calculator in Python and SQLite, and a LinkedIn Badge Generator. I was a Frontend Developer Intern at Crystalline Software Technologies (Dec 2023 to May 2024).',
   ],
   strengths: [
     { label: 'Frontend', detail: 'HTML, CSS, JavaScript, React' },
@@ -411,41 +420,6 @@ export const projects = {
   heading: 'Projects',
   items: [
     {
-      id: 'weather-app',
-      title: 'Weather App',
-      cardLabel: 'REACT + REST API',
-      kicker: 'Project',
-      result: 'Search a city and view current weather.',
-      body: 'React app that takes a city name, fetches coordinates and current weather from Open-Meteo APIs, and displays the result. The last searched result is saved in localStorage.',
-      stack: ['React', 'JavaScript', 'REST API', 'localStorage', 'HTML', 'CSS'],
-      repo: 'https://github.com/0535MANIDEEP/weather-app-react',
-      live: {
-        href: 'https://0535manideep.github.io/weather-app-react/',
-        label: 'Live demo',
-      },
-      actions: [
-        {
-          label: 'View code',
-          href: 'https://github.com/0535MANIDEEP/weather-app-react',
-          kind: 'external',
-          detail: 'View the React source code on GitHub.',
-        },
-        {
-          label: 'Live demo',
-          href: 'https://0535manideep.github.io/weather-app-react/',
-          kind: 'external',
-          detail: 'Open the deployed Weather App and test city search in the browser.',
-        },
-      ],
-      facts: [
-        { label: 'Stack', value: 'React, JavaScript' },
-        { label: 'API', value: 'Open-Meteo' },
-        { label: 'Storage', value: 'localStorage' },
-        { label: 'Deploy', value: 'GitHub Pages' },
-      ],
-      note: '',
-    },
-    {
       id: 'student-result',
       title: 'Student Result Calculator',
       cardLabel: 'PYTHON + SQLITE + API',
@@ -508,6 +482,37 @@ export const projects = {
         { label: 'Output', value: 'SVG, PNG, PDF' },
         { label: 'Options', value: 'Photo, colors, styles' },
         { label: 'Deploy', value: 'GitHub Pages' },
+      ],
+      note: '',
+    },
+    {
+      id: 'mini-store',
+      title: 'Mini Store',
+      cardLabel: 'PYTHON + SQLITE + JAVASCRIPT',
+      kicker: 'Project',
+      result: 'A working store: catalog, cart and orders with server-side pricing.',
+      body: 'Small e-commerce demo with a Python standard-library REST API (http.server, sqlite3) and a vanilla JavaScript storefront. The server validates the order, recomputes the total from database prices and decrements stock inside one transaction. Seven unittest cases run against a real HTTP server and a temporary database.',
+      stack: ['Python', 'SQLite', 'REST API', 'JavaScript', 'HTML', 'CSS'],
+      repo: 'https://github.com/0535MANIDEEP/mini-store',
+      actions: [
+        {
+          label: 'View code',
+          href: 'https://github.com/0535MANIDEEP/mini-store',
+          kind: 'external',
+          detail: 'Read the API, the tests and the storefront on GitHub.',
+        },
+        {
+          label: 'API source',
+          href: 'https://github.com/0535MANIDEEP/mini-store/blob/main/api.py',
+          kind: 'external',
+          detail: 'Read api.py: products, orders, stock transaction.',
+        },
+      ],
+      facts: [
+        { label: 'Backend', value: 'Python, SQLite' },
+        { label: 'Frontend', value: 'Vanilla JavaScript' },
+        { label: 'Tests', value: '7 unittest cases' },
+        { label: 'Status codes', value: '201, 204, 400, 404, 409' },
       ],
       note: '',
     },

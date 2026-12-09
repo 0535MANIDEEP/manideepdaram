@@ -20,7 +20,7 @@ export function Projects({ onOpen }) {
       <div className="container-page">
         <SectionHeading
           title={projects.heading}
-          lede="Weather App, Student Result Calculator and the LinkedIn Badge Generator, with public source on GitHub."
+          lede="Mini Store, Student Result Calculator and the LinkedIn Badge Generator, with public source on GitHub."
           id="projects-heading"
         />
 
