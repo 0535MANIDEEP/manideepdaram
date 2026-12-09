@@ -73,10 +73,10 @@
   --color-line: rgb(15 23 42 / 0.12);
   --color-line-strong: rgb(15 23 42 / 0.24);
 
-  /* Type: one plain sans family everywhere. */
-  --font-display: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-body: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-mono: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  /* Type: the self-hosted families loaded in main.jsx. */
+  --font-display: 'Syne', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
   /* Radius: ONE system.
      Surfaces and inputs are near-sharp (tactical register).

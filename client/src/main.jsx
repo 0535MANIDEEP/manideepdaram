@@ -19,11 +19,11 @@ import { Toaster } from 'sonner';
 
 import './index.css';
 import App from './App.jsx';
-import { DARK_TOASTER } from './theme/toaster.js';
+import { LIGHT_TOASTER } from './theme/toaster.js';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <App />
-    <Toaster {...DARK_TOASTER} />
+    <Toaster {...LIGHT_TOASTER} />
   </StrictMode>,
 );
