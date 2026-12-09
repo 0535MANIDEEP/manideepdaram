@@ -1,4 +1,4 @@
-import { education } from '../data/content.js';
+﻿import { education } from '../data/content.js';
 import { SectionHeading, DataLabel } from './SectionHeading.jsx';
 import { RevealGroup, RevealItem } from './Reveal.jsx';
 
@@ -8,7 +8,7 @@ import { RevealGroup, RevealItem } from './Reveal.jsx';
  */
 export function Education() {
   return (
-    <section id="education" className="border-y border-line bg-ink-raised py-24 sm:py-32">
+    <section id="education" className="border-y border-line bg-ink-raised py-16 sm:py-24">
       <div className="container-page">
         <SectionHeading title={education.heading} id="education-heading" />
 

@@ -105,7 +105,7 @@ export function Contact() {
   const busy = status === 'submitting';
 
   return (
-    <section id="contact" className="py-24 sm:py-32">
+    <section id="contact" className="py-16 sm:py-24">
       <div className="container-page grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-5">
           <SectionHeading title={contact.heading} lede={contact.body} id="contact-heading" />

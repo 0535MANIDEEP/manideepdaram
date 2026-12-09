@@ -1,4 +1,4 @@
-import { experience } from '../data/content.js';
+﻿import { experience } from '../data/content.js';
 import { SectionHeading } from './SectionHeading.jsx';
 import { Reveal } from './Reveal.jsx';
 import { Icon } from './icons.jsx';
@@ -14,7 +14,7 @@ import { Icon } from './icons.jsx';
  */
 export function Experience() {
   return (
-    <section id="experience" className="py-24 sm:py-32">
+    <section id="experience" className="py-16 sm:py-24">
       <div className="container-page">
         <SectionHeading title={experience.heading} id="experience-heading" />
 

@@ -11,7 +11,7 @@ const SPANS = ['lg:col-span-7', 'lg:col-span-5', 'lg:col-span-5', 'lg:col-span-7
 
 export function Skills() {
   return (
-    <section id="skills" className="py-24 sm:py-32">
+    <section id="skills" className="py-16 sm:py-24">
       <div className="container-page">
         <SectionHeading title={skills.heading} id="skills-heading" />
 

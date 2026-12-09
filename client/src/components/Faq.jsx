@@ -1,10 +1,10 @@
-import { faq } from '../data/content.js';
+﻿import { faq } from '../data/content.js';
 import { SectionHeading } from './SectionHeading.jsx';
 import { Reveal } from './Reveal.jsx';
 
 /**
  * Visible FAQ, mirrored by FAQPage JSON-LD in index.html. The structured data
- * and this markup must state the same seven questions and answers — Google
+ * and this markup must state the same seven questions and answers â€” Google
  * discounts FAQ rich results whose markup disagrees with the page, and an
  * answer that exists only in a <script> tag is treated as invisible content.
  *
@@ -13,7 +13,7 @@ import { Reveal } from './Reveal.jsx';
  */
 export function Faq() {
   return (
-    <section id="faq" aria-labelledby="faq-heading" className="py-24 sm:py-32">
+    <section id="faq" aria-labelledby="faq-heading" className="py-16 sm:py-24">
       <div className="container-page grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-4">
           <SectionHeading title={faq.heading} lede={faq.lede} id="faq-heading" />

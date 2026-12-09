@@ -16,7 +16,7 @@ const SPANS = ['lg:col-span-12', 'lg:col-span-6', 'lg:col-span-6'];
 
 export function Projects({ onOpen }) {
   return (
-    <section id="projects" className="border-y border-line bg-ink-raised py-24 sm:py-32">
+    <section id="projects" className="border-y border-line bg-ink-raised py-16 sm:py-24">
       <div className="container-page">
         <SectionHeading
           title={projects.heading}

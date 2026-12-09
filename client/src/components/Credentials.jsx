@@ -1,4 +1,4 @@
-import { credentials } from '../data/content.js';
+﻿import { credentials } from '../data/content.js';
 import { SectionHeading, DataLabel } from './SectionHeading.jsx';
 import { RevealGroup, RevealItem } from './Reveal.jsx';
 
@@ -8,7 +8,7 @@ import { RevealGroup, RevealItem } from './Reveal.jsx';
  */
 export function Credentials() {
   return (
-    <section id="credentials" className="border-y border-line bg-ink-raised py-24 sm:py-32">
+    <section id="credentials" className="border-y border-line bg-ink-raised py-16 sm:py-24">
       <div className="container-page">
         <SectionHeading
           title={credentials.heading}
@@ -33,7 +33,7 @@ export function Credentials() {
                   className="mt-6 inline-flex w-fit items-center gap-2 border-b border-accent-40 pb-1 font-mono text-xs text-accent transition-colors hover:border-accent"
                 >
                   {item.linkLabel}
-                  <span aria-hidden="true">↗</span>
+                  <span aria-hidden="true">â†—</span>
                 </a>
               </article>
             </RevealItem>

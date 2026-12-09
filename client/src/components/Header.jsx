@@ -32,10 +32,8 @@ export function Header() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 h-[72px] border-b backdrop-blur-md transition-colors duration-300 ${
-        scrolled
-          ? 'border-line-strong bg-ink/92 shadow-[0_1px_0_0_rgba(255,255,255,0.04)]'
-          : 'border-transparent bg-ink/45'
+      className={`fixed inset-x-0 top-0 z-50 h-[72px] border-b bg-ink transition-colors duration-300 ${
+        scrolled ? 'border-line-strong' : 'border-line'
       }`}
     >
       <div className="container-page flex h-full items-center justify-between gap-6">

@@ -1,4 +1,4 @@
-import { learningPath } from '../data/content.js';
+﻿import { learningPath } from '../data/content.js';
 import { SectionHeading } from './SectionHeading.jsx';
 import { Reveal, RevealGroup, RevealItem } from './Reveal.jsx';
 
@@ -9,7 +9,7 @@ import { Reveal, RevealGroup, RevealItem } from './Reveal.jsx';
  */
 export function LearningPath() {
   return (
-    <section id="learning" className="border-y border-line bg-ink-raised py-24 sm:py-32">
+    <section id="learning" className="border-y border-line bg-ink-raised py-16 sm:py-24">
       <div className="container-page">
         <SectionHeading title={learningPath.heading} lede={learningPath.lede} id="learning-heading" />
 
@@ -51,7 +51,7 @@ export function LearningPath() {
           <span className="mr-1 font-mono text-[11px] uppercase tracking-[0.18em] text-muted">Pipeline</span>
           {learningPath.pipeline.map((step, i) => (
             <span key={step} className="flex items-center gap-3">
-              {i > 0 ? <span className="text-accent-40" aria-hidden="true">→</span> : null}
+              {i > 0 ? <span className="text-accent-40" aria-hidden="true">â†’</span> : null}
               <span className="font-mono text-[11px] text-primary">{step}</span>
             </span>
           ))}
@@ -103,7 +103,7 @@ export function LearningPath() {
                       className="flex items-center justify-between gap-4 px-5 py-4 font-mono text-[11px] text-primary transition-colors hover:bg-surface-hover hover:text-accent"
                     >
                       <span>{item.path}</span>
-                      <span className="text-accent-40" aria-hidden="true">↗</span>
+                      <span className="text-accent-40" aria-hidden="true">â†—</span>
                     </a>
                   </li>
                 ))}

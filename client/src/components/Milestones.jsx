@@ -1,4 +1,4 @@
-import { milestones } from '../data/content.js';
+﻿import { milestones } from '../data/content.js';
 import { SectionHeading } from './SectionHeading.jsx';
 import { RevealGroup, RevealItem } from './Reveal.jsx';
 
@@ -8,7 +8,7 @@ import { RevealGroup, RevealItem } from './Reveal.jsx';
  */
 export function Milestones() {
   return (
-    <section id="milestones" className="border-y border-line bg-ink-raised py-24 sm:py-32">
+    <section id="milestones" className="border-y border-line bg-ink-raised py-16 sm:py-24">
       <div className="container-page">
         <SectionHeading title={milestones.heading} id="milestones-heading" />
 
