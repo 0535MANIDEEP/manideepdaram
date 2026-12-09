@@ -534,7 +534,10 @@ describe('the internship stays checkable beside the projects', () => {
     assert.match(internship.period, /Dec 2023/);
     assert.match(internship.period, /May 2024/);
     assert.ok(internship.bullets.length >= 1, 'the internship entry is missing its bullet');
-    assert.ok(html.includes('6 months'), 'the rendered internship does not say six months');
+    assert.ok(
+      html.includes(internship.period),
+      'the rendered internship does not show its period',
+    );
     assert.ok(
       !/seven months|seven-month|7 months|Jun 2024|June 2024/i.test(html + JSON.stringify(content)),
       'a seven-month internship wording is still present',
@@ -575,9 +578,9 @@ describe('professional copy checks', () => {
     assert.ok(!html.includes('sys://'), 'the hero still uses a terminal file label');
   });
 
-  test('the trajectory lists the key dated steps', () => {
-    for (const period of ['2020 to 2024', 'Dec 2023 to May 2024', '2024 to present', 'Now']) {
-      assert.ok(html.includes(period), `the trajectory is missing ${period}`);
+  test('the key dates render in their sections', () => {
+    for (const period of ['2020 - 2024', 'Dec 2023 to May 2024']) {
+      assert.ok(html.includes(period), `the page is missing ${period}`);
     }
   });
 });

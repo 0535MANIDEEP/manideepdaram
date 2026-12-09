@@ -3,7 +3,6 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { useLenis } from './hooks/useLenis.js';
 import { Header } from './components/Header.jsx';
 import { Hero } from './components/Hero.jsx';
-import { MetricsBand } from './components/MetricsBand.jsx';
 import { About } from './components/About.jsx';
 import { Education } from './components/Education.jsx';
 import { Credentials } from './components/Credentials.jsx';
@@ -71,7 +70,6 @@ export default function App() {
       <Header />
       <main id="top">
         <Hero />
-        <MetricsBand />
         <About />
         <Projects onOpen={open} />
         <Experience />

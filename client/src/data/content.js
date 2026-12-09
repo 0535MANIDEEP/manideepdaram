@@ -171,8 +171,7 @@ export const about = {
   heading: 'About',
   body: [
     'B.Tech Computer Science graduate (2024), Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10). Fresher open to entry-level frontend and software roles.',
-    'Skills: Python, SQL, HTML, CSS, JavaScript, React, and Git. Projects: Weather App (React) and Student Result Calculator (Python, SQLite).',
-    'Frontend Developer Intern at Crystalline Software Technologies, Hyderabad (Dec 2023 to May 2024).',
+    'I build with Python, SQL, HTML, CSS, JavaScript and React: a Weather App in React and a Student Result Calculator in Python and SQLite. I was a Frontend Developer Intern at Crystalline Software Technologies (Dec 2023 to May 2024).',
   ],
   strengths: [
     { label: 'Frontend', detail: 'HTML, CSS, JavaScript, React' },
@@ -386,23 +385,15 @@ export const skills = {
     },
     {
       name: 'Database',
-      items: ['SQL', 'DBMS', 'Data Structures'],
+      items: ['SQL', 'SQLite', 'DBMS'],
     },
     {
       name: 'Web',
       items: ['HTML', 'CSS'],
     },
     {
-      name: 'APIs and storage',
-      items: ['REST APIs', 'localStorage'],
-    },
-    {
       name: 'Tools',
-      items: ['Git'],
-    },
-    {
-      name: 'Working with others',
-      items: ['Problem solving', 'Communication'],
+      items: ['Git', 'GitHub', 'VS Code'],
     },
   ],
 };

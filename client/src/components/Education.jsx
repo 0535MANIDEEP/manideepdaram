@@ -10,11 +10,7 @@ export function Education() {
   return (
     <section id="education" className="border-y border-line bg-ink-raised py-24 sm:py-32">
       <div className="container-page">
-        <SectionHeading
-          title={education.heading}
-          lede="One degree, six subjects that actually came up in the work below."
-          id="education-heading"
-        />
+        <SectionHeading title={education.heading} id="education-heading" />
 
         <RevealGroup className="mt-14" stagger={0.1}>
           <RevealItem>

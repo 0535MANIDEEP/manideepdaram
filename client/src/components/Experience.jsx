@@ -16,11 +16,7 @@ export function Experience() {
   return (
     <section id="experience" className="py-24 sm:py-32">
       <div className="container-page">
-        <SectionHeading
-          title={experience.heading}
-          lede="Six months in a product team, and what I built after it."
-          id="experience-heading"
-        />
+        <SectionHeading title={experience.heading} id="experience-heading" />
 
         <div className="mt-14">
           {experience.entries.map((entry) => (
@@ -89,13 +85,6 @@ export function Experience() {
           ))}
         </div>
 
-        <Reveal delay={0.1} className="mt-12">
-          <p className="max-w-[62ch] text-sm leading-relaxed text-muted">
-            The internship code is proprietary and was never pushed, so there is no
-            repository to link. Everything else on this site is public and can be
-            opened.
-          </p>
-        </Reveal>
       </div>
     </section>
   );
