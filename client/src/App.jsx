@@ -6,15 +6,11 @@ import { Hero } from './components/Hero.jsx';
 import { MetricsBand } from './components/MetricsBand.jsx';
 import { About } from './components/About.jsx';
 import { Education } from './components/Education.jsx';
-import { Credentials } from './components/Credentials.jsx';
-import { LearningPath } from './components/LearningPath.jsx';
 import { Experience } from './components/Experience.jsx';
 import { Skills } from './components/Skills.jsx';
 import { Projects } from './components/Projects.jsx';
 import { Research } from './components/Research.jsx';
 import { ProjectDetail } from './components/ProjectDetail.jsx';
-import { Milestones } from './components/Milestones.jsx';
-import { Faq } from './components/Faq.jsx';
 import { Contact } from './components/Contact.jsx';
 import { Footer } from './components/Footer.jsx';
 
@@ -79,12 +75,8 @@ export default function App() {
         <Projects onOpen={open} />
         <Experience />
         <Education />
-        <Credentials />
-        <LearningPath />
         <Skills />
         <Research />
-        <Milestones />
-        <Faq />
         <Contact />
       </main>
       <Footer />

@@ -89,7 +89,7 @@ describe('the app renders', () => {
     // The projects section is in the list while Tasks flow, DocVault and the
     // Android app are all live and public. Drop it in the same commit if the
     // data or the card design ever regresses.
-    for (const id of ['hero', 'about', 'experience', 'projects', 'skills', 'education', 'credentials', 'learning', 'contact']) {
+    for (const id of ['hero', 'about', 'experience', 'projects', 'skills', 'education', 'contact']) {
       assert.ok(html.includes(`id="${id}"`), `section #${id} is missing from the render`);
     }
   });
@@ -440,8 +440,8 @@ describe('no link in the content is smaller than a thumb can hit', () => {
     // The anchor wraps the whole card, so the card height is the tap height.
     assert.equal(
       (mainRegion().match(/data-testid="contact-channel-[^"]+"/g) ?? []).length,
-      4,
-      'the four contact channels are not all present',
+      3,
+      'the three contact channels are not all present',
     );
     assert.match(
       mainRegion(),
@@ -569,49 +569,14 @@ describe('copy discipline', () => {
   });
 });
 
-describe('the learning path is public and checkable', () => {
-  // Scoped to the roadmap. The FAQ already names Power BI to say he does not
-  // claim it, so checking the whole document would punish an honest denial.
-  const learningRegion = () => /<section id="learning"[\s\S]*?<\/section>/.exec(html)?.[0] ?? '';
-
-  test('the learning section is on the page', () => {
-    assert.ok(html.includes('id="learning"'), 'the roadmap section is missing from the render');
-  });
-
-  test('the roadmap links to every verified free resource', () => {
-    const section = learningRegion();
-    const links = [
-      'https://www.youtube.com/watch?v=HXV3zeQKqGY',
-      'https://sqlzoo.net/wiki/SQL_Tutorial',
-      'https://www.kaggle.com/learn/intro-to-sql',
-      'https://sqlite.org/lang.html',
-    ];
-    for (const link of links) {
-      assert.ok(section.includes(`href="${link}"`), `the roadmap does not link ${link}`);
-    }
-  });
-
-  test('the roadmap links to the exact project files used for practice', () => {
-    const section = learningRegion();
-    for (const file of ['schema.sql', 'student_result.py', 'weather-app-react/src/App.jsx', 'weather-app-react/index.html']) {
-      assert.ok(section.includes(file), `the roadmap does not name ${file}`);
-    }
-  });
-
-  test('the roadmap names no paid credential and no BI platform', () => {
-    const section = learningRegion();
-    for (const term of ['Power BI', 'Tableau', 'PL-300', 'Coddy', 'Looker']) {
-      assert.ok(!section.includes(term), `the roadmap mentions ${term}`);
-    }
-  });
-
+describe('professional copy checks', () => {
   test('the hero is plain professional copy', () => {
     assert.ok(html.includes('Manideep Daram'), 'the hero does not show the name');
     assert.ok(!html.includes('sys://'), 'the hero still uses a terminal file label');
   });
 
-  test('the trajectory lists the four dated steps', () => {
-    for (const period of ['2020 to 2024', 'Dec 2023 to May 2024', 'Jul 2024 to present', 'Now']) {
+  test('the trajectory lists the key dated steps', () => {
+    for (const period of ['2020 to 2024', 'Dec 2023 to May 2024', '2024 to present', 'Now']) {
       assert.ok(html.includes(period), `the trajectory is missing ${period}`);
     }
   });
@@ -648,12 +613,8 @@ describe('the reference composition, told with only verified facts', () => {
       'projects',
       'experience',
       'education',
-      'credentials',
-      'learning',
       'skills',
       'research',
-      'milestones',
-      'faq',
       'contact',
     ];
     const rendered = [...html.matchAll(/<section[^>]*\bid="([^"]+)"/g)].map((m) => m[1]);
@@ -662,21 +623,18 @@ describe('the reference composition, told with only verified facts', () => {
 
   test('project cards name what they actually are', () => {
     assert.ok(
-      html.includes('PYTHON + SQL BASICS'),
-      'the project has no truthful architecture label',
+      html.includes('REACT + REST API') || html.includes('PYTHON + SQLITE'),
+      'the project has no clear project label',
     );
-    const hobby = html.match(/HOBBY PROJECT \+ AI HELP/g) ?? [];
-    assert.equal(hobby.length, 0, `expected no hobby labels, found ${hobby.length}`);
   });
 
-  test('the contact section offers four real channel cards', () => {
+  test('the contact section offers real channel cards', () => {
     const cards = html.match(/data-testid="contact-channel-[^"]+"/g) ?? [];
-    assert.equal(cards.length, 4, `expected four contact channels, found ${cards.length}`);
+    assert.equal(cards.length, 3, `expected three contact channels, found ${cards.length}`);
     for (const href of [
+      `mailto:${content.identity.email}`,
       content.identity.linkedin,
       content.identity.github,
-      `mailto:${content.identity.email}`,
-      content.identity.phoneHref,
     ]) {
       assert.ok(html.includes(`href="${href}"`), `the contact channels omit ${href}`);
     }

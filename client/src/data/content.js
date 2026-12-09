@@ -37,13 +37,12 @@ export const identityRecord = {
   fields: [
     { key: 'name', value: identity.nameDisplay },
     { key: 'role', value: identity.role },
-    { key: 'stack', value: 'Python / SQL / HTML / CSS / JavaScript' },
+    { key: 'stack', value: 'Python / SQL / HTML / CSS / JavaScript / React' },
     { key: 'base', value: 'Hyderabad, India' },
   ],
   manifest: [
-    { path: 'student_result.py', note: 'Practice project' },
-    { path: 'weather-app-react/src/App.jsx', note: 'Practice project' },
-    { path: 'student-result-web/index.html', note: 'Practice project' },
+    { path: 'weather-app-react/src/App.jsx', note: 'React project' },
+    { path: 'student_result.py', note: 'Python + SQLite project' },
   ],
 };
 
@@ -52,7 +51,7 @@ export const trajectory = [
   {
     period: '2020 to 2024',
     label: 'B.Tech Computer Science',
-    detail: 'Vidya Jyothi Institute of Technology, 8.53 CGPA',
+    detail: 'Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10)',
   },
   {
     period: 'Dec 2023 to May 2024',
@@ -60,30 +59,25 @@ export const trajectory = [
     detail: 'Crystalline Software Technologies, Hyderabad',
   },
   {
-    period: 'Jul 2024 to present',
-    label: 'Practice projects',
-    detail: 'Deployed live and open source on GitHub.',
-  },
-  {
-    period: 'Jan 2026',
-    label: 'Hackathon idea submission',
-    detail: 'Team leader, Hyderabad Hustlers, AWS AI for Bharat',
+    period: '2024 to present',
+    label: 'Projects',
+    detail: 'Weather App (React) and Student Result Calculator (Python, SQLite)',
   },
   {
     period: 'Now',
     label: 'Open to entry-level roles',
-    detail: 'Python, SQL, HTML, CSS',
+    detail: 'Hyderabad or remote',
   },
 ];
 
 /** Hero. Max 4 text elements total (SS 4.7): eyebrow, headline, subtext, CTAs. */
 export const hero = {
   availability: 'AVAILABLE FOR ENTRY-LEVEL ROLES',
-  greetings: ['Hello', 'नमस्ते', 'నమస్కారం'],
+  greetings: ['Hello'],
   eyebrow: 'Open to entry-level roles',
   headlineLines: ['MANIDEEP', 'DARAM'],
   subtext:
-    'B.Tech CSE graduate (2024), Hyderabad. Fresher open to entry-level roles. Fundamentals: C, Python basics, DBMS and SQL basics, HTML, CSS and JavaScript basics, REST APIs (basic GET/fetch), localStorage, Git basics, React basics (components, props, useState, useEffect).',
+    'B.Tech CSE graduate (2024) from Hyderabad. Fresher open to entry-level frontend and software roles. Skills: Python, SQL, HTML, CSS, JavaScript, React, and Git.',
   primaryCta: { label: 'Request Resume', target: '#contact' },
   secondaryCta: { label: 'View Projects', target: '#projects' },
 };
@@ -158,8 +152,8 @@ export const projectFlows = {
 export const metrics = [
   { value: '8.53', label: 'B.Tech CGPA', sub: 'out of 10.0' },
   { value: '6 months', label: 'Frontend internship', sub: 'Dec 2023 to May 2024' },
-  { value: '2', label: 'Practice projects', sub: 'Student Result + Weather App' },
-  { value: '2024', label: 'Graduate', sub: 'Vidya Jyothi Institute' },
+  { value: '2', label: 'Projects', sub: 'Weather App + Student Result Calculator' },
+  { value: '2024', label: 'Graduate', sub: 'VJIT, Hyderabad' },
 ];
 
 /** Exactly ONE marquee on the page (SS 5). No locale strip inside it (SS 9.F). */
@@ -174,18 +168,17 @@ export const marqueeItems = [
 ];
 
 export const about = {
-  heading: 'I start with the data and write down what I did',
+  heading: 'About',
   body: [
-    'B.Tech Computer Science graduate (2024), Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10). Fresher open to entry-level roles. Fundamentals from B.Tech coursework, free courses and practice projects: C, Python basics, DBMS and SQL basics, HTML, CSS and JavaScript basics, REST APIs (basic GET/fetch), localStorage.',
-    'Two projects: Student Result Calculator and Weather App.',
-    'Six-month Frontend Developer Intern internship at Crystalline Software Technologies (Dec 2023 to May 2024).',
-    'In January 2026 I was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions.',
+    'B.Tech Computer Science graduate (2024), Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10). Fresher open to entry-level frontend and software roles.',
+    'Skills: Python, SQL, HTML, CSS, JavaScript, React, and Git. Projects: Weather App (React) and Student Result Calculator (Python, SQLite).',
+    'Frontend Developer Intern at Crystalline Software Technologies, Hyderabad (Dec 2023 to May 2024).',
   ],
   strengths: [
-    { label: 'Python basics', detail: 'From B.Tech coursework and free courses' },
-    { label: 'SQL basics', detail: 'SELECT statements, from coursework and free courses' },
-    { label: 'HTML and CSS basics', detail: 'From B.Tech coursework' },
-    { label: 'Coursework', detail: 'Data Structures, DBMS, OOP and Operating Systems' },
+    { label: 'Frontend', detail: 'HTML, CSS, JavaScript, React' },
+    { label: 'Programming', detail: 'Python, SQL, SQLite' },
+    { label: 'Tools', detail: 'Git, GitHub, VS Code' },
+    { label: 'Education', detail: 'B.Tech CSE, CGPA 8.53/10' },
   ],
 };
 
@@ -211,17 +204,8 @@ export const experience = {
       role: 'Frontend Developer Intern',
       period: 'Dec 2023 to May 2024',
       bullets: [
-        { label: 'Frontend Developer Intern internship at Crystalline Software Technologies, Hyderabad (Dec 2023 to May 2024).' },
-      ],
-    },
-    {
-      id: 'self-directed',
-      company: 'Self-directed practice',
-      location: 'Hyderabad, India',
-      role: 'Building a public data project',
-      period: 'Jul 2024 to Present',
-      bullets: [
-        { label: 'Worked on two simple practice projects: Student Result Calculator and Weather App.' },
+        { label: 'Built UI components using Vue.js during the internship.' },
+        { label: 'Assisted with frontend task tracking and code review work.' },
       ],
     },
   ],
@@ -424,46 +408,15 @@ export const skills = {
 };
 
 export const projects = {
-  heading: 'Selected work',
+  heading: 'Projects',
   items: [
-    {
-      id: 'student-result',
-      title: 'Student Result Calculator',
-      cardLabel: 'PYTHON + SQL BASICS',
-      kicker: 'Practice project',
-      result: 'Enter marks for 5 subjects and get the total, percentage and grade.',
-      body: 'A simple command-line program: enter a student name and marks for 5 subjects, then the program calculates the total, percentage and grade, saves the result in SQLite, and prints all students by percentage. Built to practice Python basics and SQL basics from college subjects.',
-      stack: ['Python', 'SQLite', 'SQL'],
-      repo: 'https://github.com/0535MANIDEEP/student-result-calculator',
-      actions: [
-        {
-          label: 'See the approach',
-          href: 'https://github.com/0535MANIDEEP/student-result-calculator',
-          kind: 'paper',
-          detail: 'Practice projects are public on the GitHub profile so a reader can open the source and run them.',
-        },
-        {
-          label: 'Run it yourself',
-          href: 'https://github.com/0535MANIDEEP/student-result-calculator/blob/main/README.md',
-          kind: 'external',
-          detail: 'Run student_result.py with Python 3 and type a name plus five marks to see the total, percentage and grade.',
-        },
-      ],
-      facts: [
-        { label: 'Language', value: 'Python basics' },
-        { label: 'Database', value: 'SQLite' },
-        { label: 'Input', value: 'Marks for 5 subjects' },
-        { label: 'Output', value: 'Total, percentage, grade' },
-      ],
-      note: 'Command-line practice project. No GUI and no login.',
-    },
     {
       id: 'weather-app',
       title: 'Weather App',
       cardLabel: 'REACT + REST API',
-      kicker: 'Practice project',
-      result: 'Search a city and get its current weather from a free REST API.',
-      body: 'React practice project: SearchForm collects the city, App fetches two GET APIs (geocoding, then forecast), and WeatherCard displays the result. The last result is saved in localStorage and restored on reload with useEffect.',
+      kicker: 'Project',
+      result: 'Search a city and view current weather.',
+      body: 'React app that takes a city name, fetches coordinates and current weather from Open-Meteo APIs, and displays the result. The last searched result is saved in localStorage.',
       stack: ['React', 'JavaScript', 'REST API', 'localStorage', 'HTML', 'CSS'],
       repo: 'https://github.com/0535MANIDEEP/weather-app-react',
       live: {
@@ -472,25 +425,50 @@ export const projects = {
       },
       actions: [
         {
-          label: 'See the approach',
+          label: 'View code',
           href: 'https://github.com/0535MANIDEEP/weather-app-react',
-          kind: 'paper',
-          detail: 'Practice projects are public on the GitHub profile so a reader can open the source and run them.',
+          kind: 'external',
+          detail: 'View the React source code on GitHub.',
         },
         {
-          label: 'Run it yourself',
-          href: 'https://github.com/0535MANIDEEP/weather-app-react/blob/main/README.md',
+          label: 'Live demo',
+          href: 'https://0535manideep.github.io/weather-app-react/',
           kind: 'external',
-          detail: 'Run npm install and npm run dev, type a city name, and watch the two API calls fill in temperature, weather and wind.',
+          detail: 'Open the deployed Weather App and test city search in the browser.',
         },
       ],
       facts: [
-        { label: 'API', value: 'Open-Meteo, no key needed' },
-        { label: 'Method', value: 'React components + fetch/await' },
-        { label: 'Storage', value: 'localStorage (last result)' },
-        { label: 'Data shown', value: 'Temperature, weather, wind' },
+        { label: 'Stack', value: 'React, JavaScript' },
+        { label: 'API', value: 'Open-Meteo' },
+        { label: 'Storage', value: 'localStorage' },
+        { label: 'Deploy', value: 'GitHub Pages' },
       ],
-      note: 'Needs internet for new searches. The saved last result is stored in localStorage and shown on reload.',
+      note: '',
+    },
+    {
+      id: 'student-result',
+      title: 'Student Result Calculator',
+      cardLabel: 'PYTHON + SQLITE',
+      kicker: 'Project',
+      result: 'Enter marks and calculate total, percentage, and grade.',
+      body: 'Python command-line project that takes a student name and marks for 5 subjects, calculates total, percentage, and grade, and saves results in SQLite.',
+      stack: ['Python', 'SQLite', 'SQL'],
+      repo: 'https://github.com/0535MANIDEEP/student-result-calculator',
+      actions: [
+        {
+          label: 'View code',
+          href: 'https://github.com/0535MANIDEEP/student-result-calculator',
+          kind: 'external',
+          detail: 'View the Python and SQLite source code on GitHub.',
+        },
+      ],
+      facts: [
+        { label: 'Stack', value: 'Python, SQLite' },
+        { label: 'Input', value: '5 subject marks' },
+        { label: 'Output', value: 'Total, percentage, grade' },
+        { label: 'Type', value: 'Command-line app' },
+      ],
+      note: '',
     },
   ],
 };
@@ -508,15 +486,15 @@ export const projects = {
 export const research = {
   heading: 'Publication',
   paperTitle: 'FoodForward: An Initiative to Reduce Food Wastage',
-  journal: 'International Journal of Emerging Technologies and Innovative Research',
-  approval: 'UGC Approved',
-  volumeIssue: 'Vol. 11, Issue 4, pp. f645-f647, April 2024',
+  journal: 'JETIR',
+  approval: '',
+  volumeIssue: 'April 2024',
   issn: 'ISSN 2349-9162',
   paperId: 'JETIR2404570',
   paperUrl: 'https://www.jetir.org/papers/JETIR2404570.pdf',
-  role: 'Co-author and core researcher',
+  role: 'Co-author',
   authors: 'RVN Vijayanand, D Manideep, B Mohari, D Pramod, K. Spandana Kumari',
-  body: 'Research and implementation of a platform to move surplus food from commercial sources to people who need it, reducing waste at the point of generation rather than after it. The prototype was built in HTML, CSS, JavaScript, Node.js and MySQL.',
+  body: 'Co-authored paper on a platform concept to connect surplus food sources with people in need.',
 };
 
 export const milestones = {
@@ -597,38 +575,37 @@ export const faq = {
 };
 
 export const contact = {
-  heading: 'Want to hire me? Request my resume.',
-  body: 'Tell me the role you are hiring for and I will send you my resume, along with anything relevant to that position.',
+  heading: 'Contact',
+  body: 'For entry-level frontend or software roles, reach out by email or LinkedIn. I can share my resume and project details.',
   channels: [
+    { name: 'Email', value: identity.email, href: `mailto:${identity.email}`, testId: 'contact-channel-email' },
     { name: 'LinkedIn', value: 'linkedin.com/in/manideep-daram', href: identity.linkedin, testId: 'contact-channel-linkedin' },
     { name: 'GitHub', value: 'github.com/0535MANIDEEP', href: identity.github, testId: 'contact-channel-github' },
-    { name: 'Email', value: identity.email, href: `mailto:${identity.email}`, testId: 'contact-channel-email' },
-    { name: 'Phone', value: identity.phone, href: identity.phoneHref, testId: 'contact-channel-phone' },
   ],
   fields: {
-    name: { label: 'Full name', placeholder: 'Priya Sharma', testId: 'contact-form-name' },
-    email: { label: 'Email address', placeholder: 'priya@company.com', testId: 'contact-form-email' },
+    name: { label: 'Full name', placeholder: 'Your name', testId: 'contact-form-name' },
+    email: { label: 'Email address', placeholder: 'you@company.com', testId: 'contact-form-email' },
     role: {
-      label: 'Role you are hiring for',
-      placeholder: 'Entry-level role',
+      label: 'Role',
+      placeholder: 'Entry-level frontend developer',
       testId: 'contact-form-role',
       required: true,
     },
     company: { label: 'Company', placeholder: 'Company name', testId: 'contact-form-company' },
     message: {
-      label: 'Job description or message',
-      placeholder: 'Role, team, and what you are looking for.',
+      label: 'Message',
+      placeholder: 'Role details or message.',
       testId: 'contact-form-message',
       optional: true,
     },
   },
-  submitLabel: 'Request Resume',
-  successTitle: 'Request received',
-  successBody: 'Thank you. I will respond with my resume shortly.',
+  submitLabel: 'Send Message',
+  successTitle: 'Message sent',
+  successBody: 'Thank you. I will respond shortly.',
   errors: {
     name: 'Please enter your name.',
     email: 'Please enter a valid email address.',
-    role: 'Please enter the role you are hiring for.',
+    role: 'Please enter the role.',
     network: 'Could not reach the server. Please try again.',
     generic: 'Something went wrong. Please try again.',
   },
