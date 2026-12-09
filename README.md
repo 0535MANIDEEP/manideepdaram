@@ -3,6 +3,8 @@
 Static single-page portfolio. Deployed to GitHub Pages.
 
 **Live:** https://0535manideep.github.io/manideepdaram/
+**LinkedIn:** https://www.linkedin.com/in/manideep-daram/
+**GitHub:** https://github.com/0535MANIDEEP
 
 B.Tech CSE Graduate (2024), Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10). Fresher open to entry-level roles.
 
