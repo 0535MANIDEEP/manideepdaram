@@ -4,6 +4,8 @@ Static single-page portfolio. Deployed to GitHub Pages.
 
 **Live:** https://0535manideep.github.io/manideepdaram/
 
+B.Tech CSE Graduate (2024), Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10). Fresher open to entry-level roles.
+
 ## Stack
 
 Vite 8, React 19, Tailwind CSS v4, Motion, Lenis, Phosphor icons. JavaScript with JSX. Deployed as static files by GitHub Actions.
@@ -45,8 +47,12 @@ Editable site content lives in `client/src/data/content.js`.
 
 ## Projects
 
-- **Weather App** (React, Open-Meteo API, localStorage) - https://github.com/0535MANIDEEP/weather-app-react
-- **Student Result Calculator** (Python, SQLite) - https://github.com/0535MANIDEEP/student-result-calculator
+- **Weather App** (React, Open-Meteo API, localStorage) - Live: https://0535manideep.github.io/weather-app-react/ | Repo: https://github.com/0535MANIDEEP/weather-app-react
+- **Student Result Calculator** (Python, SQLite) - Repo: https://github.com/0535MANIDEEP/student-result-calculator
+
+## Experience
+
+Frontend Developer Intern, Crystalline Software Technologies, Hyderabad (Dec 2023 to May 2024). Internship.
 
 ## Publication
 
