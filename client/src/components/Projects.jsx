@@ -6,13 +6,13 @@ import { SectionHeading } from './SectionHeading.jsx';
 import { RevealGroup, RevealItem } from './Reveal.jsx';
 
 /**
- * Layout family: a bento of three cells.
+ * Layout family: two equal cards side by side on desktop.
  *
- * The data project leads at full width, then the two full-stack practice
- * projects sit side by side. All three are public, and only the two live
- * demos carry links on the card.
+ * There are exactly two projects, so both get the same width. A leftover
+ * three-cell span array made the first card full width and the second half
+ * width, which read as broken rather than deliberate.
  */
-const SPANS = ['lg:col-span-12', 'lg:col-span-6', 'lg:col-span-6'];
+const SPANS = ['lg:col-span-6', 'lg:col-span-6'];
 
 export function Projects({ onOpen }) {
   return (
@@ -44,11 +44,8 @@ export function Projects({ onOpen }) {
                   ) : null}
 
                   <div className="flex flex-1 flex-col p-7">
-                    <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent-70">
+                    <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent-70">
                       {p.cardLabel}
-                    </p>
-                    <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
-                      {p.kicker}
                     </p>
                     <h3 className="mt-3 text-xl font-bold tracking-tight text-primary sm:text-2xl">
                       {p.title}
@@ -63,14 +60,14 @@ export function Projects({ onOpen }) {
                       {p.stack.map((tech) => (
                         <li
                           key={tech}
-                          className="rounded-surface border border-line px-2.5 py-1 font-mono text-[11px] text-muted"
+                          className="rounded-surface border border-line px-2.5 py-1 font-mono text-xs text-muted"
                         >
                           {tech}
                         </li>
                       ))}
                     </ul>
 
-                    <div className="mt-6 flex flex-wrap items-center gap-3">
+                    <div className="mt-auto flex flex-wrap items-center gap-3 pt-6">
                       <button
                         type="button"
                         onClick={() => onOpen(p.id)}
@@ -107,7 +104,7 @@ export function Projects({ onOpen }) {
                     </div>
 
                     {p.note ? (
-                      <p className="mt-4 text-[11px] leading-relaxed text-muted">
+                      <p className="mt-4 text-xs leading-relaxed text-muted">
                         {p.note}
                       </p>
                     ) : null}

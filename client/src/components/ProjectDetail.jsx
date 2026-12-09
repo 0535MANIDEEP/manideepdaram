@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+﻿import { useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 
 import { projects, projectFlows } from '../data/content.js';
@@ -85,7 +85,7 @@ export function ProjectDetail({ projectId, onClose }) {
       data-testid={`project-detail-${project.id}`}
     >
       <div className="flex shrink-0 items-center justify-between gap-4 border-b border-line px-5 py-4 sm:px-8">
-        <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent-70">
+        <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent-70">
           Project details
         </p>
         <button
@@ -125,7 +125,7 @@ export function ProjectDetail({ projectId, onClose }) {
         className="min-h-0 flex-1 overflow-y-auto overscroll-contain"
       >
         <div className="container-page py-12 sm:py-16">
-          <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent-70">
+          <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent-70">
             {project.kicker}
           </p>
           <h2 className="mt-3 text-3xl font-bold tracking-tight text-primary sm:text-4xl">
@@ -139,7 +139,7 @@ export function ProjectDetail({ projectId, onClose }) {
             {project.stack.map((tech) => (
               <li
                 key={tech}
-                className="rounded-surface border border-line px-2.5 py-1 font-mono text-[11px] text-muted"
+                className="rounded-surface border border-line px-2.5 py-1 font-mono text-xs text-muted"
               >
                 {tech}
               </li>
@@ -190,7 +190,7 @@ export function ProjectDetail({ projectId, onClose }) {
                       <Icon name="githubLogo" size={16} weight="fill" />
                       Visit the repository
                     </span>
-                    <span className="mt-2 block break-all font-mono text-[11px] text-muted">
+                    <span className="mt-2 block break-all font-mono text-xs text-muted">
                       {project.repo}
                     </span>
                   </a>
@@ -200,7 +200,7 @@ export function ProjectDetail({ projectId, onClose }) {
               <dl className="mt-8 grid grid-cols-2 gap-x-6 gap-y-5 border-t border-line pt-7">
                 {project.facts.map((fact) => (
                   <div key={fact.label}>
-                    <dt className="font-mono text-[11px] uppercase tracking-[0.16em] text-muted">
+                    <dt className="font-mono text-xs uppercase tracking-[0.16em] text-muted">
                       {fact.label}
                     </dt>
                     <dd className="mt-1.5 text-sm leading-snug text-primary">{fact.value}</dd>

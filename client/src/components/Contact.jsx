@@ -121,7 +121,7 @@ export function Contact() {
                   rel={channel.href.startsWith('http') ? 'noreferrer noopener' : undefined}
                   className="edge-lit group flex min-h-[84px] flex-col justify-between rounded-card bg-surface p-4 transition-colors duration-200 hover:border-accent-40 active:translate-y-[1px]"
                 >
-                  <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
+                  <span className="font-mono text-xs uppercase tracking-[0.18em] text-muted">
                     {channel.name}
                   </span>
                   {/* The whole card is the tap target. This keeps the value
@@ -195,7 +195,7 @@ export function Contact() {
               <div className="mt-5 flex flex-col gap-2">
                 <label htmlFor="message" className="text-sm font-medium text-primary">
                   {contact.fields.message.label}
-                  <span className="ml-2 font-mono text-[11px] font-normal text-muted">
+                  <span className="ml-2 font-mono text-xs font-normal text-muted">
                     optional
                   </span>
                 </label>
@@ -245,7 +245,7 @@ export function Contact() {
                   {busy ? 'Sending' : contact.submitLabel}
                 </button>
 
-                <p className="font-mono text-[11px] text-muted">
+                <p className="font-mono text-xs text-muted">
                   Fields marked * are required
                 </p>
               </div>

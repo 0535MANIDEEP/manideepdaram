@@ -26,7 +26,7 @@ export function Experience() {
               className="border-t border-line pt-8 sm:grid sm:grid-cols-12 sm:gap-8"
             >
               <div className="sm:col-span-4">
-                <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent-70">
+                <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent-70">
                   {entry.period}
                 </p>
                 <h3 className="mt-3 text-xl font-bold tracking-tight text-primary">
@@ -71,7 +71,7 @@ export function Experience() {
                               <Icon name="arrowUpRight" size={13} weight="bold" />
                               Live demo
                             </a>
-                            <span className="text-[11px] leading-relaxed text-muted">
+                            <span className="text-xs leading-relaxed text-muted">
                               {bullet.proof.note}
                             </span>
                           </p>

@@ -1,4 +1,4 @@
-import { Icon } from './icons.jsx';
+﻿import { Icon } from './icons.jsx';
 import { DataLabel } from './SectionHeading.jsx';
 
 /**
@@ -40,11 +40,11 @@ export function ProjectFlow({ caption, steps, citation }) {
 
       {citation ? (
         <div className="mt-6 flex flex-wrap items-baseline gap-x-3 gap-y-1 border-t border-line pt-4">
-          <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-accent-70">
+          <span className="font-mono text-xs uppercase tracking-[0.16em] text-accent-70">
             {citation.journal}
           </span>
-          <span className="font-mono text-[11px] text-muted">{citation.detail}</span>
-          <span className="font-mono text-[11px] text-muted">{citation.id}</span>
+          <span className="font-mono text-xs text-muted">{citation.detail}</span>
+          <span className="font-mono text-xs text-muted">{citation.id}</span>
         </div>
       ) : null}
     </div>

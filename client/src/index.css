@@ -93,6 +93,9 @@
 
 @layer base {
   html {
+    /* 18px root: the page is read on laptops and phones by recruiters, so the
+       whole rem-based type scale is one step larger than the browser default. */
+    font-size: 112.5%;
     scroll-behavior: smooth;
     /* Sticky header is 72px. Anchor targets must clear it. */
     scroll-padding-top: 6rem;

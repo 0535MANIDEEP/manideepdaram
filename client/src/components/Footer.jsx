@@ -1,4 +1,4 @@
-import { identity, footer, nav } from '../data/content.js';
+﻿import { identity, footer, nav } from '../data/content.js';
 import { Icon } from './icons.jsx';
 
 export function Footer() {
@@ -18,7 +18,7 @@ export function Footer() {
         </div>
 
         <nav aria-label="Elsewhere">
-          <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">Sections</p>
+          <p className="font-mono text-xs uppercase tracking-[0.18em] text-muted">Sections</p>
           <ul className="mt-4 space-y-2">
             {nav.map((item) => (
               <li key={item.label}>
@@ -34,7 +34,7 @@ export function Footer() {
         </nav>
 
         <div>
-          <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">Channels</p>
+          <p className="font-mono text-xs uppercase tracking-[0.18em] text-muted">Channels</p>
           <ul className="mt-4 flex flex-wrap items-center gap-3">
             {footer.socials.map((s) => (
               <li key={s.name}>
@@ -55,11 +55,11 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col items-start justify-between gap-4 sm:items-end">
-          <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">Page</p>
+          <p className="font-mono text-xs uppercase tracking-[0.18em] text-muted">Page</p>
           <a
             href="#top"
             data-testid="back-to-top"
-            className="inline-flex items-center gap-2 rounded-pill border border-line-strong px-4 py-2 font-mono text-[11px] uppercase tracking-[0.14em] text-primary transition-colors duration-200 hover:border-accent-40 hover:bg-accent-12 active:translate-y-[1px]"
+            className="inline-flex items-center gap-2 rounded-pill border border-line-strong px-4 py-2 font-mono text-xs uppercase tracking-[0.14em] text-primary transition-colors duration-200 hover:border-accent-40 hover:bg-accent-12 active:translate-y-[1px]"
           >
             Back to top
           </a>
@@ -68,10 +68,10 @@ export function Footer() {
 
       <div className="border-t border-line">
         <div className="container-page flex flex-col gap-2 py-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-mono text-[11px] text-muted">
+          <p className="font-mono text-xs text-muted">
             {year} {identity.name}. All rights reserved.
           </p>
-          <p className="font-mono text-[11px] text-muted">{footer.note}</p>
+          <p className="font-mono text-xs text-muted">{footer.note}</p>
         </div>
       </div>
     </footer>

@@ -1,4 +1,4 @@
-import { motion, useReducedMotion } from 'motion/react';
+﻿import { motion, useReducedMotion } from 'motion/react';
 import { metrics } from '../data/content.js';
 import { RevealGroup, RevealItem } from './Reveal.jsx';
 
@@ -25,7 +25,7 @@ export function MetricsBand() {
               {m.value}
             </p>
             <p className="mt-2 text-sm font-medium text-white">{m.label}</p>
-            <p className="mt-1 font-mono text-[11px] leading-relaxed text-white/70">{m.sub}</p>
+            <p className="mt-1 font-mono text-xs leading-relaxed text-white/70">{m.sub}</p>
           </RevealItem>
         ))}
       </RevealGroup>

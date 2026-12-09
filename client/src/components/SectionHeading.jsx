@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Section heading.
  *
  * `eyebrow` is deliberately opt-in and rationed: skill 4.7 allows at most
@@ -15,7 +15,7 @@ export function SectionHeading({ eyebrow, title, lede, align = 'left', id }) {
   return (
     <header className={`max-w-2xl ${alignment}`}>
       {eyebrow ? (
-        <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-accent-70">{eyebrow}</p>
+        <p className="font-mono text-xs uppercase tracking-[0.2em] text-accent-70">{eyebrow}</p>
       ) : null}
       <h2 id={id} className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-primary">
         {title}
@@ -29,7 +29,7 @@ export function SectionHeading({ eyebrow, title, lede, align = 'left', id }) {
 /** Small mono data label. Not an eyebrow: this labels a value inline. */
 export function DataLabel({ children, className = '' }) {
   return (
-    <span className={`font-mono text-[11px] uppercase tracking-[0.18em] text-muted ${className}`}>
+    <span className={`font-mono text-xs uppercase tracking-[0.18em] text-muted ${className}`}>
       {children}
     </span>
   );
