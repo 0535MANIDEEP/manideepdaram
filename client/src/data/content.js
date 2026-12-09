@@ -113,7 +113,7 @@ export const projectFlows = {
     steps: [
       { icon: 'code', label: 'Enter name and marks', detail: 'Name plus marks for 5 subjects, each checked between 0 and 100' },
       { icon: 'list', label: 'Calculate', detail: 'Total and percentage are calculated, then a grade is chosen with if-elif conditions' },
-      { icon: 'checkCircle', label: 'Save in SQLite', detail: 'One INSERT statement stores name, total, percentage and grade' },
+      { icon: 'checkCircle', label: 'Save in SQLite', detail: 'One INSERT statement stores name, total, percentage and grade, from the CLI or POST /students' },
       { icon: 'chartLine', label: 'Show all students', detail: 'One SELECT statement prints every student by percentage, highest first' },
     ],
   },
@@ -439,11 +439,11 @@ export const projects = {
     {
       id: 'student-result',
       title: 'Student Result Calculator',
-      cardLabel: 'PYTHON + SQLITE',
+      cardLabel: 'PYTHON + SQLITE + API',
       kicker: 'Project',
-      result: 'Enter marks and calculate total, percentage, and grade.',
-      body: 'Python command-line project that takes a student name and marks for 5 subjects, calculates total, percentage, and grade, and saves results in SQLite.',
-      stack: ['Python', 'SQLite', 'SQL'],
+      result: 'Enter marks, get total, percentage and grade. CLI and REST API.',
+      body: 'Python project that takes a student name and marks for 5 subjects, calculates total, percentage, and grade, and saves results in SQLite. Exposes the same data through a small REST API (http.server + sqlite3, standard library only) with input validation and unit tests.',
+      stack: ['Python', 'SQLite', 'SQL', 'REST API'],
       repo: 'https://github.com/0535MANIDEEP/student-result-calculator',
       actions: [
         {
@@ -452,12 +452,18 @@ export const projects = {
           kind: 'external',
           detail: 'View the Python and SQLite source code on GitHub.',
         },
+        {
+          label: 'API source',
+          href: 'https://github.com/0535MANIDEEP/student-result-calculator/blob/main/api.py',
+          kind: 'external',
+          detail: 'Read api.py: GET, POST and DELETE endpoints with validation.',
+        },
       ],
       facts: [
         { label: 'Stack', value: 'Python, SQLite' },
-        { label: 'Input', value: '5 subject marks' },
+        { label: 'API', value: 'GET, POST, DELETE /students' },
         { label: 'Output', value: 'Total, percentage, grade' },
-        { label: 'Type', value: 'Command-line app' },
+        { label: 'Tests', value: 'unittest, 6 cases' },
       ],
       note: '',
     },
