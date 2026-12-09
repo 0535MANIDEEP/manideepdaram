@@ -20,6 +20,7 @@ export function SectionHeading({ eyebrow, title, lede, align = 'left', id }) {
       <h2 id={id} className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-primary">
         {title}
       </h2>
+      <span aria-hidden="true" className="mt-4 block h-1 w-10 rounded-pill bg-accent" />
       {lede ? <p className="mt-4 text-base leading-relaxed text-secondary max-w-[62ch]">{lede}</p> : null}
     </header>
   );

@@ -44,21 +44,21 @@
 
 /* ------------------------------------------------------------------
    DESIGN TOKENS
-   Light professional theme: white surfaces, slate text, navy accent.
-   Amber is reserved for published/confirmed status only.
+   Light professional theme: soft paper background, white cards,
+   slate text, navy accent. Amber is reserved for confirmed status.
    One radius system. One type scale. One sans font family throughout.
 ------------------------------------------------------------------- */
 @theme {
   /* Surfaces */
-  --color-ink: #ffffff;
-  --color-ink-raised: #f8fafc;
-  --color-surface: #f8fafc;
-  --color-surface-hover: #f1f5f9;
+  --color-ink: #f5f6f8;
+  --color-ink-raised: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f2f4f7;
 
   /* Text */
-  --color-primary: #111827;
-  --color-secondary: #475569;
-  --color-muted: #64748b;
+  --color-primary: #0f172a;
+  --color-secondary: #3f4a5c;
+  --color-muted: #5d6b80;
 
   /* THE accent. Navy (matches the resume). */
   --color-accent: #1b2a4b;
@@ -70,8 +70,8 @@
   /* Semantic only: published / confirmed status. */
   --color-verified: #b45309;
 
-  --color-line: rgb(15 23 42 / 0.1);
-  --color-line-strong: rgb(15 23 42 / 0.2);
+  --color-line: rgb(15 23 42 / 0.12);
+  --color-line-strong: rgb(15 23 42 / 0.24);
 
   /* Type: one plain sans family everywhere. */
   --font-display: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -102,6 +102,8 @@
     background-color: var(--color-ink);
     color: var(--color-secondary);
     font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.6;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
     overflow-x: hidden;
@@ -114,6 +116,7 @@
     font-family: var(--font-display);
     color: var(--color-primary);
     letter-spacing: -0.02em;
+    font-weight: 700;
   }
 
   ::selection {

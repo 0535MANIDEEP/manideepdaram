@@ -1,4 +1,4 @@
-// ArrowDown is the details button's chevron. ArrowUpRight was the former
+﻿// ArrowDown is the details button's chevron. ArrowUpRight was the former
 // secondary link's chevron and is no longer used here.
 import { ArrowDown, Icon } from './icons.jsx';
 import { projects } from '../data/content.js';
@@ -20,7 +20,7 @@ export function Projects({ onOpen }) {
       <div className="container-page">
         <SectionHeading
           title={projects.heading}
-          lede="Practice projects built with AI assistance while learning, with public source. Not claimed as professional work."
+          lede="Weather App and Student Result Calculator, with public source on GitHub."
           id="projects-heading"
         />
 
@@ -44,7 +44,7 @@ export function Projects({ onOpen }) {
                   ) : null}
 
                   <div className="flex flex-1 flex-col p-7">
-                    <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent-70">
+                    <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent-70">
                       {p.cardLabel}
                     </p>
                     <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
@@ -121,3 +121,4 @@ export function Projects({ onOpen }) {
     </section>
   );
 }
+

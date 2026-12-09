@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { toast } from 'sonner';
 import { CircleNotch } from './icons.jsx';
 import { contact } from '../data/content.js';
@@ -121,7 +121,7 @@ export function Contact() {
                   rel={channel.href.startsWith('http') ? 'noreferrer noopener' : undefined}
                   className="edge-lit group flex min-h-[84px] flex-col justify-between rounded-card bg-surface p-4 transition-colors duration-200 hover:border-accent-40 active:translate-y-[1px]"
                 >
-                  <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
                     {channel.name}
                   </span>
                   {/* The whole card is the tap target. This keeps the value
@@ -266,3 +266,4 @@ export function Contact() {
     </section>
   );
 }
+

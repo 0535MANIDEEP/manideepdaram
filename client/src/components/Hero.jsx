@@ -3,8 +3,8 @@ import { hero, identity } from '../data/content.js';
 
 export function Hero() {
   return (
-    <section id="hero" className="bg-white">
-      <div className="container-page py-16 sm:py-20">
+    <section id="hero" className="border-b border-line bg-ink-raised">
+      <div className="container-page py-16 sm:py-20 lg:py-24">
         <div className="max-w-3xl">
           <p className="text-sm font-semibold uppercase tracking-wide text-accent">
             {hero.eyebrow}
@@ -12,13 +12,22 @@ export function Hero() {
 
           <h1
             data-testid="hero-headline"
-            className="mt-3 text-[clamp(2rem,6vw,3rem)] font-bold tracking-tight text-primary"
+            className="mt-3 text-[clamp(2.5rem,7vw,4.25rem)] font-extrabold leading-[1.05] tracking-tight text-primary"
           >
             {identity.name}
           </h1>
 
-          <p className="mt-4 text-lg font-semibold text-primary">{identity.role}</p>
-          <p className="mt-2 text-sm text-secondary">{identity.roleStack.join(' / ')}</p>
+          <p className="mt-4 text-lg font-semibold text-primary sm:text-xl">{identity.role}</p>
+          <ul className="mt-3 flex flex-wrap gap-2" aria-label="Core skills">
+            {identity.roleStack.map((skill) => (
+              <li
+                key={skill}
+                className="rounded-pill border border-line bg-ink px-3 py-1 text-xs font-medium text-secondary"
+              >
+                {skill}
+              </li>
+            ))}
+          </ul>
 
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-secondary sm:text-lg">
             {hero.subtext}
@@ -28,7 +37,7 @@ export function Hero() {
             <a
               href={hero.primaryCta.target}
               data-testid="hero-request-resume-btn"
-              className="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-white transition hover:opacity-90"
+              className="inline-flex min-h-11 items-center gap-2 rounded-pill bg-accent px-6 text-sm font-semibold text-white transition hover:opacity-90"
             >
               {hero.primaryCta.label}
               <ArrowRight size={16} weight="bold" />
@@ -36,7 +45,7 @@ export function Hero() {
             <a
               href={hero.secondaryCta.target}
               data-testid="hero-explore-work-btn"
-              className="inline-flex items-center gap-2 rounded-full border border-line-strong px-6 py-3 text-sm font-semibold text-primary transition hover:border-accent"
+              className="inline-flex min-h-11 items-center gap-2 rounded-pill border border-line-strong bg-ink-raised px-6 text-sm font-semibold text-primary transition hover:border-accent"
             >
               {hero.secondaryCta.label}
               <ArrowDown size={16} weight="bold" />
@@ -49,9 +58,9 @@ export function Hero() {
               target="_blank"
               rel="noreferrer noopener"
               data-testid="hero-github-link"
-              className="inline-flex items-center gap-2 rounded-full border border-line-strong px-4 py-2 text-sm font-medium text-primary transition hover:border-accent"
+              className="inline-flex min-h-11 items-center gap-2 rounded-pill px-4 text-sm font-medium text-secondary transition hover:text-primary"
             >
-              <Icon name="githubLogo" size={15} weight="fill" />
+              <Icon name="githubLogo" size={16} weight="fill" />
               GitHub
             </a>
             <a
@@ -59,17 +68,17 @@ export function Hero() {
               target="_blank"
               rel="noreferrer noopener"
               data-testid="hero-linkedin-link"
-              className="inline-flex items-center gap-2 rounded-full border border-line-strong px-4 py-2 text-sm font-medium text-primary transition hover:border-accent"
+              className="inline-flex min-h-11 items-center gap-2 rounded-pill px-4 text-sm font-medium text-secondary transition hover:text-primary"
             >
-              <Icon name="linkedinLogo" size={15} weight="fill" />
+              <Icon name="linkedinLogo" size={16} weight="fill" />
               LinkedIn
             </a>
             <a
               href={`mailto:${identity.email}`}
               data-testid="hero-email-link"
-              className="inline-flex items-center gap-2 rounded-full border border-line-strong px-4 py-2 text-sm font-medium text-primary transition hover:border-accent"
+              className="inline-flex min-h-11 items-center gap-2 rounded-pill px-4 text-sm font-medium text-secondary transition hover:text-primary"
             >
-              <Icon name="envelopeSimple" size={15} weight="fill" />
+              <Icon name="envelopeSimple" size={16} weight="fill" />
               Email
             </a>
           </p>

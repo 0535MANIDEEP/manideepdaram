@@ -42,9 +42,9 @@ export function Header() {
         <a
           href="#top"
           data-testid="nav-brand-logo"
-          className="flex min-w-0 shrink items-center"
+          className="flex min-h-11 min-w-0 shrink items-center"
         >
-          <span className="text-[15px] font-semibold text-primary">{identity.name}</span>
+          <span className="text-base font-semibold tracking-tight text-primary">{identity.name}</span>
         </a>
 
         {/* Desktop: must stay on one line and under 80px tall. */}
@@ -55,7 +55,7 @@ export function Header() {
                 key={item.label}
                 href={item.target}
                 data-testid={item.testId}
-                className="whitespace-nowrap rounded-pill border border-accent-40 bg-accent-12 px-4 py-2 text-sm font-semibold text-accent transition-colors duration-200 hover:border-accent hover:bg-accent-20 active:translate-y-[1px]"
+                className="inline-flex min-h-11 items-center whitespace-nowrap rounded-pill border border-accent-40 bg-accent-12 px-4 text-sm font-semibold text-accent transition-colors duration-200 hover:border-accent hover:bg-accent-20 active:translate-y-[1px]"
               >
                 {item.label}
               </a>
@@ -64,7 +64,7 @@ export function Header() {
                 key={item.label}
                 href={item.target}
                 data-testid={item.testId}
-                className="whitespace-nowrap text-sm font-medium text-secondary transition-colors duration-200 hover:text-primary"
+                className="inline-flex min-h-11 items-center whitespace-nowrap px-1 text-sm font-medium text-secondary transition-colors duration-200 hover:text-primary"
               >
                 {item.label}
               </a>
@@ -79,7 +79,7 @@ export function Header() {
           aria-controls="mobile-nav"
           aria-label={open ? 'Close menu' : 'Open menu'}
           data-testid="nav-toggle"
-          className={`lg:hidden flex h-10 w-10 items-center justify-center rounded-surface border border-line text-primary transition-colors hover:border-accent-40 active:translate-y-[1px]`}
+          className={`lg:hidden flex h-11 w-11 items-center justify-center rounded-surface border border-line text-primary transition-colors hover:border-accent-40 active:translate-y-[1px]`}
         >
           {open ? <X size={20} /> : <List size={20} />}
         </button>
@@ -104,7 +104,7 @@ export function Header() {
                     href={item.target}
                     data-testid={`${item.testId}-mobile`}
                     onClick={() => setOpen(false)}
-                    className={`block py-3 text-[15px] transition-colors ${
+                    className={`flex min-h-11 items-center py-3 text-[15px] transition-colors ${
                       item.cta
                         ? 'font-semibold text-accent'
                         : 'font-medium text-secondary hover:text-primary'

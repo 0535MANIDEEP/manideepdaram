@@ -694,7 +694,10 @@ describe('fresher-first public copy', () => {
       html.includes('B.Tech CSE Graduate (2024) | Fresher'),
       'the hero does not use the approved fresher headline',
     );
-    assert.ok(html.includes('Python / SQL / HTML / CSS'), 'the hero does not show the skill areas');
+    const heroRegion = /<section[^>]*id="hero"[\s\S]*?<\/section>/.exec(html)?.[0] ?? '';
+    for (const skill of ['Python', 'SQL', 'HTML', 'CSS', 'JavaScript', 'React']) {
+      assert.ok(heroRegion.includes(skill), `the hero does not show the skill area ${skill}`);
+    }
   });
 
   test('no data analyst role label remains on the page', () => {

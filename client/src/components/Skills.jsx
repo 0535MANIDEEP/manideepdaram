@@ -1,4 +1,4 @@
-import { skills } from '../data/content.js';
+﻿import { skills } from '../data/content.js';
 import { SectionHeading } from './SectionHeading.jsx';
 import { RevealGroup, RevealItem } from './Reveal.jsx';
 
@@ -28,7 +28,7 @@ export function Skills() {
               <div className="edge-lit h-full rounded-card bg-surface p-7">
                 <div className="flex items-center gap-3">
                   <span className="h-px w-8 bg-accent-40" aria-hidden="true" />
-                  <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
                     Cluster {String(i + 1).padStart(2, '0')}
                   </p>
                 </div>
@@ -51,3 +51,4 @@ export function Skills() {
     </section>
   );
 }
+
