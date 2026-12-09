@@ -6,13 +6,13 @@ import { SectionHeading } from './SectionHeading.jsx';
 import { RevealGroup, RevealItem } from './Reveal.jsx';
 
 /**
- * Layout family: two equal cards side by side on desktop.
+ * Layout family: one card per project, equal width at every count.
  *
- * There are exactly two projects, so both get the same width. A leftover
- * three-cell span array made the first card full width and the second half
- * width, which read as broken rather than deliberate.
+ * The spans must always match projects.items.length. A leftover span from an
+ * earlier project count made one card full width and the next half width,
+ * which read as broken rather than deliberate.
  */
-const SPANS = ['lg:col-span-6', 'lg:col-span-6'];
+const SPANS = ['lg:col-span-4', 'lg:col-span-4', 'lg:col-span-4'];
 
 export function Projects({ onOpen }) {
   return (
@@ -20,7 +20,7 @@ export function Projects({ onOpen }) {
       <div className="container-page">
         <SectionHeading
           title={projects.heading}
-          lede="Weather App and Student Result Calculator, with public source on GitHub."
+          lede="Weather App, Student Result Calculator and the LinkedIn Badge Generator, with public source on GitHub."
           id="projects-heading"
         />
 

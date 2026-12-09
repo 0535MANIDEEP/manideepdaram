@@ -126,6 +126,15 @@ export const projectFlows = {
       { icon: 'chartLine', label: 'Save and show', detail: 'Result is shown on the page and saved in localStorage for next time' },
     ],
   },
+  'linkedin-badge': {
+    caption: 'How it works',
+    steps: [
+      { icon: 'code', label: 'Fill the form', detail: 'Name, role, event, date, format and style are read on every input event' },
+      { icon: 'list', label: 'Build the SVG', detail: 'Nodes are created with createElementNS and textContent, so input cannot inject markup' },
+      { icon: 'checkCircle', label: 'Embed the images', detail: 'Photo and background are downscaled on a canvas and stored as data URLs inside the SVG' },
+      { icon: 'chartLine', label: 'Export', detail: 'SVG download, 2x PNG through canvas, or PDF through a print stylesheet' },
+    ],
+  },
   taskflow: {
     caption: 'How it works',
     // Every step here is what the code does. The permission check happens in
@@ -464,6 +473,41 @@ export const projects = {
         { label: 'API', value: 'GET, POST, DELETE /students' },
         { label: 'Output', value: 'Total, percentage, grade' },
         { label: 'Tests', value: 'unittest, 6 cases' },
+      ],
+      note: '',
+    },
+    {
+      id: 'linkedin-badge',
+      title: 'LinkedIn Badge Generator',
+      cardLabel: 'HTML + CSS + JAVASCRIPT',
+      kicker: 'Project',
+      result: 'Generate a badge from a form and download it as SVG, PNG or PDF.',
+      body: 'Plain HTML, CSS and JavaScript tool: builds the badge as SVG with DOM APIs, embeds an uploaded photo or background image as data URLs, and exports SVG, a 2x PNG through canvas, or a print-to-PDF page. Deployed on GitHub Pages.',
+      stack: ['HTML', 'CSS', 'JavaScript', 'SVG'],
+      repo: 'https://github.com/0535MANIDEEP/linkedin-badge-generator',
+      live: {
+        href: 'https://0535manideep.github.io/linkedin-badge-generator/',
+        label: 'Live demo',
+      },
+      actions: [
+        {
+          label: 'Live demo',
+          href: 'https://0535manideep.github.io/linkedin-badge-generator/',
+          kind: 'external',
+          detail: 'Open the deployed generator and make a badge.',
+        },
+        {
+          label: 'View code',
+          href: 'https://github.com/0535MANIDEEP/linkedin-badge-generator',
+          kind: 'external',
+          detail: 'Read the HTML, CSS and JavaScript source on GitHub.',
+        },
+      ],
+      facts: [
+        { label: 'Stack', value: 'HTML, CSS, JavaScript' },
+        { label: 'Output', value: 'SVG, PNG, PDF' },
+        { label: 'Options', value: 'Photo, colors, styles' },
+        { label: 'Deploy', value: 'GitHub Pages' },
       ],
       note: '',
     },
