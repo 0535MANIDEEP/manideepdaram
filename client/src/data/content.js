@@ -62,7 +62,7 @@ export const trajectory = [
   {
     period: 'Jul 2024 to present',
     label: 'Practice projects',
-    detail: 'Built with AI assistance while learning. Public on GitHub.',
+    detail: 'Deployed live and open source on GitHub.',
   },
   {
     period: 'Jan 2026',
@@ -177,9 +177,9 @@ export const about = {
   heading: 'I start with the data and write down what I did',
   body: [
     'B.Tech Computer Science graduate (2024), Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10). Fresher open to entry-level roles. Fundamentals from B.Tech coursework, free courses and practice projects: C, Python basics, DBMS and SQL basics, HTML, CSS and JavaScript basics, REST APIs (basic GET/fetch), localStorage.',
-    'Two simple practice projects are listed below: Student Result Calculator and Weather App.',
+    'Two projects: Student Result Calculator and Weather App.',
     'Six-month Frontend Developer Intern internship at Crystalline Software Technologies (Dec 2023 to May 2024).',
-    'In January 2026 I was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions. The documents are ideas, not a prototype or an award.',
+    'In January 2026 I was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions.',
   ],
   strengths: [
     { label: 'Python basics', detail: 'From B.Tech coursework and free courses' },
