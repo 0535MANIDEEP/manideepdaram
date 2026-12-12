@@ -324,7 +324,7 @@ export const projects = {
         { label: 'Backend', value: 'Python, SQLite' },
         { label: 'Frontend', value: 'Vanilla JavaScript' },
         { label: 'Tests', value: '7 unittest cases' },
-        { label: 'Status codes', value: '201, 204, 400, 404, 409' },
+        { label: 'Status codes', value: '201, 400, 404, 409' },
       ],
       note: '',
     },
