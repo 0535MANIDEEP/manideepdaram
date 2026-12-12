@@ -155,7 +155,7 @@ export const education = {
  */
 export const credentials = {
   heading: 'Free course credentials',
-  lede: 'Five free course completions. Two have issuer verification links and three have certificate PDFs with a Cert ID. No payment and no proctored exam.',
+  lede: 'Five free course completions, each with a verification link or a certificate ID.',
   items: [
     {
       id: 'kaggle-intro-sql',
