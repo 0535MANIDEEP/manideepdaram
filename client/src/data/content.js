@@ -155,15 +155,23 @@ export const education = {
  */
 export const credentials = {
   heading: 'Free course credentials',
-  lede: 'Five free course completions, each with a verification link or a certificate ID.',
+  lede: 'Six free course completions, each with a verification link or a certificate ID.',
   items: [
     {
       id: 'kaggle-intro-sql',
       issuer: 'Kaggle Learn',
       title: 'Intro to SQL',
       detail: 'Completed 100%. Free course completion certificate.',
-      href: 'https://www.kaggle.com/learn/certification/manideepdaram/intro-to-sql',
-      linkLabel: 'Verify certificate',
+      href: '/manideepdaram/certificates/kaggle-intro-to-sql.png',
+      linkLabel: 'View certificate',
+    },
+    {
+      id: 'kaggle-advanced-sql',
+      issuer: 'Kaggle Learn',
+      title: 'Advanced SQL',
+      detail: 'Completed 100%. Free course completion certificate.',
+      href: '/manideepdaram/certificates/kaggle-advanced-sql.png',
+      linkLabel: 'View certificate',
     },
     {
       id: 'ibm-data-fundamentals',

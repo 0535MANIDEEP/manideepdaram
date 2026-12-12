@@ -736,8 +736,8 @@ describe('fresher-first public copy', () => {
     const files = [
       'public/llms.txt',
       'public/writing/index.html',
-      'public/writing/two-apps-green-on-every-push/index.html',
-      'public/writing/rbac-one-matrix-two-places/index.html',
+      'public/writing/linkedin-badge-generator/index.html',
+      'public/writing/cli-to-rest-api/index.html',
     ];
     for (const file of files) {
       const text = await fs.readFile(path.join(CLIENT_ROOT, file), 'utf8');
