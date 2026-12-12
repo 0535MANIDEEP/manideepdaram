@@ -154,8 +154,8 @@ export const education = {
  * page. None of these is a proctored exam or a paid credential.
  */
 export const credentials = {
-  heading: 'Free course credentials',
-  lede: 'Six free course completions, each with a verification link or a certificate ID.',
+  heading: 'Certifications',
+  lede: 'Six course completions, each with a verification link or a certificate ID.',
   items: [
     {
       id: 'kaggle-intro-sql',
@@ -331,7 +331,7 @@ export const projects = {
       facts: [
         { label: 'Backend', value: 'Python, SQLite' },
         { label: 'Frontend', value: 'Vanilla JavaScript' },
-        { label: 'Tests', value: '7 unittest cases' },
+        { label: 'Tests', value: '11 unittest cases' },
         { label: 'Status codes', value: '201, 400, 404, 409' },
       ],
       note: '',
